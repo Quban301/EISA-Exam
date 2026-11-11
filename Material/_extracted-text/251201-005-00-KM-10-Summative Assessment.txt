@@ -1,0 +1,573 @@
+                 OUT OF 100%
+
+Name:  Surname:
+
+National Certificate: Occupational Certificate: Software
+                                Developer
+
+                 ID 118707 LEVEL 5 – 220 CREDITS
+
+                          ASSESSMENT GUIDE
+                              SAQA: 118707
+
+    251201-005-00-KM-10, Introduction to Software Developer
+                        Governance, Legislation and
+                         Ethics, NQF Level 4, Credits 2
+                             CANDIDATE DETAILS
+
+Candidate Name & Surname:    Email:
+Contact Details:
+
+Candidate Identity Number
+Candidate Physical Address:
+
+Assessor Name & Surname:     Email:
+Assessor Number
+
+Assessor Identity Number
+Work Physical Address:
+
+Moderator Name & Surname:    Email:
+Moderator Number
+
+Moderator Identity Number
+Work Physical Address:
+
+Work Telephone Number:
+                                                                Declaration:
+
+I, __________________________________ (assessor) hereby declare that the information contained in
+the attached documentation is, to my knowledge, correct and valid.
+
+Candidate  Date
+signature
+
+Assessor   Date
+signature
+Moderator  Date
+signature
+GOVERNANCE, RISK AND COMPLIANCE (GRC)
+MULTIPLE CHOICE QUESTION PAPER
+
+Total Questions: 50
+Duration: 2 Hours
+Total Marks: 100
+Each Question Counts: 2%
+
+EXAMINATION INSTRUCTIONS
+Read all questions carefully before answering.
+Answer ALL questions.
+Choose the MOST correct answer from the options provided:
+A
+B
+C
+D
+E
+Each question has ONLY ONE correct answer.
+Use a blue or black pen only.
+Do NOT use pencil, correction fluid (Tipex), or erasable ink.
+
+If you wish to change the answer:
+Draw a single line (cross out) through the incorrect answer.
+Clearly mark the new answer next to it.
+Do NOT scribble or overwrite answers.
+
+Example:
+BD
+
+Keep your handwriting neat and readable.
+No cell phones, smart devices, notes, textbooks, or internet access are allowed unless authorised by the facilitator.
+Any form of cheating, plagiarism, or communication with other learners during the assessment will result in disciplinary action.
+Ensure your name, surname, student number, and date are written clearly on the answer sheet.
+Manage your time wisely. You have 2 hours to complete all 50 questions.
+Do not leave the examination venue without submitting your answer sheet to the invigilator/facilitator.
+Raise your hand if you require assistance from the invigilator.
+SECTION A: GOVERNANCE
+Question 1
+
+Governance can best be defined as:
+
+A. A method of coding applications quickly
+B. A system of rules, processes, and responsibilities used to control an organization
+C. A marketing strategy used by businesses
+D. A financial budgeting process
+E. A process of selling products online
+
+Question 2
+
+Which of the following is an example of governance in a software company?
+
+A. Employees arriving late at work
+B. Developers playing games during lunch
+C. Rules controlling who can deploy code to production
+D. Customers buying software licenses
+E. Social media advertising
+
+Question 3
+
+Accountability means:
+
+A. Avoiding responsibility for mistakes
+B. Allowing managers to work alone
+C. Being responsible for actions and able to explain them
+D. Delegating all work to staff
+E. Increasing software prices
+Question 4
+
+Which of the following is considered non-compliance?
+
+A. Using licensed software
+B. Following workplace policies
+C. Protecting passwords
+D. Sharing confidential customer data without permission
+E. Reporting security incidents
+
+Question 5
+
+Which governance framework is commonly applied in South Africa?
+
+A. ISO 5000
+B. King IV
+C. Linux Kernel
+D. Agile Sprint Framework
+E. Java SE
+
+Question 6
+
+Which statement about compliance is TRUE?
+
+A. Compliance only applies to managers
+B. Compliance means ignoring company procedures
+C. Compliance involves following laws, rules, and policies
+D. Compliance only affects financial departments
+E. Compliance is optional in organizations
+SECTION B: LEGISLATION GOVERNING WORKPLACES
+Question 7
+
+The Labour Relations Act (LRA) mainly deals with:
+
+A. Website design
+B. Employee rights and workplace fairness
+C. Cybersecurity attacks
+D. Computer hardware repairs
+E. Software testing
+
+Question 8
+
+POPIA stands for:
+
+A. Protection of Private Internet Accounts Act
+B. Protection of Personal Information Act
+C. Privacy of Public Internet Access
+D. Protection of Password Information Agency
+E. Public Online Privacy Investigation Act
+
+Question 9
+Which of the following is considered personal information under POPIA?
+
+A. Public weather reports
+B. Gaming usernames only
+C. ID numbers and banking details
+D. Monitor screen sizes
+E. Office desk colours
+Question 10
+
+Under POPIA, developers should:
+
+A. Store passwords in plain text
+B. Share customer data publicly
+C. Encrypt sensitive information
+D. Ignore data protection
+E. Disable security systems
+
+Question 11
+
+The BCEA mainly regulates:
+
+A. Network security
+B. Working conditions and leave
+C. Mobile app development
+D. Cloud computing
+E. Graphic design
+
+Question 12
+
+B-BBEE promotes:
+
+A. Software piracy
+B. Economic inclusion and transformation
+C. Illegal employment practices
+D. Cybercrime investigations
+E. Hardware manufacturing
+SECTION C: ETHICS AND SECURITY
+Question 13
+
+Ethics refers to:
+
+A. Computer storage devices
+B. Knowing the difference between right and wrong
+C. Programming languages
+D. Social networking systems
+E. Financial auditing software
+
+Question 14
+
+Which type of ethics focuses on real-life decisions?
+
+A. Meta-Ethics
+B. Normative Ethics
+C. Applied Ethics
+D. Corporate Ethics
+E. Digital Ethics
+
+Question 15
+A developer reporting security vulnerability is an example of:
+
+A. Corruption
+B. Applied ethics
+C. Financial misconduct
+D. Plagiarism
+E. Network failure
+Question 16
+
+Which principle is part of ethical leadership?
+
+A. Dishonesty
+B. Manipulation
+C. Integrity
+D. Harassment
+E. Bias
+
+Question 17
+
+Which of the following is unethical workplace behaviour?
+
+A. Respecting company policy
+B. Bullying employees
+C. Encrypting passwords
+D. Reporting risks
+E. Team collaboration
+
+Question 18
+
+An effect of unethical behaviour in the workplace may include:
+
+A. Increased teamwork
+B. Better trust
+C. Improved morale
+D. Lawsuits and resignations
+E. Lower security risks
+Question 19
+
+Plagiarism refers to:
+
+A. Purchasing legal software
+B. Copying work and pretending it is your own
+C. Registering patents
+D. Encrypting files
+E. Installing antivirus software
+
+Question 20
+
+Copyright infringement is mainly a:
+
+A. Financial process
+B. Legal issue
+C. Hardware issue
+D. Coding standard
+E. Human resource activity
+
+Question 21
+
+Which of the following is an example of intellectual property?
+
+A. Electricity bill
+B. Source code
+C. Office chair
+D. Water supply
+E. Internet cable
+Question 22
+
+Spamming refers to:
+
+A. Encrypting information
+B. Sending unwanted messages to many users
+C. Repairing servers
+D. Updating databases
+E. Compressing files
+
+Question 23
+
+Software licenses are important because they:
+
+A. Allow illegal copying
+B. Remove copyright laws
+C. Give permission to use software legally
+D. Prevent internet access
+E. Eliminate software costs
+
+SECTION D: SECURITY
+Question 24
+
+Security is primarily used to protect:
+
+A. Only computer screens
+B. Systems, applications, and information
+C. Furniture and office paint
+D. Employee uniforms
+E. Marketing campaigns
+Question 25
+
+A weakness that attackers can exploit is called a:
+
+A. Threat
+B. Risk
+C. Vulnerability
+D. Audit
+E. Regulation
+
+Question 26
+
+Which of the following is a cyber threat?
+
+A. Strong password
+B. Firewall
+C. Hacker
+D. Security policy
+E. Encrypted database
+
+Question 27
+
+Weak passwords are an example of:
+
+A. Governance
+B. Vulnerabilities
+C. Budgets
+D. Productivity
+E. Legislation
+Question 28
+
+Which cybersecurity domain focuses on protecting software applications?
+
+A. Operational Security
+B. Information Security
+C. Application Security
+D. Disaster Recovery
+E. Physical Security
+
+Question 29
+
+Digital forensics is mainly used for:
+
+A. Painting office buildings
+B. Designing logos
+C. Investigating electronic evidence
+D. Writing advertisements
+E. Creating games
+
+Question 30
+
+Recovering deleted files is an example of:
+
+A. Ethical leadership
+B. Network design
+C. Digital forensics
+D. Productivity management
+E. Budget planning
+SECTION E: PERFORMANCE MANAGEMENT
+Question 31
+
+Performance management helps organisations to:
+
+A. Ignore goals
+B. Reduce teamwork
+C. Stay productive and efficient
+D. Avoid planning
+E. Increase system failures
+
+Question 32
+
+Which management function involves setting goals and strategies?
+
+A. Leading
+B. Controlling
+C. Planning
+D. Organising
+E. Monitoring
+
+Question 33
+Assigning tasks and resources is part of:
+
+A. Organising
+B. Planning
+C. Ethics
+D. Auditing
+E. Coding
+Question 34
+
+Efficiency means:
+
+A. Producing more useful output
+B. Using fewer resources to complete work
+C. Ignoring deadlines
+D. Increasing waste
+E. Reducing employee numbers
+
+Question 35
+
+Productivity refers to:
+
+A. Completing more quality work
+B. Using weaker passwords
+C. Increasing risks
+D. Ignoring standards
+E. Deleting databases
+
+Question 36
+
+A Quality Management System (QMS) ensures:
+
+A. Illegal operations
+B. Consistent quality
+C. Poor communication
+D. Increased downtime
+E. Higher cybercrime
+Question 37
+
+ISO 9001 is related to:
+
+A. Social media management
+B. Quality standards
+C. Mobile gaming
+D. Antivirus software
+E. Graphic design
+
+Question 38
+
+Continual Improvement means:
+
+A. Avoiding changes
+B. Constantly improving processes and systems
+C. Reducing productivity intentionally
+D. Ignoring customer complaints
+E. Removing all security controls
+
+SECTION F: BUSINESS PLANNING
+Question 39
+Business sustainability refers to:
+
+A. Temporary operations
+B. Running a business responsibly long-term
+C. Avoiding profits
+D. Removing governance
+E. Ignoring customers
+Question 40
+
+Supply and demand relate to:
+
+A. Cybersecurity laws
+B. Market availability and customer needs
+C. Employee leave days
+D. Password security
+E. Database backups
+
+Question 41
+
+A budget is used to:
+
+A. Estimate income and expenses
+B. Delete company records
+C. Manage social media accounts
+D. Replace governance structures
+E. Track passwords only
+
+Question 42
+
+Which pricing strategy uses the formula: Cost + Profit?
+
+A. Competitive Pricing
+B. Perceived Value Pricing
+C. Cost-Plus Pricing
+D. Dynamic Pricing
+E. Open Pricing
+Question 43
+
+Competitive pricing means:
+
+A. Pricing based on competitors
+B. Giving products away for free
+C. Ignoring customer needs
+D. Charging random prices
+E. Using illegal pricing methods
+
+SECTION G: COSTING OF PRODUCTS
+Question 44
+
+Overhead costs may include:
+
+A. Salaries and electricity
+B. Passwords and usernames
+C. Source code comments
+D. Antivirus definitions
+E. Software bugs
+
+Question 45
+Direct labour costs refer to:
+
+A. Building rental costs
+B. Employee wages linked directly to work performed
+C. Advertising expenses
+D. Internet browsing history
+E. Customer complaints
+Question 46
+
+Input costs are:
+
+A. Unnecessary expenses
+B. Resources or materials used in production
+C. Security incidents
+D. Governance reports
+E. Legal penalties
+
+SECTION H: RESOURCES
+Question 47
+
+Developers and testers are examples of:
+
+A. Financial resources
+B. ICT resources
+C. Human resources
+D. Physical resources
+E. Operational controls
+
+Question 48
+Servers and buildings are examples of:
+
+A. Physical resources
+B. Human resources
+C. Ethical frameworks
+D. Governance principles
+E. Compliance controls
+Question 49                                     Hours: 2 hours
+
+Cloud systems and databases are classified as:
+
+A. Human resources
+B. ICT resources
+C. Financial resources
+D. Ethical standards
+E. Labour regulations
+
+Question 50
+
+A professional software developer should:
+
+A. Ignore workplace laws
+B. Share customer passwords
+C. Protect user data and act ethically
+D. Use pirated software
+E. Avoid teamwork
+
+Total: 100%
+Questions: 50
+

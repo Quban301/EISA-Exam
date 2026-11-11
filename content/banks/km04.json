@@ -1,0 +1,639 @@
+[
+ {
+  "id": "km04-p1",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What is the first recommended step when faced with a big task?",
+  "o": [
+   "Start working immediately without planning",
+   "Look at the big picture and understand what the end product should look like",
+   "Delegate the entire task",
+   "Ignore parts that seem difficult"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p2",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "In mathematical modelling, a 'model' is best described as:",
+  "o": [
+   "An exact replica of reality",
+   "A simplified abstraction of reality that uses mathematical concepts and language",
+   "A physical object",
+   "A programming language"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p3",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What are additive patterns?",
+  "o": [
+   "Patterns that multiply by the same amount each time",
+   "Patterns that add the same amount each time the pattern is extended",
+   "Patterns that subtract alternately",
+   "Patterns with no rule"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p4",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "According to the guide, math can help you tell time because knowing math — particularly fractions — helps you read which type of clock?",
+  "o": [
+   "Digital clock",
+   "Smart phone clock",
+   "Analog clock",
+   "Wall-mounted LED clock"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p5",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "A pattern described as ABAB and one described as CDCD are considered:",
+  "o": [
+   "Different patterns",
+   "Equivalent patterns",
+   "Mirror images",
+   "Unrelated sequences"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p6",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What does the guide say about verification (as part of solving a problem)?",
+  "o": [
+   "It is dynamic testing",
+   "It is static testing",
+   "It is not required",
+   "It replaces validation"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p7",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is a benefit of mathematics listed in the guide?",
+  "o": [
+   "It makes you a worse cook",
+   "It reduces problem-solving ability",
+   "It helps you have better problem-solving skills through analytical and reasoning thinking",
+   "It is only useful for scientists"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p8",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Pi (π) is described as which type of number?",
+  "o": [
+   "A rational number expressed as a fraction",
+   "An irrational number that is also transcendental, with an infinite non-repeating decimal",
+   "A whole number",
+   "A negative integer"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p9",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "In the binary number system, which two digits are used to represent all values?",
+  "o": [
+   "1 and 2",
+   "0 and 1",
+   "0 and 9",
+   "A and B"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p10",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "What is the decimal number 4 expressed in binary?",
+  "o": [
+   "011",
+   "10",
+   "100",
+   "1000"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p12",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "In scientific notation, a number N × 10ⁿ requires N to be:",
+  "o": [
+   "Greater than 10",
+   "Between 0 and 1",
+   "Greater than or equal to 1 and less than 10",
+   "Any positive number"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p13",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "If you move the decimal point to the LEFT n places when converting to scientific notation, the exponent n is:",
+  "o": [
+   "Negative",
+   "Positive",
+   "Zero",
+   "Undefined"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p14",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "To convert Celsius to Fahrenheit, which formula is used?",
+  "o": [
+   "(°C − 32) × 5/9",
+   "(°C × 1.8) + 32",
+   "(°C + 32) / 1.8",
+   "°C × 100"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p15",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "A rational number is best defined as:",
+  "o": [
+   "A number that cannot be written as a fraction",
+   "A number that can be expressed as p/q where q ≠ 0",
+   "A number with infinite non-repeating decimals",
+   "A number that is always negative"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p16",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Pi (π) and √2 are examples of:",
+  "o": [
+   "Rational numbers",
+   "Integers",
+   "Irrational numbers",
+   "Whole numbers"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p17",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "To convert the repeating decimal 0.4444... to a fraction, the result is:",
+  "o": [
+   "4/10",
+   "4/9",
+   "2/5",
+   "44/99"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p18",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "The symbols used for irrational numbers in standard mathematical notation include:",
+  "o": [
+   "Z for integers, Q for rationals",
+   "P for irrational numbers, Q for rational numbers, R for real numbers",
+   "I for integers, F for fractions",
+   "X and Y only"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p19",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "A rounding error is best described as:",
+  "o": [
+   "A calculation performed with imaginary numbers",
+   "A mathematical miscalculation caused by altering a number to an integer or one with fewer decimals",
+   "An intentional rounding of all answers",
+   "A type of programming error only"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p20",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "In a Cartesian coordinate system, the point where the x-axis and y-axis intersect is called:",
+  "o": [
+   "The vertex",
+   "The median",
+   "The origin (0,0)",
+   "The apex"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p21",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Quadrant I of the Cartesian plane contains:",
+  "o": [
+   "Only negative x and y values",
+   "Only positive x and y values",
+   "Positive x and negative y",
+   "Negative x and positive y"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p22",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "In an ordered pair (x, y), which coordinate is always listed first?",
+  "o": [
+   "y-coordinate",
+   "z-coordinate",
+   "x-coordinate",
+   "Neither; the order varies"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p23",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "On a map using Cartesian coordinates, the x-axis equivalent is called:",
+  "o": [
+   "Northings",
+   "Eastings",
+   "Altitude",
+   "Longitude only"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p24",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Quadrant III of the Cartesian plane is located in the:",
+  "o": [
+   "Top right",
+   "Top left",
+   "Bottom right",
+   "Bottom left"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km04-p25",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "The Pythagorean theorem applies to which type of triangle?",
+  "o": [
+   "Equilateral",
+   "Isosceles",
+   "Right-angled",
+   "Obtuse"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p26",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "According to the Pythagorean theorem, if a and b are the two shorter sides and c is the hypotenuse, the formula is:",
+  "o": [
+   "c = a + b",
+   "c² = a² + b²",
+   "c² = a² - b²",
+   "a² = b² + c²"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p27",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "The distance d between two points (x₁, y₁) and (x₂, y₂) on a Cartesian grid is:",
+  "o": [
+   "d = (x₂ - x₁) + (y₂ - y₁)",
+   "d = √((x₂−x₁)² + (y₂−y₁)²)",
+   "d = |x₂ - x₁| × |y₂ - y₁|",
+   "d = x₂ × y₂"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p28",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "In the expression 7 + 3 × 2, using standard operator precedence the result is:",
+  "o": [
+   "20",
+   "13",
+   "10",
+   "7"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p29",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "Operator associativity for addition and subtraction in most languages is:",
+  "o": [
+   "Right to left",
+   "Non-associative",
+   "Left to right",
+   "Random"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p30",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "In PEMDAS, what does the 'E' stand for?",
+  "o": [
+   "Equals",
+   "Exponents",
+   "Evaluation",
+   "Elimination"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p31",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "Which operator category has the highest precedence in C according to the guide?",
+  "o": [
+   "Assignment",
+   "Additive",
+   "Postfix (including () and [])",
+   "Logical AND"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p32",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "Parentheses in a mathematical expression are evaluated in which order (PEMDAS)?",
+  "o": [
+   "Last",
+   "Second, after exponents",
+   "First",
+   "Third, after multiplication"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p33",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "In integer division, the number being divided is called the:",
+  "o": [
+   "Divisor",
+   "Quotient",
+   "Dividend",
+   "Remainder"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p34",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "When two negative integers are multiplied together, the result is:",
+  "o": [
+   "Negative",
+   "Positive",
+   "Zero",
+   "Undefined"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p35",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "When dividing −16 by 8, the result is:",
+  "o": [
+   "+2",
+   "−2",
+   "0",
+   "16"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p36",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "Which symbols are listed in the guide as names/symbols used for integer division?",
+  "o": [
+   "@ and #",
+   "div, /, \\ and %",
+   "& and |",
+   "= and =="
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p37",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "The remainder that is left over when a number is divided by another is found using which operation?",
+  "o": [
+   "Integer division (div)",
+   "Modulus (mod / %)",
+   "Exponentiation",
+   "Multiplication"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p38",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "What does the modulus operation return?",
+  "o": [
+   "The quotient of a division",
+   "The remainder when one integer is divided by another",
+   "The product of two numbers",
+   "The absolute value"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p39",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "What is 7 % 2?",
+  "o": [
+   "3",
+   "0",
+   "2",
+   "1"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km04-p40",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "What is 25 % 5?",
+  "o": [
+   "5",
+   "1",
+   "0",
+   "25"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p41",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "In Python, what is the symbol for the modulo operator?",
+  "o": [
+   "//",
+   "mod",
+   "**",
+   "%"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km04-p42",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "The modulus operator is useful for which of the following?",
+  "o": [
+   "Performing floating point calculations only",
+   "Quickly determining if one number is a factor of another, and reducing a random number to a smaller range",
+   "Only sorting arrays",
+   "Comparing two strings"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p43",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "Adding 1 to a variable in programming is called:",
+  "o": [
+   "Decrementing",
+   "Modulo",
+   "Incrementing",
+   "Instantiation"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p44",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "In C++ and Java, the compound assignment operator x += 1 is equivalent to:",
+  "o": [
+   "x = 1",
+   "x = x - 1",
+   "x = x + 1",
+   "x = x * 1"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p45",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "The ++ operator (e.g., x++) is known as the:",
+  "o": [
+   "Decrement operator",
+   "Bitwise AND operator",
+   "Increment operator",
+   "Assignment operator"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p46",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "What is a limitation of using the ++ and -- increment/decrement operators?",
+  "o": [
+   "They work on floating-point variables",
+   "The variable can only be incremented or decremented by ONE",
+   "They are only available in Python",
+   "They cannot be used in loops"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p47",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "The programming language C++ gets its name because:",
+  "o": [
+   "C was the previous version and ++ suggests it has been incremented or improved",
+   "C stands for computer",
+   "++ is a special file type",
+   "It was created in 1970"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km04-p48",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "When evaluating 10 + 4 × 3 / 2 in C, the correct result is:",
+  "o": [
+   "21",
+   "16",
+   "12",
+   "10"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km04-p49",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "Which step is performed LAST in the combined order of operations?",
+  "o": [
+   "Parentheses",
+   "Multiplication",
+   "Addition and subtraction",
+   "Exponents"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km04-p50",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "In the expression 6 + (8−3) × 2, what is the result?",
+  "o": [
+   "22",
+   "16",
+   "14",
+   "18"
+  ],
+  "a": 1
+ }
+]

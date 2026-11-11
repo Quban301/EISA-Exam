@@ -1,0 +1,543 @@
+[
+ {
+  "id": "km08-p1",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What does SQL stand for?",
+  "o": [
+   "Simple Query Logic",
+   "Standard Quick Language",
+   "Structured Query Language",
+   "Sequential Question Language"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p2",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "What is the first command needed to execute in SQL?",
+  "o": [
+   "CREATE TABLE",
+   "USE DATABASE",
+   "CREATE DATABASE",
+   "USE TABLE"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p3",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What is the primary key of a table used for?",
+  "o": [
+   "To uniquely identify each record",
+   "To store large text fields",
+   "To index a table automatically",
+   "To allow multiple null values"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km08-p4",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Which SQL statement is used to retrieve data from a table?",
+  "o": [
+   "SELECT",
+   "INSERT",
+   "READ",
+   "UPDATE"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km08-p5",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "What would be the correct data type for student marks?",
+  "o": [
+   "DATE",
+   "VARCHAR",
+   "INT",
+   "AUTO_INCREMENT",
+   "IDENTITY"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p6",
+  "t": "tf",
+  "kt": "KT03",
+  "q": "If you misspell the name of a column, the statement will still run correctly",
+  "a": false
+ },
+ {
+  "id": "km08-p7",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "What is missing in this code: ‘SELECT id, name FROM users WHERE name ____ 'A%'\"",
+  "o": [
+   "IS",
+   "LIKE",
+   "IN",
+   "ANY"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km08-p8",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Which command removes duplicate rows?",
+  "o": [
+   "UNIQUE",
+   "DIFFERENT",
+   "NOT LIKE",
+   "DISTINCT"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km08-p9",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "What would be used to point to a specific database object?",
+  "o": [
+   "FROM",
+   "FIND",
+   "ECHO",
+   "IF"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km08-p10",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Which command restricts the number of rows returned?",
+  "o": [
+   "LIST",
+   "FIRST",
+   "TOP",
+   "LIMIT"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km08-p11",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Which command sorts results in ascending or descending order?",
+  "o": [
+   "GROUP BY",
+   "UPDATE",
+   "ORDER BY",
+   "REARRANGE"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p12",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "How can you insert \"Olsen\" as the \"LastName\" in the \"Students\" table?",
+  "o": [
+   "INSERT INTO Students ('Olsen') INTO LastName",
+   "INSERT ('Olsen') INTO Persons (LastName)",
+   "INSERT INTO Students (LastName) VALUES ('Olsen')",
+   "ADD RECORD LastName = ‘Olsen’ INTO Students"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p13",
+  "t": "tf",
+  "kt": "KT01",
+  "q": "A primary key can contain duplicate values in a table.",
+  "a": false
+ },
+ {
+  "id": "km08-p14",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Which is commonly used in backing up data in a database?",
+  "o": [
+   "Fast backup",
+   "Incremental backup",
+   "Full backup",
+   "Differential backup",
+   "All oof the above"
+  ],
+  "a": 4
+ },
+ {
+  "id": "km08-p16",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "When using ORDER BY, which would be appropriate for having data from largest to lowest",
+  "o": [
+   "ASC",
+   "DESC",
+   "DESCRIPTION",
+   "REVERSE"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km08-p18",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What does a foreign key do?",
+  "o": [
+   "Sorts records in ascending order",
+   "Prevents transactions from committing",
+   "Links tables by referencing the primary key in another table",
+   "Creates a new database"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p19",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "What is an index in a database used for?",
+  "o": [
+   "Storing files",
+   "Encrypting data",
+   "Speeding up query performance",
+   "Printing records"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p20",
+  "t": "tf",
+  "kt": "KT01",
+  "q": "A primary key can contain duplicate values in a table.",
+  "a": false
+ },
+ {
+  "id": "km08-p21",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which type of database stores data in tables with rows and columns?",
+  "o": [
+   "NoSQL database",
+   "Graph database",
+   "Hierarchical database",
+   "Relational database"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km08-p22",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which database uses structured data?",
+  "o": [
+   "Relational database",
+   "NoSQL database",
+   "Graph database",
+   "Hierarchical database"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km08-p24",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which database organises data into a tree-like structure?",
+  "o": [
+   "Relational database",
+   "Graph database",
+   "Hierarchical database",
+   "NoSQL database"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p26",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Which is the correct syntax for removing a database permanently?",
+  "o": [
+   "CLOSE DATABASE",
+   "REMOVE * FROM DATABASE",
+   "DROP DATABASE",
+   "DELETE DATABASE"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p27",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "What is a view in SQL?",
+  "o": [
+   "A backup of a table",
+   "Physical storage of data",
+   "A method to encrypt data",
+   "Virtual table based on a query"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km08-p29",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Which command is used to modify existing data in a table?",
+  "o": [
+   "INSERT",
+   "ALTER",
+   "UPDATE",
+   "SELECT"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p30",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "What would be the correct Data type for a name?",
+  "o": [
+   "VARBINARY",
+   "VARCHAR",
+   "INT",
+   "CHAR"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km08-p31",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Which SQL statement is used to insert new data in a database?",
+  "o": [
+   "ADD RECORD",
+   "ADD NEW",
+   "INSERT NEW",
+   "INSERT INTO"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km08-p32",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "How do you select a column named \"FirstName\" from a table named \"Students\"?",
+  "o": [
+   "SELECT FirstName FROM Students",
+   "SELECT Students.FirstName",
+   "EXTRACT FirstName FROM Students",
+   "READ FirstName FROM Students"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km08-p33",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "With SQL, how do you select all the columns from a table named \"Students\"?",
+  "o": [
+   "SELECT * .Students",
+   "SELECT Students",
+   "SELECT ALL FROM Students",
+   "SELECT * FROM Students"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km08-p34",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "How do you select all the records from a table named \"Students\" where the value of the column \"FirstName\" is \"Peter\"?",
+  "o": [
+   "SELECT * FROM Students WHERE FirstName = ‘Peter’",
+   "SELECT [all] FROM Students WHERE FirstName = 'Peter'",
+   "SELECT [all] FROM Students WHERE FirstName LIKE 'Peter'",
+   "SELECT * FROM Students WHERE FirstName <>'Peter'"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km08-p35",
+  "t": "tf",
+  "kt": "KT03",
+  "q": "The AND operator displays a record if ANY conditions listed are true. The OR operator displays a record if ALL of the conditions listed are true",
+  "a": false
+ },
+ {
+  "id": "km08-p36",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "How do you find someone named Michael Jackson in a table?",
+  "o": [
+   "SELECT FirstName=' Michael', LastName='Jackson' FROM Persons",
+   "SELECT * FROM Users WHERE FirstName=' Michael' AND LastName='Jackson'",
+   "SELECT * FROM Users WHERE FirstName=' Michael' OR LastName='Jackson'",
+   "SEEK * FROM Users WHERE FirstName <> 'Michael' AND LastName <> 'Jackson'"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km08-p37",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "How would you delete a database table?",
+  "o": [
+   "DELETE TABLE",
+   "DROP TABLE",
+   "TERMINATE TABLE",
+   "REMOVE TABLE"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km08-p38",
+  "t": "tf",
+  "kt": "KT02",
+  "q": "The NOT NULL constraint enforces a column to not accept NULL values.",
+  "a": true
+ },
+ {
+  "id": "km08-p39",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which SQL statement is used to create a database table called 'Customers'?",
+  "o": [
+   "CREATE TABLE Customers",
+   "CREATE DATABASE TAB Customers",
+   "CREATE DATABASE TABLE Customers",
+   "CREATE DB Customers"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km08-p40",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which SQL statement is used to add a new column to an existing table?",
+  "o": [
+   "MODIFY",
+   "INSERT",
+   "ALTER",
+   "ADD"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p41",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "What does >= do in this code: SELECT * FROM Students WHERE StudentID >= 16?",
+  "o": [
+   "Finds all students with a student id less than or equal to 16",
+   "Finds all students with a student id more than or equal to 16",
+   "Finds all students with a student id is only equal to 16",
+   "Finds all students with a student id less than 16",
+   "Causes an error because there are two comparators"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km08-p42",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "What is used if an entry has an empty value for a column?",
+  "o": [
+   "BLANK",
+   "0",
+   "NULL",
+   "INVALID",
+   "All the above"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p43",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "What is a nested query?",
+  "o": [
+   "A query inside a query",
+   "A query that replies to another query",
+   "A query that doesn’t work",
+   "A query that is repeated"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km08-p44",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "An SQL statement is terminated with a ____?",
+  "o": [
+   "Full stop",
+   "Bracket",
+   "Semicolon",
+   "Colon"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p45",
+  "t": "tf",
+  "kt": "KT01",
+  "q": "You can query columns in any order?",
+  "a": true
+ },
+ {
+  "id": "km08-p46",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "What is the purpose of the LIMIT clause in SQL?",
+  "o": [
+   "It limits the number of rows returned by the SELECT statement.",
+   "It groups rows with the same values into summary rows.",
+   "It orders the results in ascending or descending order.",
+   "It filters the rows returned by the SELECT statement."
+  ],
+  "a": 0
+ },
+ {
+  "id": "km08-p47",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "How do you filter to show only the rows where the Age is greater than 30?",
+  "o": [
+   "SELECT * FROM Employees WHERE Age > 30;",
+   "SELECT * FROM Employees HAVING Age > 30;",
+   "SELECT * FROM Employees WHERE Age >= 30;",
+   "SELECT * FROM Employees FILTER BY Age > 30;"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km08-p48",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "What is the difference between DATE and DATETIME?",
+  "o": [
+   "DATE can be placed as plain numbers whilst DATETIME must be in quotes",
+   "DATE is an INT whilst DATETIME is a string",
+   "Date is specific to just the day whilst DATETIME records the day and time",
+   "DATE is YYYY-MM-DD whilst DATETIME is DD-MM-YYYY"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km08-p49",
+  "t": "tf",
+  "kt": "KT01",
+  "q": "SQL is an unstructured language.",
+  "a": false
+ },
+ {
+  "id": "km08-p50",
+  "t": "tf",
+  "kt": "KT04",
+  "q": "Queries are faster when there’s more data.",
+  "a": false
+ }
+]

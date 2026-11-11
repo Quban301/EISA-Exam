@@ -1,0 +1,652 @@
+[
+ {
+  "id": "km05-p1",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "A programming language can best be defined as:",
+  "o": [
+   "A natural human language",
+   "A set of rules and norms that govern communicating instructions to a machine or computer",
+   "A type of database",
+   "A hardware component"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p2",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Variables in programming are best described as:",
+  "o": [
+   "Fixed values that never change",
+   "Containers for storing data values with a memory location for a data type",
+   "Hardware registers only",
+   "Functions that return values"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p3",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "The three basic types of flow control structures are:",
+  "o": [
+   "Input, process, output",
+   "Sequential, selection, and iteration (loops)",
+   "Functions, classes, and objects",
+   "Compile, link, execute"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p4",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is defined as Integrated Development Environment?",
+  "o": [
+   "A programming language itself",
+   "An application programmers use to write code, with features like code completion, debugging, and syntax highlighting",
+   "A database management system",
+   "An operating system"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p5",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "In Object-Oriented Programming, the four principles are:",
+  "o": [
+   "Input, output, storage, processing",
+   "Inheritance, polymorphism, abstraction, encapsulation",
+   "Loops, conditions, functions, arrays",
+   "HTML, CSS, JavaScript, SQL"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p6",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Syntax in a programming language refers to:",
+  "o": [
+   "The meaning of the code",
+   "The set of rules that define the structure of a language",
+   "The speed of execution",
+   "The memory usage"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p7",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is a compiled language (requires compilation before execution)?",
+  "o": [
+   "Python",
+   "Perl",
+   "PHP",
+   "C++"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km05-p8",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is an interpreted language that does NOT need compilation into binary format?",
+  "o": [
+   "C",
+   "Java",
+   "Python",
+   "C++"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km05-p9",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Logic programming is a paradigm where program statements express:",
+  "o": [
+   "Only loops and arrays",
+   "Facts and rules about problems within a system of formal logic",
+   "Only graphical user interfaces",
+   "Only database queries"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p10",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Debugging in programming is defined as:",
+  "o": [
+   "Adding new features to code",
+   "Detecting and removing existing and potential errors, defects, or loopholes in code",
+   "Writing documentation",
+   "Compiling the code"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p11",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which type of control flow executes code statements one after the other in order?",
+  "o": [
+   "Selection",
+   "Iteration",
+   "Sequential",
+   "Functional"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km05-p12",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "To write a program in C++, you need:",
+  "o": [
+   "Only a web browser",
+   "A text editor, a compiler, and to understand binary output",
+   "Only a spreadsheet application",
+   "A special C++ smartphone app"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p13",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "In programming, choosing a language should primarily be based on:",
+  "o": [
+   "Its popularity on social media",
+   "Business needs including project type, scalability, security, and available resources",
+   "The programmer's personal preference only",
+   "Alphabetical order of language names"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p14",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Functional programming eliminates:",
+  "o": [
+   "The use of variables",
+   "Data mutation or side effects, using pure functions",
+   "All loops",
+   "The use of functions"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p15",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Learning to code helps students develop which type of thinking?",
+  "o": [
+   "Only memorization skills",
+   "Algorithmic thinking, critical thinking, problem-solving, and logical skills",
+   "Only artistic thinking",
+   "Financial thinking only"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p16",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "An algorithm is best described as:",
+  "o": [
+   "A programming language",
+   "A procedure or formula used for solving a problem, based on conducting a sequence of specified actions",
+   "A type of database",
+   "An IDE"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p17",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which characteristic means an algorithm stops after a finite number of instructions?",
+  "o": [
+   "Precision",
+   "Generality",
+   "Finiteness",
+   "Uniqueness"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km05-p18",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "The common data types in programming include:",
+  "o": [
+   "Only strings and integers",
+   "Integer, floating point, string, Boolean, and nothing (null)",
+   "Only numbers and text",
+   "Binary and hexadecimal only"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p19",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "A Boolean data type represents:",
+  "o": [
+   "Fractional numbers",
+   "Logical true or false",
+   "A sequence of characters",
+   "Whole numbers only"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p20",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Keywords in programming are:",
+  "o": [
+   "Variables the programmer defines",
+   "Predefined, reserved words with special meanings to the compiler that cannot be used as identifiers",
+   "Comments in the code",
+   "Names of functions written by users"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p21",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "The % operator in C programming is used for:",
+  "o": [
+   "Percentage calculation",
+   "Gives remainder of an integer division",
+   "Multiplication",
+   "Exponentiation"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p22",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "An if-statement in programming is:",
+  "o": [
+   "A loop structure",
+   "A conditional statement that tells the computer what to do based on whether a condition is true or false",
+   "A function definition",
+   "A variable declaration"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p23",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which loop type first initializes, then checks the condition, executes the body, and then updates?",
+  "o": [
+   "while loop",
+   "do-while loop",
+   "for loop",
+   "foreach loop"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km05-p24",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "An entry-controlled loop checks the test condition:",
+  "o": [
+   "At the end of the loop body",
+   "Before entering the loop body",
+   "In the middle of the loop",
+   "Never"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p25",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "An array in programming is:",
+  "o": [
+   "A single variable for one value",
+   "A data structure that stores a fixed-size collection of elements of the same data type",
+   "A loop",
+   "A conditional statement"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p26",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "In C, accessing the 10th element of array 'number' is written as:",
+  "o": [
+   "number(10)",
+   "number[10]",
+   "number{10}",
+   "number[9]"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km05-p27",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "A function in programming:",
+  "o": [
+   "Can never be called from other functions",
+   "Is a self-contained module of code that accomplishes a specific task and can be called multiple times",
+   "Must always return a value",
+   "Is only available in Python"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p28",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Functions allow us to keep our variable namespace clean because:",
+  "o": [
+   "Functions share all variables globally",
+   "Local variables only 'live' as long as the function does",
+   "Variables in functions cannot be named",
+   "Functions delete all variables on creation"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p29",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Standard input is typically the:",
+  "o": [
+   "Monitor",
+   "Keyboard",
+   "Hard drive",
+   "Mouse"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p30",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Standard output is typically the:",
+  "o": [
+   "Keyboard",
+   "Printer",
+   "Monitor",
+   "CPU"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km05-p31",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "In Python, arrays are represented as:",
+  "o": [
+   "Tuples only",
+   "Dictionaries",
+   "Lists, which provide similar functionality to arrays in other languages",
+   "Stacks"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km05-p32",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "An environment variable is:",
+  "o": [
+   "A variable only used inside functions",
+   "A variable whose value is set outside the program, typically through the operating system",
+   "A constant that never changes",
+   "A keyword in the programming language"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p33",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "The == relational operator checks if:",
+  "o": [
+   "One value is greater than another",
+   "The values of two operands are equal",
+   "One value is less than or equal to another",
+   "Two values are not equal"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p34",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is an IDE primarily used for Java projects with a drag-and-drop interface?",
+  "o": [
+   "Notepad++",
+   "NetBeans",
+   "Microsoft FrontPage",
+   "Dreamweaver"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p35",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "The do-while loop is classified as an exit-controlled loop because:",
+  "o": [
+   "The condition is checked before the loop body executes",
+   "The loop body always executes at least once, as the condition is checked at the end",
+   "The loop never executes",
+   "The condition is checked in the middle"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p36",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "HTML stands for:",
+  "o": [
+   "High Text Markup Language",
+   "HyperText Markup Language",
+   "Hyper Transfer Markup Language",
+   "Home Terminal Markup Language"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p37",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "SQL was created in the early 1970s at which company?",
+  "o": [
+   "Apple",
+   "Google",
+   "IBM",
+   "Microsoft"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km05-p38",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "C++ builds on C by adding:",
+  "o": [
+   "Database features",
+   "Object-oriented features",
+   "Web development features",
+   "Mobile development features"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p39",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "C# is described as which of the following?",
+  "o": [
+   "A scripting language like PHP",
+   "A strictly object-oriented language designed by Microsoft",
+   "A purely functional language",
+   "An assembly language"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p40",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Python, Perl, and Ruby are classified as:",
+  "o": [
+   "Compiled languages",
+   "Scripting languages that are typically interpreted",
+   "Assembly languages",
+   "Markup languages"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p41",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which web development framework was created by Google?",
+  "o": [
+   "React.js",
+   "Vue.js",
+   "Angular",
+   "Laravel"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km05-p42",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "React.js is primarily used for implementing which layer of an application?",
+  "o": [
+   "Database layer",
+   "The View layer for UI",
+   "Server-side logic",
+   "Operating system functions"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p43",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "The Agile methodology breaks a project into:",
+  "o": [
+   "A single large phase",
+   "Several phases with constant collaboration and continuous improvement at every stage",
+   "Only two phases: planning and execution",
+   "Unlimited phases with no planning"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p44",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "The four main values of the Agile Manifesto include which of the following?",
+  "o": [
+   "Processes and tools over individuals",
+   "Working software over comprehensive documentation",
+   "Contract negotiation over customer collaboration",
+   "Following a plan over responding to change"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p45",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "PostgreSQL differs from MySQL and MariaDB in that it is:",
+  "o": [
+   "Only a NoSQL database",
+   "An object-relational database management system (ORDBMS)",
+   "A proprietary Microsoft product",
+   "A mobile-only database"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p46",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "An advantage of software applications listed in the guide is:",
+  "o": [
+   "They always require heavy hardware",
+   "Enhanced productivity by automating tasks and streamlining workflows",
+   "They reduce creativity",
+   "They eliminate the need for internet"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p47",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "A disadvantage of software applications listed in the guide is:",
+  "o": [
+   "They work in all situations without issues",
+   "Learning curve — some applications require time and effort to learn",
+   "They are always free",
+   "They need no maintenance"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p48",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "In web development, which side does JavaScript primarily run on in client-side scripting?",
+  "o": [
+   "Only on the server",
+   "In the browser (client-side)",
+   "On a dedicated AI server",
+   "Inside the database only"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p49",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "The combination of SQL and an additional programming language is powerful because:",
+  "o": [
+   "SQL alone can build complete standalone applications without other languages",
+   "SQL handles database interaction while the additional language handles application logic and functionality",
+   "The additional language replaces SQL",
+   "They are the same thing"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km05-p50",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "The Flask web framework is built on which programming language?",
+  "o": [
+   "Java",
+   "C#",
+   "Ruby",
+   "Python"
+  ],
+  "a": 3
+ }
+]

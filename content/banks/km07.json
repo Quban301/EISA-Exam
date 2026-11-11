@@ -1,0 +1,652 @@
+[
+ {
+  "id": "km07-p1",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "A modelling language is best defined as:",
+  "o": [
+   "A natural human language",
+   "An artificial language that can express information in a structure defined by a consistent set of rules",
+   "A programming language like Java",
+   "A database query language"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p2",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "The key difference between UML models and UML diagrams is that:",
+  "o": [
+   "They are exactly the same thing",
+   "Models are abstract representations of a system while diagrams provide a visual representation of an aspect of that model",
+   "Diagrams contain code and models do not",
+   "Models are only used during testing"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p3",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which UML diagram type is used to identify common sets of activities that users perform and is particularly useful for developing test plans?",
+  "o": [
+   "Class diagram",
+   "Sequence diagram",
+   "Use case diagram",
+   "Component diagram"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km07-p4",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "In a use case diagram, the 'includes' relationship is indicated by:",
+  "o": [
+   "A solid line with no arrowhead",
+   "A dotted arrow pointing to the common use case",
+   "A solid arrow pointing from the extended to the basic use case",
+   "A dashed line with a hollow arrowhead"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p5",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "The 'extends' relationship in use case diagrams describes:",
+  "o": [
+   "A use case contained in other use cases",
+   "A situation where one use case handles exceptions or variations from the basic use case",
+   "An actor communicating with a use case",
+   "A child use case generalizing a parent"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p6",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "A use case diagram is used to capture requirements from:",
+  "o": [
+   "Only the developer's perspective",
+   "The user's point of view, showing who uses the system and what they want to achieve",
+   "Only the system administrator's view",
+   "The hardware perspective"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p7",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "An activity diagram in UML is basically:",
+  "o": [
+   "A class hierarchy",
+   "A flowchart representing the flow from one activity to another activity",
+   "A database schema",
+   "A deployment topology"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p8",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Swim lanes (partitions) in an activity diagram are used to:",
+  "o": [
+   "Show the timing of messages",
+   "Organize actions by showing which participant is responsible for which actions",
+   "Connect classes",
+   "Define data types"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p9",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "A flow final node in UML 2.0 (shown as a circle with an X) terminates:",
+  "o": [
+   "The entire activity",
+   "Only its own path without ending the overall activity",
+   "All parallel flows simultaneously",
+   "The entire system"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p10",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "A receive signal node with NO incoming flows in an activity diagram means:",
+  "o": [
+   "The node is never used",
+   "The node is always waiting for a signal whenever its containing activity is active",
+   "The node is disabled",
+   "The flow ends here"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p11",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "A class diagram is described as which type of diagram?",
+  "o": [
+   "Behavioural and dynamic",
+   "Static — it represents the static view of an application",
+   "A runtime interaction view",
+   "A deployment view"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p12",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "In UML class visibility, a minus sign (−) before an attribute or method means:",
+  "o": [
+   "Public visibility",
+   "Protected visibility",
+   "Private — only visible inside the namespace that owns it",
+   "Package visibility"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km07-p13",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "The purpose of a class diagram includes which of the following?",
+  "o": [
+   "Showing dynamic interactions over time",
+   "Analysis and design of the static view and base for component and deployment diagrams",
+   "Showing timing constraints",
+   "Modelling concurrent processes"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p14",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "A generalization relationship in UML class diagrams represents:",
+  "o": [
+   "Two classes that have no relationship",
+   "A parent-child (inheritance) relationship where the child inherits from the parent",
+   "A dependency between modules",
+   "A timing constraint"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p15",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "In UML, an interface defines:",
+  "o": [
+   "The internal implementation details of a class",
+   "A set of operations that other model elements must implement",
+   "A database table structure",
+   "A deployment node"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p16",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "A UML constraint is:",
+  "o": [
+   "A programming error",
+   "An expression that restricts the semantics of an element and must always be true",
+   "A type of class",
+   "A component interface"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p17",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "An instance link in an object diagram represents:",
+  "o": [
+   "A class hierarchy",
+   "A connection between two objects, drawn as a solid line",
+   "A generalization relationship",
+   "A timing event"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p18",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "An object that is created from a class is called:",
+  "o": [
+   "A method",
+   "An attribute",
+   "An instance of that class",
+   "A package"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km07-p19",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "A UML template is:",
+  "o": [
+   "A pre-built diagram",
+   "A parameterized model element describing a pattern for a group of model elements; must be bound before use",
+   "A class that cannot be instantiated",
+   "A deployment node"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p20",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "In a sequence diagram, a lifeline is represented by:",
+  "o": [
+   "A horizontal dashed line",
+   "A vertical parallel dashed line showing the object's existence in time",
+   "A solid rectangle",
+   "A bold horizontal arrow"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p21",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "A synchronous message in a sequence diagram is represented by:",
+  "o": [
+   "A dashed line with an open arrowhead",
+   "An arrow with a solid arrowhead — the sender waits for the receiver to process and return",
+   "A filled circle",
+   "A rectangle with a folded corner"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p22",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "An activation bar in a sequence diagram indicates:",
+  "o": [
+   "That an object has been deleted",
+   "That an object is active or instantiated during an interaction; its length indicates the duration",
+   "The start of the system",
+   "A constraint on message timing"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p23",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "A reflexive message in a sequence diagram is:",
+  "o": [
+   "A message sent from a destroyed object",
+   "A message where the caller sends a message to itself, indicated by an arrow starting and ending at the same lifeline",
+   "A return message",
+   "An asynchronous message"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p24",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "The key difference between a communication diagram and a sequence diagram is that:",
+  "o": [
+   "They are completely different in notation",
+   "A communication diagram emphasises the messages exchanged between objects while a sequence diagram emphasises time and order of events",
+   "Communication diagrams use no arrows",
+   "Sequence diagrams have no objects"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p25",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "In a communication diagram, sequence numbers on messages indicate:",
+  "o": [
+   "The class hierarchy",
+   "The order in which messages are exchanged between objects",
+   "Object visibility",
+   "Timing constraints"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p26",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "Communication and sequence diagrams are described as:",
+  "o": [
+   "Completely different in purpose",
+   "Semantically equivalent — they present the same information and can be converted to each other",
+   "Communication diagrams contain code; sequence diagrams do not",
+   "Unrelated UML diagram types"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p27",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "In a timing diagram, time passes on the:",
+  "o": [
+   "y-axis from top to bottom",
+   "x-axis from left to right",
+   "Both axes simultaneously",
+   "z-axis only"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p28",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "A timing diagram is described as being like:",
+  "o": [
+   "A class diagram",
+   "An inverted sequence diagram with time on the x-axis and components on the y-axis",
+   "A package diagram",
+   "A use case diagram"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p29",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "In a timing diagram, a state invariant graphically represents:",
+  "o": [
+   "A message between objects",
+   "The status of an object at a given time",
+   "A class attribute",
+   "A method call"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p30",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "A deadline constraint in real-time timing diagrams specifies:",
+  "o": [
+   "The minimum time between two events",
+   "The maximum time interval between two events; if exceeded, the result is considered incorrect",
+   "The exact duration of a process",
+   "The number of participants"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p31",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "A duration constraint in a timing diagram represents:",
+  "o": [
+   "The start time of an event",
+   "The minimum and maximum duration for which a defined part of the timing diagram can occur",
+   "The class hierarchy",
+   "A package dependency"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p32",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "An interaction overview diagram is a form of which diagram type?",
+  "o": [
+   "Class diagram",
+   "Activity diagram in which the nodes represent interaction diagrams",
+   "Component diagram",
+   "Package diagram"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p33",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "An interaction occurrence in an interaction overview diagram is shown as:",
+  "o": [
+   "A filled black circle",
+   "A reference frame with 'ref' in the top-left corner",
+   "A diamond shape",
+   "A swim lane"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p34",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "The difference between an interaction occurrence and an interaction element is that:",
+  "o": [
+   "They are identical",
+   "An interaction element displays the contents of the referenced diagram inline, while an occurrence only references it",
+   "An occurrence is shown with a dashed border",
+   "Elements are circles and occurrences are squares"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p35",
+  "t": "mcq",
+  "kt": "KT11",
+  "q": "A composite structure diagram depicts:",
+  "o": [
+   "Only class hierarchies",
+   "The internal structure of structured classifiers using parts, ports, and connectors",
+   "Package dependencies",
+   "State transitions"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p36",
+  "t": "mcq",
+  "kt": "KT11",
+  "q": "Ports in composite structure diagrams define:",
+  "o": [
+   "The class name",
+   "The interaction point between a classifier and its environment or internal parts",
+   "The number of methods in a class",
+   "Database fields"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p37",
+  "t": "mcq",
+  "kt": "KT11",
+  "q": "Assembly connectors in composite structure diagrams show that:",
+  "o": [
+   "A class is abstract",
+   "A component requires an interface that another component provides",
+   "Two classes have the same attributes",
+   "A port is private"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p38",
+  "t": "mcq",
+  "kt": "KT12",
+  "q": "A component in UML is described as:",
+  "o": [
+   "A class with no methods",
+   "An encapsulated, reusable, and replaceable part of your software, ranging from the size of a class to a large subsystem",
+   "A use case",
+   "An actor in a system"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p39",
+  "t": "mcq",
+  "kt": "KT12",
+  "q": "In a component diagram, a full circle (ball) represents:",
+  "o": [
+   "A required interface",
+   "A dependency arrow",
+   "A provided interface (an interface created or provided by the component)",
+   "A port"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km07-p40",
+  "t": "mcq",
+  "kt": "KT12",
+  "q": "A required interface of a component describes:",
+  "o": [
+   "The services the component provides to others",
+   "The services a component needs from another class or component to function",
+   "The internal attributes of the component",
+   "The component's life cycle"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p41",
+  "t": "mcq",
+  "kt": "KT12",
+  "q": "A black-box component view shows:",
+  "o": [
+   "The internal implementation details",
+   "How a component looks from the outside, including required and provided interfaces, without showing internal details",
+   "Only the class attributes",
+   "The database tables"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p42",
+  "t": "mcq",
+  "kt": "KT13",
+  "q": "Package diagrams in UML are used to:",
+  "o": [
+   "Model dynamic behaviour",
+   "Show the organization and arrangement of UML elements such as classes, diagrams, or other packages in a hierarchical structure",
+   "Show timing constraints",
+   "Describe state machines"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p43",
+  "t": "mcq",
+  "kt": "KT13",
+  "q": "A key difference between a class and a namespace in programming is that:",
+  "o": [
+   "They are exactly the same",
+   "A namespace is a way of grouping identifiers to avoid clashes without creating instances; a class implies you can create objects from it",
+   "A namespace can have methods",
+   "Classes cannot contain variables"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p44",
+  "t": "mcq",
+  "kt": "KT13",
+  "q": "Package visibility in UML means the element is visible to:",
+  "o": [
+   "All elements in the entire system",
+   "Only elements within the nearest enclosing package",
+   "Only the element itself",
+   "Elements in all packages"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p45",
+  "t": "mcq",
+  "kt": "KT14",
+  "q": "A state machine diagram in UML is used to model:",
+  "o": [
+   "Only the static structure of a system",
+   "The dynamic behaviour of a system by showing states and transitions triggered by events",
+   "Only database schemas",
+   "Package dependencies"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p46",
+  "t": "mcq",
+  "kt": "KT14",
+  "q": "In state machines, an event can be:",
+  "o": [
+   "Only a button click",
+   "A signal, a call, the passing of time, or a change in state",
+   "Only a timer",
+   "Only a database change"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p47",
+  "t": "mcq",
+  "kt": "KT14",
+  "q": "A signal in UML state machine context represents:",
+  "o": [
+   "A synchronous method call",
+   "An asynchronous stimulus dispatched by one object and received by another",
+   "A class attribute",
+   "A package import"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p48",
+  "t": "mcq",
+  "kt": "KT15",
+  "q": "A deployment diagram in UML models:",
+  "o": [
+   "The class hierarchy of a system",
+   "The physical deployment of artifacts on nodes, showing the hardware and software configuration",
+   "Only package structures",
+   "Sequence interactions"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p49",
+  "t": "mcq",
+  "kt": "KT15",
+  "q": "In UML 2, physical elements like files and documents (previously called components) are now referred to as:",
+  "o": [
+   "Components",
+   "Artifacts",
+   "Packages",
+   "Nodes"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km07-p50",
+  "t": "mcq",
+  "kt": "KT12",
+  "q": "Component diagrams support which key software design benefit?",
+  "o": [
+   "Making all components tightly coupled",
+   "Enabling plug-and-play capability through swappable, reusable components with identical provided and required interfaces",
+   "Removing all interfaces",
+   "Eliminating the need for testing"
+  ],
+  "a": 1
+ }
+]

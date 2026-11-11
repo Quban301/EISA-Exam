@@ -1,0 +1,359 @@
+                 100%
+
+Name:  Surname:
+
+National Certificate: Occupational Certificate: Software
+                                Developer
+
+                 ID 118707 LEVEL 5 â€“ 220 CREDITS
+
+                          ASSESSMENT GUIDE
+                              SAQA: 118707
+
+    251201-005-00-KM-09, Software Development Life Cycle,
+                           Programming Languages,
+
+            Algorithms and Security, NQF Level 5, Credits 3
+                             CANDIDATE DETAILS
+
+Candidate Name & Surname:    Email:
+Contact Details:
+
+Candidate Identity Number
+Candidate Physical Address:
+
+Assessor Name & Surname:     Email:
+Assessor Number
+
+Assessor Identity Number
+Work Physical Address:
+
+Moderator Name & Surname:    Email:
+Moderator Number
+
+Moderator Identity Number
+Work Physical Address:
+
+Work Telephone Number:
+                                                           Declaration:
+
+I, __________________________________ (assessor) hereby declare that the information
+contained in the attached documentation is, to my knowledge, correct and valid.
+
+Candidate  Date
+signature
+
+Assessor   Date
+signature
+
+Moderator  Date
+signature
+SECTION A: MULTIPLE CHOICE
+
+Choose only the correct answer by circling the letter which is correct.
+
+Section 1: Software Development Life Cycle (SDLC)
+1. Define the acronym SDLC:
+a. Software drive latency cloud
+b. Software development life cycle
+c. Soft driver license cycle
+d. Software development Lifespan cycle
+2. At what stage is the "User Requirement Specification" (URS) document usually
+completed?
+a. Implementation Phase
+b. Design Phase
+c. Maintenance Phase
+d. Analysis Phase
+3. Which of the following are considered standard phases within the SDLC?
+a. Development
+b. Testing
+c. Maintenance
+d. All of the above
+4. Which document serves as the formal agreement between developers and clients
+regarding system functionality?
+a. Requirements Documentation
+b. Feasibility report
+c. User Interface Design
+d. Source Code Documentation
+5. What is the main goal of the 'Maintenance' phase?
+a. Gathering initial project requirements
+b. Writing the primary source code
+c. Fixing bugs and updating the system post-launch
+d. Designing the final database schema
+6. What does the term 'Scope Creep' refer to in a project?
+a. Uncontrolled expansion of project requirements without extra resources
+b. A bug that slowly uses up system memory
+c. A security flaw allowing unauthorized data access
+d. Deleting old code during maintenance
+7. Which phase is most vital for preventing 'Scope Creep' early on?
+a. Deployment
+b. Development
+c. Requirements
+d. Unit testing
+8. In the V-Model, when does 'Testing' conceptually start?
+a. Once the implementation phase is totally finished
+b. During the requirements phase via Acceptance Test planning
+c. When the first build reaches the QA team
+d. Right after the budget is signed off
+9. True or False: The Maintenance phase is typically the shortest part of the SDLC.
+a. True
+b. False
+10. Which phase focuses on the "worth" or ROI of a project before any technical work
+begins?
+a. Requirements
+b. Testing
+c. Development
+d. Maintenance
+
+Section 2: Methodologies & Project Management
+11. What is the main objective of a "Sprint" in Agile?
+a. Archiving legacy code
+b. Performing final User Acceptance Testing
+c. Completing a specific workload within a set period
+d. Documenting the full system architecture
+12. Identify the option that is NOT an SDLC model:
+a. Waterfall
+b. Performance and Tuning
+c. Agile
+d. RBAC Model
+13. What is a major concern when opting for the Waterfall model?
+a. Testing and coding happen simultaneously
+b. Changes can be added as soon as they are thought of
+c. Very little client input is received during the long development cycle
+d. There are no inherent flaws in the model itself
+14. What is a primary risk when applying Agile to a massive enterprise project?
+a. It is too rigid to handle requirement changes
+b. It takes too much time to get to the testing phase
+c. It demands high user involvement and many skilled developers
+d. It creates too much documentation for developers
+15. What happens during an Agile 'Retrospective'?
+a. The team reviews the previous sprint to improve the next one
+b. Tasks are assigned for the next month
+c. The team demos features to the client
+d. Final technical documentation is written
+16. In Scrum, what is the 'Definition of Done' (DoD) intended for?
+a. Assigning blame for production bugs
+b. Ensuring a shared understanding of when a task is truly finished
+c. Calculating the final project cost
+d. Listing features for the next three months
+17. True or False: Agile projects don't need any formal requirements because they
+change so much.
+a. True
+b. False
+18. True or False: Waterfall is the best choice for projects where requirements change
+daily.
+a. True
+b. False
+
+Section 3: Algorithms & Big O Notation
+19. Which notation represents linear time complexity?
+a. O(1)
+b. O(n)
+c. O(log n)
+d. O(í µí±›2)
+20. You need to find a value in an array that is already sorted. Which is the fastest
+method?
+a. Linear Search
+b. Binary Search
+c. Bubble Sort
+d. Selection Sort
+21. If an algorithm is O(log n), what happens to the time if the input size doubles?
+a. Time doubles
+b. Time quadruples
+c. Time stays exactly the same
+d. Time increases by a very small, constant amount
+22. Which of these is a 'Divide and Conquer' style algorithm?
+a. Merge Sort
+b. Insertion Sort
+c. Bubble Sort
+d. Linear Search
+23. Why is O(n log n) preferred over O(í µí±›2) for large data sets?
+a. O(n log n) is easier to debug
+b. It uses more memory but is faster
+c. It scales better as execution time grows more slowly with input size
+d. n\ log\ n is always a larger number than n^2
+24. What is the Big O complexity of the following code?
+Python
+def find_item(data, target):
+
+   for item in data:
+      if item == target:
+         return True
+
+   return False
+a. O(1)
+b. O(n)
+c. O(log n)
+d. O(í µí±›2)
+25. What is the Big O complexity of this nested loop?
+Python
+def print_pairs(data):
+
+   for i in data:
+      for j in data:
+         print(i, j)
+
+a. O(n)
+b. O(í µí±›2)
+c. O(log n)
+d. O(1)
+26. Calculate the complexity for this specific loop:
+Python
+def process(data):
+
+   for i in data:
+      print(i)
+
+a. O(n)
+b. O(n-1)
+c. O(2n)
+d. All of the above (effectively O(n))
+27. What is the complexity of this math operation?
+Python
+def constant_operation(n):
+   x = 100
+   y = 50
+   print(x + y)
+
+a. O(n)
+b. O(1)
+c. O(í µí±›2)
+d. O(log n)
+
+Section 4: Quality, Testing & Security
+28. If an app fails immediately after an update, what is the first recommended action?
+a. Ask users for better Wi-Fi
+b. Revert to the last stable version (Rollback)
+c. Force the developers to restart the whole project
+d. Charge stakeholders a fee
+29. What is the goal of 'Integration Testing'?
+a. Checking if code follows style guides
+b. Testing the interfaces and interactions between different modules
+c. Testing a single function's return value
+d. End-user usability testing
+30. Which attack involves injecting malicious SQL into form fields?
+a. Ransomware
+b. SQL Injection
+c. Database confusion
+d. App attack
+31. What is the term for injecting malicious scripts into web pages?
+a. Worm
+b. Social engineering
+c. XSS â€“ Cross site scripting
+d. Phishing
+32. What is 'Regression Testing'?
+a. Checking if new changes broke existing, working features
+b. Deleting unused code automatically
+c. Testing on the oldest possible OS
+d. Testing UI colors with a client
+33. What is the primary benefit of 'Code Reviews'?
+a. Replacing the need for QA testing
+b. Sharing knowledge, finding bugs, and maintaining standards
+c. Converting code into an executable
+d. Designing the UI with the client
+34. Which practice involves developers merging their code into a shared mainline
+multiple times a day?
+a. Continuous Integration
+b. Waterfall Deployment
+c. Isolated Development
+d. Manual Consolidation
+35. What is the primary purpose of UML?
+a. Tracking employee hours
+b. Writing test scripts
+c. Providing a visual standard for system structure and behavior
+d. Automatic cloud deployment
+36. True or False: 'Unit Testing' is used to test the entire system as one single unit.
+a. True
+b. False
+
+Section 5: General Requirements & Logic
+37. What is the difference between Functional and Non-Functional requirements?
+a. Functional is mandatory; Non-Functional is optional
+b. Functional describes "what" the system does; Non-Functional describes "how" it performs
+c. Functional is for users; Non-Functional is for developers
+d. There is no real difference
+38. Why is 'Ambiguity' in requirements dangerous?
+a. It leads to different interpretations and incorrect coding
+b. It is too long to read
+c. It is too technical for clients
+d. It is written in a foreign language
+39. What is the difference between Business and User Requirements?
+a. Business defines "why" the project exists; User defines "what" the user needs to do
+b. Business is about the database; User is about the website
+c. Business is for external clients; User is for internal staff
+d. They are the same thing
+40. Why perform 'Requirements Validation' at the end of the phase?
+a. To delete the hardest requirements
+b. To ensure the list is complete, consistent, and meets stakeholder needs
+c. To calculate the project manager's pay
+d. To begin coding as fast as possible
+Section 6: Algorithms, Maintenance, and Deployment
+41. Which category does the "Merge Sort" algorithm fall under?
+a. Searching Algorithm
+b. Sorting Algorithm
+c. Tasting Algorithm
+d. Merge Algorithm
+42. When selecting a programming language for a project, what is a key factor to
+consider?
+a. How many people on the team speak English
+b. Whether the language is considered "difficult"
+c. The team's expertise and the availability of support libraries
+d. All of the above
+43. Which of the following is classified as a "low-level" language?
+a. Java
+b. Python
+c. Assembly
+d. Bash
+44. If you are adding entirely new features to a system after it has been deployed, what
+type of maintenance are you performing?
+a. Corrective maintenance
+b. Perfective maintenance
+c. Adaptive maintenance
+d. Controlling maintenance
+45. During the deployment phase, which tool is used to block unauthorized traffic from
+entering your application based on a list of allowed addresses?
+a. Firewall
+b. Intrusion detection system
+c. Application service gate
+d. All of the Above
+46. What is the primary goal of the 'High-Level Design' (HLD) phase?
+a. To define the overall architecture and main modules of the system
+b. To write specific unit tests
+c. To fix bugs found during integration testing
+d. To conduct the very first user interviews
+47. What is the Big O time complexity of the following code?
+Python
+def nested(data):
+
+   for i in range(len(data)):
+      for j in range(i, len(data)):
+         print(data[i], data[j])
+
+a. O(1)
+b. O(log n)
+c. O(n)
+d. O(í µí±›2)
+48. In the Waterfall model, what is the most frequent cause of 'Scope Creep' in the later
+stages?
+a. Changing the project manager halfway through
+b. Requirements that were poorly defined or misunderstood at the start
+c. The testing phase taking too long
+d. Developers adding features for fun
+49. Look at the complexity graph below. What Big O notation does the steepest line
+(typically representing exponential or quadratic growth) represent?
+
+      O(n)
+
+                                              n
+
+a. O(n)
+b. O(1)
+c. O(í µí±›2)
+d. None of the above
+50. True or False: Integration testing is used to verify that a single, isolated function
+returns the correct value.
+a. True
+b. False
+
+    TOTAL = 50 x 2 = 100
+

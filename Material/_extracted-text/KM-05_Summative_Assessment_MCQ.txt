@@ -1,0 +1,377 @@
+Name:  OUT OF 100%
+       Surname:
+
+               National Certificate: Occupational Certificate:
+                               Software Developer
+
+                       ID 118707 LEVEL 5 – 220 CREDITS
+
+                               ASSESSMENT GUIDE
+                                   SAQA: 118707
+
+       251201-005-00-KM-05, Computing Theory, NQF Level 4, Credits 2
+
+                             CANDIDATE DETAILS
+Candidate Name:               Contact Details:
+Physical Address:             Email:
+Identity Number               Email:
+Tel:                          Email
+Assessor Name:
+Assessor Number
+Moderator Name:
+Moderator Number
+
+Physical Address:
+
+Tel:
+
+Declaration:
+
+I, __________________________________ (assessor) hereby declare that the information contained in the
+attached documentation is, to my knowledge, correct and valid.
+
+Candidate signature           Date
+____________________________  ______________
+Assessor signature            Date
+____________________________  ______________
+Moderator signature           Date
+____________________________  ______________
+KM-05: Computing Theory
+MULTIPLE CHOICE QUESTION PAPER
+
+Total Questions: 50
+Duration: 2 Hours
+Total Marks: 100
+Each Question Counts: 2%
+
+EXAMINATION INSTRUCTIONS
+Read all questions carefully before answering.
+Answer ALL questions.
+Choose the MOST correct answer from the options provided
+Each question has ONLY ONE correct answer.
+Use a blue or black pen only.
+Do NOT use pencil, correction fluid (Tipex), or erasable ink.
+
+If you wish to change the answer:
+Draw a single line (cross out) through the incorrect answer.
+Clearly mark the new answer next to it.
+Do NOT scribble or overwrite answers.
+
+Keep your handwriting neat and readable.
+No cell phones, smart devices, notes, textbooks, or internet access are allowed unless authorised by the
+facilitator.
+Any form of cheating, plagiarism, or communication with other learners during the assessment will result in
+disciplinary action.
+Ensure your name, surname, and date are written clearly on the answer sheet.
+Manage your time wisely. You have 2 hours to complete all 50 questions.
+Do not leave the examination venue without submitting your answer sheet to the invigilator/facilitator.
+Raise your hand if you require assistance from the invigilator.
+1. A programming language can best be defined as:
+         A. A natural human language
+         B. A set of rules and norms that govern communicating instructions to a machine or computer
+         C. A type of database
+         D. A hardware component
+
+2. Variables in programming are best described as:
+         A. Fixed values that never change
+         B. Containers for storing data values with a memory location for a data type
+         C. Hardware registers only
+         D. Functions that return values
+
+3. The three basic types of flow control structures are:
+         A. Input, process, output
+         B. Sequential, selection, and iteration (loops)
+         C. Functions, classes, and objects
+         D. Compile, link, execute
+
+4. Which of the following is defined as Integrated Development Environment?
+         A. A programming language itself
+         B. An application programmers use to write code, with features like code completion, debugging,
+              and syntax highlighting
+         C. A database management system
+         D. An operating system
+
+5. In Object-Oriented Programming, the four principles are:
+         A. Input, output, storage, processing
+         B. Inheritance, polymorphism, abstraction, encapsulation
+         C. Loops, conditions, functions, arrays
+         D. HTML, CSS, JavaScript, SQL
+
+6. Syntax in a programming language refers to:
+         A. The meaning of the code
+         B. The set of rules that define the structure of a language
+         C. The speed of execution
+         D. The memory usage
+
+7. Which of the following is a compiled language (requires compilation before execution)?
+         A. Python
+         B. Perl
+         C. PHP
+         D. C++
+
+8. Which of the following is an interpreted language that does NOT need compilation into binary format?
+         A. C
+         B. Java
+         C. Python
+         D. C++
+
+9. Logic programming is a paradigm where program statements express:
+         A. Only loops and arrays
+         B. Facts and rules about problems within a system of formal logic
+         C. Only graphical user interfaces
+         D. Only database queries
+
+10. Debugging in programming is defined as:
+         A. Adding new features to code
+         B. Detecting and removing existing and potential errors, defects, or loopholes in code
+         C. Writing documentation
+         D. Compiling the code
+
+11. Which type of control flow executes code statements one after the other in order?
+         A. Selection
+         B. Iteration
+         C. Sequential
+         D. Functional
+
+12. To write a program in C++, you need:
+         A. Only a web browser
+         B. A text editor, a compiler, and to understand binary output
+         C. Only a spreadsheet application
+         D. A special C++ smartphone app
+
+13. In programming, choosing a language should primarily be based on:
+         A. Its popularity on social media
+         B. Business needs including project type, scalability, security, and available resources
+         C. The programmer's personal preference only
+         D. Alphabetical order of language names
+
+14. Functional programming eliminates:
+         A. The use of variables
+         B. Data mutation or side effects, using pure functions
+         C. All loops
+         D. The use of functions
+
+15. Learning to code helps students develop which type of thinking?
+         A. Only memorization skills
+         B. Algorithmic thinking, critical thinking, problem-solving, and logical skills
+         C. Only artistic thinking
+         D. Financial thinking only
+
+16. An algorithm is best described as:
+         A. A programming language
+         B. A procedure or formula used for solving a problem, based on conducting a sequence of
+              specified actions
+
+         C. A type of database
+         D. An IDE
+
+17. Which characteristic means an algorithm stops after a finite number of instructions?
+         A. Precision
+         B. Generality
+         C. Finiteness
+         D. Uniqueness
+
+18. The common data types in programming include:
+         A. Only strings and integers
+         B. Integer, floating point, string, Boolean, and nothing (null)
+         C. Only numbers and text
+         D. Binary and hexadecimal only
+
+19. A Boolean data type represents:
+         A. Fractional numbers
+         B. Logical true or false
+         C. A sequence of characters
+         D. Whole numbers only
+
+20. Keywords in programming are:
+         A. Variables the programmer defines
+         B. Predefined, reserved words with special meanings to the compiler that cannot be used as
+              identifiers
+         C. Comments in the code
+         D. Names of functions written by users
+
+21. The % operator in C programming is used for:
+         A. Percentage calculation
+         B. Gives remainder of an integer division
+         C. Multiplication
+         D. Exponentiation
+
+22. An if-statement in programming is:
+         A. A loop structure
+         B. A conditional statement that tells the computer what to do based on whether a condition is
+              true or false
+         C. A function definition
+         D. A variable declaration
+
+23. Which loop type first initializes, then checks the condition, executes the body, and then updates?
+         A. while loop
+         B. do-while loop
+         C. for loop
+         D. foreach loop
+
+24. An entry-controlled loop checks the test condition:
+         A. At the end of the loop body
+         B. Before entering the loop body
+         C. In the middle of the loop
+         D. Never
+
+25. An array in programming is:
+         A. A single variable for one value
+         B. A data structure that stores a fixed-size collection of elements of the same data type
+         C. A loop
+         D. A conditional statement
+
+26. In C, accessing the 10th element of array 'number' is written as:
+         A. number(10)
+         B. number[10]
+         C. number{10}
+         D. number[9]
+
+27. A function in programming:
+         A. Can never be called from other functions
+         B. Is a self-contained module of code that accomplishes a specific task and can be called multiple
+              times
+         C. Must always return a value
+         D. Is only available in Python
+
+28. Functions allow us to keep our variable namespace clean because:
+         A. Functions share all variables globally
+         B. Local variables only 'live' as long as the function does
+         C. Variables in functions cannot be named
+         D. Functions delete all variables on creation
+
+29. Standard input is typically the:
+         A. Monitor
+         B. Keyboard
+         C. Hard drive
+         D. Mouse
+
+30. Standard output is typically the:
+         A. Keyboard
+         B. Printer
+         C. Monitor
+         D. CPU
+
+31. In Python, arrays are represented as:
+         A. Tuples only
+         B. Dictionaries
+         C. Lists, which provide similar functionality to arrays in other languages
+         D. Stacks
+
+32. An environment variable is:
+         A. A variable only used inside functions
+         B. A variable whose value is set outside the program, typically through the operating system
+         C. A constant that never changes
+         D. A keyword in the programming language
+
+33. The == relational operator checks if:
+         A. One value is greater than another
+         B. The values of two operands are equal
+         C. One value is less than or equal to another
+         D. Two values are not equal
+
+34. Which of the following is an IDE primarily used for Java projects with a drag-and-drop interface?
+         A. Notepad++
+         B. NetBeans
+         C. Microsoft FrontPage
+         D. Dreamweaver
+
+35. The do-while loop is classified as an exit-controlled loop because:
+         A. The condition is checked before the loop body executes
+         B. The loop body always executes at least once, as the condition is checked at the end
+         C. The loop never executes
+         D. The condition is checked in the middle
+
+36. HTML stands for:
+         A. High Text Markup Language
+         B. HyperText Markup Language
+         C. Hyper Transfer Markup Language
+         D. Home Terminal Markup Language
+
+37. SQL was created in the early 1970s at which company?
+         A. Apple
+         B. Google
+         C. IBM
+         D. Microsoft
+
+38. C++ builds on C by adding:
+         A. Database features
+         B. Object-oriented features
+         C. Web development features
+         D. Mobile development features
+39. C# is described as which of the following?
+         A. A scripting language like PHP
+         B. A strictly object-oriented language designed by Microsoft
+         C. A purely functional language
+         D. An assembly language
+
+40. Python, Perl, and Ruby are classified as:
+         A. Compiled languages
+         B. Scripting languages that are typically interpreted
+         C. Assembly languages
+         D. Markup languages
+
+41. Which web development framework was created by Google?
+         A. React.js
+         B. Vue.js
+         C. Angular
+         D. Laravel
+
+42. React.js is primarily used for implementing which layer of an application?
+         A. Database layer
+         B. The View layer for UI
+         C. Server-side logic
+         D. Operating system functions
+
+43. The Agile methodology breaks a project into:
+         A. A single large phase
+         B. Several phases with constant collaboration and continuous improvement at every stage
+         C. Only two phases: planning and execution
+         D. Unlimited phases with no planning
+
+44. The four main values of the Agile Manifesto include which of the following?
+         A. Processes and tools over individuals
+         B. Working software over comprehensive documentation
+         C. Contract negotiation over customer collaboration
+         D. Following a plan over responding to change
+
+45. PostgreSQL differs from MySQL and MariaDB in that it is:
+         A. Only a NoSQL database
+         B. An object-relational database management system (ORDBMS)
+         C. A proprietary Microsoft product
+         D. A mobile-only database
+
+46. An advantage of software applications listed in the guide is:
+         A. They always require heavy hardware
+         B. Enhanced productivity by automating tasks and streamlining workflows
+         C. They reduce creativity
+         D. They eliminate the need for internet
+
+47. A disadvantage of software applications listed in the guide is:
+         A. They work in all situations without issues
+         B. Learning curve — some applications require time and effort to learn
+         C. They are always free
+         D. They need no maintenance
+
+48. In web development, which side does JavaScript primarily run on in client-side scripting?
+         A. Only on the server
+         B. In the browser (client-side)
+         C. On a dedicated AI server
+         D. Inside the database only
+
+49. The combination of SQL and an additional programming language is powerful because:
+         A. SQL alone can build complete standalone applications without other languages
+         B. SQL handles database interaction while the additional language handles application logic and
+              functionality
+         C. The additional language replaces SQL
+         D. They are the same thing
+
+50. The Flask web framework is built on which programming language?
+         A. Java
+         B. C#
+         C. Ruby
+         D. Python
+
+Total: 100%
+Hours: 2 hours
+

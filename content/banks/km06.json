@@ -1,0 +1,639 @@
+[
+ {
+  "id": "km06-p1",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What is a core class in programming?",
+  "o": [
+   "A class that only stores data with no methods",
+   "A class written to store key code that a programmer uses many times within a program, making overall code more efficient",
+   "A base class that cannot be subclassed",
+   "A class that only runs once"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p2",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is listed as a core programming concept?",
+  "o": [
+   "Video editing",
+   "Variable declaration, data types, flow control, OOP, and debugging",
+   "Network hardware installation",
+   "Graphic design"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p3",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What does 'branching' allow a program to do?",
+  "o": [
+   "Only repeat code",
+   "Take different paths based on certain conditions, enabling decision-making",
+   "Declare variables",
+   "Stop running"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p4",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Input validation reduces the attack surface of applications by:",
+  "o": [
+   "Encrypting all data by default",
+   "Providing security to certain forms of data by checking incoming data before it is processed",
+   "Deleting all user input",
+   "Blocking all network access"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p5",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is named as a core programming IDE tool?",
+  "o": [
+   "Google Chrome",
+   "IntelliJ IDEA — written in Java, with smart code completion and developer tools",
+   "Microsoft Excel",
+   "Adobe Photoshop"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p6",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "To create a well-structured application, the guide lists which first step?",
+  "o": [
+   "Submit it to the App Store",
+   "Immediately start coding",
+   "Generate an app idea",
+   "Do competitive market research"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km06-p7",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Object-Oriented Programming (OOP) organizes software design around:",
+  "o": [
+   "Functions and logic only",
+   "Data (objects) rather than functions and logic",
+   "Only loops and conditionals",
+   "Hardware components"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p8",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which OOP principle states that all important information is contained inside an object and only select information is exposed?",
+  "o": [
+   "Inheritance",
+   "Polymorphism",
+   "Encapsulation",
+   "Abstraction"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km06-p9",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Inheritance in OOP is described as:",
+  "o": [
+   "The ability to hide data",
+   "Objects being designed to share behaviours and take on more than one form",
+   "The ability of one object to acquire some or all properties of another object, enabling code reuse",
+   "Restricting access to data"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km06-p10",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Polymorphism in OOP allows:",
+  "o": [
+   "Only one type of object to exist",
+   "Objects of different types to pass through the same interface, reducing the need to duplicate code",
+   "Data to be hidden from all external objects",
+   "Classes to only have one method"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p11",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "In OOP, a class is best described as:",
+  "o": [
+   "An instance of an object",
+   "A user-defined data type that acts as the blueprint for individual objects, attributes, and methods",
+   "A runtime value",
+   "A compiled executable"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p12",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Abstraction in OOP is described as:",
+  "o": [
+   "Making all data public",
+   "The process of selecting relevant data from a larger pool to show only details relevant to the object",
+   "Creating multiple instances of a class",
+   "Sharing all methods between classes"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p13",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Good programming logic requires which of the following practices?",
+  "o": [
+   "Reinventing the wheel for every problem",
+   "Using data structures, clean and refactored code, structured code, and practising thinking in small problems",
+   "Using only one programming language",
+   "Avoiding all frameworks"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p14",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "A variable in programming is a name given to:",
+  "o": [
+   "A function only",
+   "A computer memory location in order to store data; it acts as a container",
+   "A hardware register",
+   "A network address"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p15",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which type of variable is declared outside of a function and can be accessed from any part of the program?",
+  "o": [
+   "Local variable",
+   "Instance variable",
+   "Class variable",
+   "Global variable"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km06-p16",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "The For Each Next loop in Visual Basic differs from the For Next loop in that:",
+  "o": [
+   "For Each Next uses indexes",
+   "For Each Next passes through the elements in a set, not the indexes",
+   "For Each Next only works with numbers",
+   "For Next is not a valid loop"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p17",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "User Interface (UI) design focuses on:",
+  "o": [
+   "Backend server logic only",
+   "Anticipating what users need to do and ensuring the interface has elements that are easy to access, understand, and use",
+   "Only visual aesthetics with no usability consideration",
+   "Database schema design"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p18",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Which UI design best practice states that the interface should not draw attention to itself?",
+  "o": [
+   "Make the interface as complex as possible",
+   "Keep the interface simple; the best interfaces are almost invisible to the user",
+   "Use as many colours as possible",
+   "Add as many features as possible"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p19",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "The Select Case statement in programming is best used when:",
+  "o": [
+   "You need to handle only one condition",
+   "You want to execute code blocks dependent on the value of a single variable or expression",
+   "You need nested loops",
+   "You need to declare variables"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p20",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Data storage in software applications can involve:",
+  "o": [
+   "Only RAM storage",
+   "Databases (such as using SQL) or files on the user's device",
+   "Only cloud storage",
+   "Only cookies"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p21",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Two key properties that distinguish a web application from a traditional website are:",
+  "o": [
+   "A one-to-one relationship with each user and ability to permanently change stored data",
+   "Only displaying static content",
+   "Only using HTML",
+   "Requiring no internet connection"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km06-p22",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Input validation should be applied at which two levels?",
+  "o": [
+   "Physical and digital",
+   "Syntactical (correct syntax of structured fields) and semantic (correctness in a business context)",
+   "Only at the database level",
+   "Only at the UI level"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p23",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "An HTML form (web form) is:",
+  "o": [
+   "A type of database",
+   "An online page that allows for user input, rendered in browsers using HTML",
+   "A CSS styling rule",
+   "A JavaScript function"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p24",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Allow list validation is preferred over block list because:",
+  "o": [
+   "Block lists are easier to maintain",
+   "Allow listing defines exactly what IS authorized; block lists are easily bypassed and may block legitimate input like O'Brian",
+   "Block lists are more secure",
+   "Allow lists require less code"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p25",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "The primary purpose of feedback to users in web applications is:",
+  "o": [
+   "To distract the user",
+   "To inform the user about the status of their actions, including whether input is accepted or incorrect",
+   "To display advertising",
+   "To reset the form automatically"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p26",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Which of the following is listed as a tool for creating web applications?",
+  "o": [
+   "Adobe Photoshop",
+   "GitHub and jQuery",
+   "Microsoft Excel",
+   "Apache Open Office"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p27",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "A web application is defined as:",
+  "o": [
+   "A desktop-only software",
+   "A computer program that utilizes web browsers and web technology to perform tasks over the Internet",
+   "An application that runs without internet",
+   "A mobile-only application"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p28",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Server-side scripts in web applications handle:",
+  "o": [
+   "Only visual display",
+   "The storage and retrieval of information",
+   "Keyboard input only",
+   "Network hardware management"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p29",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "A benefit of web applications over desktop applications is:",
+  "o": [
+   "They require specific operating systems",
+   "They run on multiple platforms regardless of OS or device as long as the browser is compatible",
+   "They are always faster",
+   "They require large local storage"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p30",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "The application life cycle for web components includes which first step?",
+  "o": [
+   "Deploy the application",
+   "Package the application",
+   "Develop the web component code",
+   "Submit to the app store"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km06-p31",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "A graphical user interface (GUI) is listed under which category of user interfaces?",
+  "o": [
+   "Command line interface (CLI)",
+   "Natural language interface",
+   "Graphical user interface (GUI)",
+   "Voice user interface (VUI)"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km06-p32",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "HTML5 is a cooperation between which two organizations?",
+  "o": [
+   "Microsoft and Apple",
+   "W3C (World Wide Web Consortium) and WHATWG (Web Hypertext Application Technology Working Group)",
+   "Google and Facebook",
+   "IBM and Oracle"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p33",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "Which new feature in HTML5 allows embedding audio or video without third-party plugins?",
+  "o": [
+   "<frame> tag",
+   "<embed> tag only",
+   "<audio> and <video> elements",
+   "<object> tag only"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km06-p34",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "The HTML5 <canvas> element supports:",
+  "o": [
+   "Only text content",
+   "A two-dimensional drawing surface that can be programmed with JavaScript",
+   "Database storage",
+   "Network requests"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p36",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "The five key HTML5 structural elements used to organize page content are:",
+  "o": [
+   "div, span, p, table, a",
+   "header, nav, main, aside, footer",
+   "input, form, button, label, select",
+   "h1, h2, h3, h4, h5"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p37",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "The simplest HTML5 validation feature that makes an input mandatory is:",
+  "o": [
+   "The 'optional' attribute",
+   "The 'required' attribute",
+   "The 'validate' attribute",
+   "The 'mandatory' attribute"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p38",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "In HTML5 graphics, which two types exist?",
+  "o": [
+   "PNG and JPEG",
+   "Canvas and Scalable Vector Graphics (SVG)",
+   "GIF and BMP",
+   "TIFF and WebP"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p39",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "CSS stands for:",
+  "o": [
+   "Computer Style Sheets",
+   "Cascading Style Sheets",
+   "Creative Styling System",
+   "Coloured Style Sheets"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p40",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "A CSS selector points to:",
+  "o": [
+   "The CSS file name",
+   "The HTML element you want to style",
+   "A JavaScript function",
+   "A database table"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p41",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "The Document Object Model (DOM) is:",
+  "o": [
+   "A programming language",
+   "A programming interface for web documents that represents the page as nodes and objects so programs can change structure, style, and content",
+   "A type of CSS selector",
+   "A database schema"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p42",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "Which CSS position value is the default and does NOT respond to left, right, top, or bottom properties?",
+  "o": [
+   "relative",
+   "absolute",
+   "fixed",
+   "static"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km06-p43",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "In a fluid (%) layout, elements are sized using percentages which allows the layout to:",
+  "o": [
+   "Stay fixed regardless of screen size",
+   "Stretch, expand, or contract to the size of the user's device",
+   "Overflow on all screens",
+   "Only work on mobile devices"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p44",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "CSS animations consist of two components:",
+  "o": [
+   "A font and a colour",
+   "A style describing the animation and a set of keyframes indicating start/end states",
+   "A selector and a property",
+   "An element and a class"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p45",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "An advantage of CSS mentioned in the guide is:",
+  "o": [
+   "It requires separate styling for each HTML page",
+   "CSS saves time — you can write CSS once and reuse the same sheet in multiple HTML pages",
+   "CSS is not supported in modern browsers",
+   "CSS can only change font colours"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p46",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "JavaScript was first known as:",
+  "o": [
+   "Java",
+   "LiveScript",
+   "EcmaScript",
+   "JScript"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p47",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "Client-side JavaScript is used when the script is:",
+  "o": [
+   "Only run on the server",
+   "Included in or referenced by an HTML document, executed by the browser",
+   "Stored in a database",
+   "Compiled to binary"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p48",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "A key advantage of JavaScript is:",
+  "o": [
+   "It requires full page reloads for all actions",
+   "Less server interaction — you can validate user input before sending to the server, reducing server load",
+   "It cannot handle user events",
+   "It only works in Internet Explorer"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p49",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "JavaScript animations can handle things CSS cannot, such as:",
+  "o": [
+   "Changing font colours",
+   "Moving along a complex path with a timing function different from Bezier curves, or animations on a canvas",
+   "Only fading elements in or out",
+   "Changing background colours"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km06-p50",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "The <IMG> element's ALT attribute is used for:",
+  "o": [
+   "Setting image size",
+   "Providing alternate text for the image for those who cannot see graphics",
+   "Setting image borders",
+   "Linking to another page"
+  ],
+  "a": 1
+ }
+]

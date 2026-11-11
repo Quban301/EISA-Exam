@@ -1,0 +1,384 @@
+Name:  OUT OF 100%
+       Surname:
+
+                      National Certificate: Occupational Certificate:
+                                      Software Developer
+
+                              ID 118707 LEVEL 5 – 220 CREDITS
+
+                                      ASSESSMENT GUIDE
+                                          SAQA: 118707
+
+251201-005-00-KM-02, Desktop and Professional Software to Communicate and Visualise
+                                  Information, NQF Level 4, Credits 8
+
+                                  CANDIDATE DETAILS
+Candidate Name:               Contact Details:
+Physical Address:             Email:
+Identity Number               Email:
+Tel:                          Email
+Assessor Name:
+Assessor Number
+Moderator Name:
+Moderator Number
+
+Physical Address:
+
+Tel:
+
+Declaration:
+
+I, __________________________________ (assessor) hereby declare that the information contained in the
+attached documentation is, to my knowledge, correct and valid.
+
+Candidate signature           Date
+____________________________  ______________
+Assessor signature            Date
+____________________________  ______________
+Moderator signature           Date
+____________________________  ______________
+KM-02: Desktop and Professional Software to Communicate and Visualise Information
+MULTIPLE CHOICE QUESTION PAPER
+
+Total Questions: 50
+Duration: 2 Hours
+Total Marks: 100
+Each Question Counts: 2%
+
+EXAMINATION INSTRUCTIONS
+Read all questions carefully before answering.
+Answer ALL questions.
+Choose the MOST correct answer from the options provided
+Each question has ONLY ONE correct answer.
+Use a blue or black pen only.
+Do NOT use pencil, correction fluid (Tipex), or erasable ink.
+
+If you wish to change the answer:
+Draw a single line (cross out) through the incorrect answer.
+Clearly mark the new answer next to it.
+Do NOT scribble or overwrite answers.
+
+Keep your handwriting neat and readable.
+No cell phones, smart devices, notes, textbooks, or internet access are allowed unless authorised by the
+facilitator.
+Any form of cheating, plagiarism, or communication with other learners during the assessment will result in
+disciplinary action.
+Ensure your name, surname, and date are written clearly on the answer sheet.
+Manage your time wisely. You have 2 hours to complete all 50 questions.
+Do not leave the examination venue without submitting your answer sheet to the invigilator/facilitator.
+Raise your hand if you require assistance from the invigilator.
+1. What does the abbreviation TCP/IP stand for?
+         A. Transfer Control Protocol / Internet Protocol
+         B. Total Computer Protocol / Internet Provider
+         C. Transmission Cable Protocol / Internal Process
+         D. Text Communication Protocol / Image Protocol
+
+2. What is the function of a modem when connecting to an ISP?
+         A. It stores web pages locally
+         B. It converts digital signals to analogue and analogue signals to digital
+         C. It blocks viruses from the network
+         D. It increases the size of the hard drive
+
+3. In ADSL (Asymmetric Digital Subscriber Line), how do download and upload speeds compare?
+         A. Upload speed is higher than download speed
+         B. Download speed is higher than upload speed
+         C. Download and upload speeds are exactly the same
+         D. Neither download nor upload is possible
+
+4. A website is best defined as:
+         A. A single web page only
+         B. A collection of web pages and related content identified by a common domain name and
+              published on at least one web server
+         C. A type of email program
+         D. A physical server in a data centre
+
+5. Which of the following is described as an old, slow way of connecting to the internet that uses a phone
+    line and cannot support video/audio chat?
+         A. Broadband
+         B. Fibre optic
+         C. Dialup connection
+         D. Satellite
+
+6. In the context of digital learning, what does MOOC stand for?
+         A. Mobile Online Open Class
+         B. Massive Open Online Course
+         C. Managed Offline Online Course
+         D. Multiple Open Operating Course
+
+7. Which type of virtual meeting allows participants to connect using only a telephone or cell phone line,
+    where only their voices are heard?
+         A. Videoconferencing
+         B. Web conferencing
+         C. Teleconferencing
+         D. Webinar
+8. According to the guide, which year was the World Wide Web (www) technology launched?
+         A. 1970
+         B. 1980
+         C. 1990
+         D. 1995
+
+9. Which Microsoft application is identified as an electronic spreadsheet program?
+         A. Word
+         B. Excel
+         C. Access
+         D. PowerPoint
+
+10. Which Microsoft product is given as a common example of a desktop database?
+         A. Excel
+         B. Access
+         C. Outlook
+         D. OneNote
+
+11. Which presentation tool is described as a cloud-based service for presenting ideas from a virtual
+    canvas?
+         A. Google Slides
+         B. Haiku Deck
+         C. Prezi
+         D. Sway
+
+12. An electronic document is best described as:
+         A. Any printed paper output only
+         B. Any electronic media content intended to be used in electronic form or as printed output
+         C. A computer program or system file
+         D. A type of hardware device
+
+13. What is a key feature of an Electronic Meeting System (EMS) that helps overcome limitations of face-
+    to-face meetings?
+         A. It eliminates the need for any software
+         B. Electronic brainstorming, often in an anonymous format, with voting and discussion tools
+         C. It requires all participants to be in one room
+         D. It only works with paper documents
+
+14. Which is listed as a benefit of email as a form of electronic communication?
+         A. It requires postage stamps
+         B. Ease of usage and it is completely free
+         C. It can only send plain text
+         D. It works without the internet
+
+15. The microblogging service Twitter originally allowed short messages of how many characters?
+         A. More than 140 characters
+         B. Exactly 280 characters
+         C. Unlimited characters
+         D. Only 50 characters
+
+16. What does a Fax machine primarily do?
+         A. Plays audio files
+         B. Scans a document electronically and broadcasts signals over a telephone line so a copy is
+              replicated at the receiving end
+         C. Stores files in the cloud
+         D. Edits video footage
+
+17. What is the main difference between moving and copying a file?
+         A. Moving creates a duplicate; copying deletes the original
+         B. Moving deletes the original and places it elsewhere; copying makes a duplicate in another
+              location
+         C. There is no difference
+         D. Copying always changes the file name
+
+18. Which keyboard shortcut opens File Explorer in Windows?
+         A. Win + E
+         B. Ctrl + A
+         C. Alt + F4
+         D. Win + D
+
+19. When dragging a file from a USB memory stick to your home folder (a different device), what happens
+    by default?
+         A. The file is deleted
+         B. The file is moved
+         C. The file is copied
+         D. Nothing happens
+
+20. To format a floppy diskette at the MS-DOS prompt, which command is used?
+         A. format a:
+         B. del a:
+         C. copy a:
+         D. dir a:
+
+21. Which characters can NOT be used in a folder name?
+         A. Letters and numbers
+         B. Slashes, colons, semicolons, dashes, or periods
+         C. Spaces
+         D. Capital letters
+
+22. Which keyboard shortcut is used to undo an action?
+         A. Ctrl + Z
+         B. Ctrl + C
+         C. Ctrl + V
+         D. Ctrl + P
+
+23. To open a folder on the desktop using a mouse, you place the pointer over it and then:
+         A. Single-click once
+         B. Double-click (click twice in rapid succession on the left mouse button)
+         C. Right-click and choose Delete
+         D. Press the spacebar
+
+24. If desktop icons are not showing, how can you restore the Recycle Bin icon?
+         A. Reinstall Windows
+         B. Go to Settings > Personalization > Themes > Desktop icon settings and check the Recycle Bin
+              box
+         C. Format the hard drive
+         D. Buy a new monitor
+
+25. Which keyboard shortcut selects all text in a Word document?
+         A. Ctrl + A
+         B. Ctrl + S
+         C. Ctrl + X
+         D. Ctrl + B
+
+26. To select a single word in Word quickly, you should:
+         A. Press Enter
+         B. Double-click that word
+         C. Right-click and choose Delete
+         D. Press the spacebar twice
+
+27. In the Find and Replace feature, which option changes every occurrence of a word at once?
+         A. Find Next
+         B. Replace
+         C. Replace All
+         D. Match case
+
+28. When inserting text, what does Overtype mode do?
+         A. Adds new text without affecting existing text
+         B. Replaces the text you type over as you type in new text
+         C. Deletes the entire document
+         D. Changes the font automatically
+
+29. To use different page-number formats in different sections of a document, you must first:
+         A. Delete the header
+         B. Create a section break (e.g., Layout > Breaks > Next Page) and deselect Link to Previous
+         C. Change the font size
+         D. Save the file as a PDF
+
+30. Which tool is used to copy formatting from one piece of text and apply it to another?
+         A. Format Painter
+         B. Find and Replace
+         C. Spell Checker
+         D. Track Changes
+
+31. According to the guide, Word deals with formatting on which three levels?
+         A. Files, folders, and drives
+         B. Characters, paragraphs, and sections
+         C. Headings, footers, and margins
+         D. Fonts, colours, and sizes
+
+32. The keyboard shortcut Ctrl+B in Word is used to:
+         A. Toggle bold on and off
+         B. Toggle italics on and off
+         C. Underline text
+         D. Change case
+
+33. What does CSS stand for in the context of stylesheets?
+         A. Computer Style System
+         B. Cascading Style Sheets
+         C. Central Style Source
+         D. Coded Style Standard
+
+34. Which menu path is used in Word to insert a special symbol?
+         A. Home > Replace
+         B. Insert > Symbol
+         C. Design > Page Borders
+         D. References > Insert Table of Figures
+
+35. In a mail merge, what is the list of names and data (e.g., an Excel spreadsheet or Outlook contacts)
+    called?
+         A. The merge field
+         B. The data source
+         C. The main document
+         D. The bookmark
+
+36. Before you can create a table of figures in Word, you must first:
+         A. Print the document
+         B. Add captions to all the figures and tables you want included
+         C. Insert page numbers
+         D. Change the page orientation
+
+37. What is the purpose of a bookmark in Word?
+         A. To change the font colour
+         B. To mark a place that you want to find again easily
+         C. To delete a paragraph
+         D. To merge two documents
+38. When Track Changes is on, what is stored in the document's markup?
+         A. Only the final version
+         B. Every change to the document along with the user who performed the change
+         C. Only spelling errors
+         D. Nothing is stored
+
+39. To accept all tracked changes in a document, you select:
+         A. Review > Reject Change > Reject All Changes
+         B. Review > Accept Change > Accept All Changes
+         C. Home > Replace All
+         D. Insert > Bookmark
+
+40. In page layout / desktop publishing, what is a 'bleed'?
+         A. A spelling error
+         B. The area outside the trim that artwork extends into, usually set to one-eighth inch (.125")
+         C. A type of font
+         D. The space between paragraphs
+
+41. Which two programs are named as the most popular page layout programs in desktop publishing?
+         A. Microsoft Word and Notepad
+         B. Adobe InDesign and QuarkXPress
+         C. Excel and Access
+         D. Google Slides and Prezi
+
+42. Where should the bulk of text entry be done before laying out a document in a page layout program?
+         A. In a word processor
+         B. Directly in the page layout program only
+         C. In a spreadsheet
+         D. In an email client
+
+43. Layout design is best described as:
+         A. The process of writing computer code
+         B. The process of arranging visual elements such as text, images, and shapes on a given page
+         C. A method of formatting a hard drive
+         D. A way to send emails
+
+44. In layout design, what is 'white space'?
+         A. Text that is coloured white
+         B. The blank space between elements, which can draw attention to an element and make it stand
+              out
+         C. A type of font
+         D. The border around a page
+
+45. Which design principle places the highest emphasis on the most important focal point to guide the user
+    through an image?
+         A. Proximity
+         B. Visual hierarchy
+         C. Contrast
+         D. Balance
+
+46. A SmartArt graphic is used to:
+         A. Format a hard drive
+         B. Quickly and easily make a visual representation of your information
+         C. Send a fax
+         D. Check spelling
+
+47. A text box is best described as:
+         A. A physical box for storing documents
+         B. A section or object on a page that allows a user to enter text
+         C. A type of printer
+         D. A keyboard shortcut
+
+48. What is animation defined as in the guide?
+         A. A type of spreadsheet
+         B. The illusion of motion, created through a series of still drawings, poses, or images viewed
+              rapidly one after another
+         C. A method of printing
+         D. A network protocol
+
+49. What is the key difference between 2D and 3D animation?
+         A. 2D has width and height (flat); 3D adds depth, plus shadows, shading, and perspective
+         B. 2D is always more expensive than 3D
+         C. 3D can only be done by hand
+         D. There is no difference
+
+50. A presentation program (presentation software) has which three major functions?
+         A. Printing, scanning, and faxing
+         B. An editor for text, a method for inserting/manipulating graphics and media, and a slide-show
+              system to display content
+         C. Email, browsing, and chatting
+         D. Formatting, partitioning, and defragmenting
+
+Total: 100%
+Hours: 2 hours
+

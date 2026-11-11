@@ -1,0 +1,14 @@
+{
+  "name": "eisa-learning-platform",
+  "version": "1.0.0",
+  "description": "Interactive EISA exam-prep platform for the Occupational Certificate: Software Developer (SAQA 118707)",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "validate": "node tools/validate-content.js",
+    "add-user": "node scripts/add-user.js",
+    "users": "node scripts/list-users.js"
+  },
+  "engines": { "node": ">=18" }
+}

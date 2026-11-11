@@ -1,0 +1,581 @@
+[
+ {
+  "id": "km11-p1",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What does 4IR stand for?",
+  "o": [
+   "Fourth Internet Revolution",
+   "Fourth Industrial Revolution",
+   "Future Industry Reformation",
+   "Fourth Integrated Revolution"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p2",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which previous revolution did 4IR build upon?",
+  "o": [
+   "The Agricultural Revolution",
+   "The Steam Revolution",
+   "The Digital Revolution",
+   "The Industrial Revolution"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km11-p3",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What is the key characteristic of 4IR technologies?",
+  "o": [
+   "They replace all human workers permanently",
+   "They blur the line between the digital and physical world",
+   "They only affect the manufacturing sector",
+   "They are limited to developed countries"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p4",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What does AI stand for?",
+  "o": [
+   "Automated Integration",
+   "Advanced Infrastructure",
+   "Artificial Intelligence",
+   "Automated Interaction"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km11-p5",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Machine Learning (ML) is best described as:",
+  "o": [
+   "A programming language for robots",
+   "A subset of AI that lets programs learn from new data without being reprogrammed",
+   "A cloud storage solution",
+   "A cybersecurity tool"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p6",
+  "t": "tf",
+  "kt": "KT01",
+  "q": "We are in the 5th Industrial Revolution?",
+  "a": false
+ },
+ {
+  "id": "km11-p7",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What does Deep Learning absorb to learn complex patterns?",
+  "o": [
+   "Only structured spreadsheet data",
+   "Huge volumes of unstructured data such as text, images and video",
+   "Only numerical datasets",
+   "Pre-written programming rules"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p8",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Cybersecurity protects systems and networks across which three layers?",
+  "o": [
+   "Hardware, software and users",
+   "People, processes and technology",
+   "Cloud, mobile and desktop",
+   "Servers, routers and browsers"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p9",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What does IoT stand for?",
+  "o": [
+   "Integration of Technology",
+   "Industry of Tools",
+   "Internet of Things",
+   "Interface of Technology"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km11-p10",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "RPA software bots are primarily used to:",
+  "o": [
+   "Design mobile applications",
+   "Automate repetitive GUI-based tasks to reduce manual effort",
+   "Build machine learning models",
+   "Manage cloud infrastructure"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p13",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What does RPA stand for?",
+  "o": [
+   "Remote Processing Application",
+   "Robotic Process Automation",
+   "Rapid Program Analysis",
+   "Real-time Processing Algorithm"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p14",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is a subset of Artificial Intelligence?",
+  "o": [
+   "Cloud Computing",
+   "Cybersecurity",
+   "Machine Learning",
+   "Data Storage"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km11-p15",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "What is QA automation used for?",
+  "o": [
+   "Designing user interfaces",
+   "Running tests on software being developed",
+   "Managing cloud storage",
+   "Creating programming languages"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p16",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "E-waste refers to:",
+  "o": [
+   "Digital data deleted from a server",
+   "Discarded electrical or electronic devices at the end of their useful life",
+   "Electronic marketing waste",
+   "Errors in electronic communication"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p17",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "What is CSS used for in web development?",
+  "o": [
+   "Adding interactivity to a website",
+   "Controlling presentation, formatting, and layout",
+   "Storing website databases",
+   "Connecting to internet servers"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p18",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which programming language is 'write once, run anywhere' and runs on the JVM?",
+  "o": [
+   "Python",
+   "C#",
+   "Java",
+   "JavaScript"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km11-p19",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which language runs directly in the browser and powers web interactivity?",
+  "o": [
+   "SQL",
+   "C++",
+   "Python",
+   "JavaScript"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km11-p20",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "JavaScript was invented by Brendan Eich and released in which year?",
+  "o": [
+   "1990",
+   "1995",
+   "2000",
+   "2005"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p21",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which HTML version became the current standard in 2014?",
+  "o": [
+   "HTML 3.2",
+   "HTML 4.0",
+   "HTML 4.5",
+   "HTML 5.0"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km11-p22",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which language is best suited to Windows, web and game development within the Microsoft ecosystem?",
+  "o": [
+   "Java",
+   "C++",
+   "Python",
+   "C#"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km11-p23",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Disruptive thinking is defined as:",
+  "o": [
+   "Breaking company rules deliberately",
+   "Thinking that challenges the traditional way of doing things to drive transformational innovation",
+   "Disrupting competitors' products",
+   "Avoiding the use of new technology"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p24",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which operating system dominates servers and supercomputing?",
+  "o": [
+   "Windows Server",
+   "macOS",
+   "Android",
+   "Linux"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km11-p25",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which mobile operating system holds approximately 72% of global market share?",
+  "o": [
+   "iOS",
+   "Android",
+   "Windows Mobile",
+   "HarmonyOS"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p26",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which of the following is NOT listed as a level of MS Office proficiency?",
+  "o": [
+   "Fundamental",
+   "Proficient",
+   "Expert",
+   "Advanced"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km11-p27",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "The Afro-centric approach to 4IR means:",
+  "o": [
+   "Rejecting all foreign technology",
+   "Importing solutions from other continents unchanged",
+   "Taking the best from global products and adapting them to solve African challenges locally",
+   "Only using software made in Africa"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km11-p28",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Which philosophy is linked to community-centred technology solutions in the Afro- centric context?",
+  "o": [
+   "Kaizen",
+   "Ubuntu",
+   "Agile",
+   "Lean"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p29",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Emotional Intelligence (EQ) falls under which category of skills?",
+  "o": [
+   "Technical hard skills",
+   "Soft skills",
+   "Computing knowledge",
+   "QA automation skills"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p31",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is NOT a concern related to IoT growth?",
+  "o": [
+   "Privacy",
+   "Security",
+   "Cost of internet access",
+   "Both privacy and security are concerns"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km11-p32",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "Which type of communication includes body language, tone of voice and facial expressions?",
+  "o": [
+   "Written communication",
+   "Verbal communication",
+   "Non-verbal communication",
+   "Visual communication"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km11-p33",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "Poor communication in the workplace can result in:",
+  "o": [
+   "Faster project delivery",
+   "Missed deadlines, rework, conflict and low morale",
+   "Stronger team relationships",
+   "Reduced project costs"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p34",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "What does BRS stand for in software development?",
+  "o": [
+   "Basic Runtime System",
+   "Business Requirement Specifications",
+   "Backend Resource Schema",
+   "Business Reporting Standards"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p35",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "What does ERP stand for",
+  "o": [
+   "Effective Resource Procurement",
+   "Erotic Roleplay",
+   "Engineering Resource Planning",
+   "Enterprise Resource Planning"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km11-p36",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "What is open source?",
+  "o": [
+   "Software sold at a low price",
+   "A government-run internet programme",
+   "An operating system developed by Microsoft",
+   "Source code made freely available"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km11-p38",
+  "t": "mcq",
+  "kt": "KT14",
+  "q": "Customer service covers support given:",
+  "o": [
+   "Only after a product is delivered",
+   "Only during the sale",
+   "Before, during and after a product or service is delivered",
+   "Only when a complaint is received"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km11-p39",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "Which of the following is an INTRAPERSONAL skill?",
+  "o": [
+   "Conflict resolution and negotiation",
+   "Building trust and maintaining healthy relationships",
+   "Adapting communication style to different people",
+   "Resilience: bouncing back from setbacks and failures"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km11-p40",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "What is the purpose of design thinking?",
+  "o": [
+   "To create artistic designs for products",
+   "To help people find solutions to customer problems through empathy and prototyping",
+   "To train employees in graphic design",
+   "To develop marketing strategies"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p41",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "What is a key principle of teamwork in the workplace?",
+  "o": [
+   "Each person works independently",
+   "Common goals and collaboration",
+   "Competition between team members",
+   "One person makes all decisions"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p42",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "Which of the following is a barrier to communication?",
+  "o": [
+   "Clear language",
+   "Active listening",
+   "Language differences and noise",
+   "Open-door policies"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km11-p43",
+  "t": "mcq",
+  "kt": "KT12",
+  "q": "What does a job description typically include?",
+  "o": [
+   "Employee personal details only",
+   "Purpose, job and person specification, content, and alignment to performance standards",
+   "Only the salary information",
+   "A list of company products"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p44",
+  "t": "mcq",
+  "kt": "KT14",
+  "q": "What is customer care focused on?",
+  "o": [
+   "Maximising sales at all costs",
+   "Meeting and exceeding customer needs and ensuring satisfaction",
+   "Reducing the number of customers",
+   "Automating all customer interactions"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p45",
+  "t": "mcq",
+  "kt": "KT11",
+  "q": "What is the purpose of an agenda in a meeting?",
+  "o": [
+   "To record who attended the meeting",
+   "To outline the topics to be discussed in advance",
+   "To summarise decisions made after the meeting",
+   "To assign tasks to team members"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p46",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "What is a technical report used for?",
+  "o": [
+   "Marketing the company's products",
+   "Documenting technical processes, findings or recommendations",
+   "Recording attendance at meetings",
+   "Managing customer databases"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p47",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "Which skill involves managing one's own emotions and behaviour?",
+  "o": [
+   "Interpersonal skills",
+   "Intrapersonal skills",
+   "Communication skills",
+   "Leadership skills"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p48",
+  "t": "mcq",
+  "kt": "KT11",
+  "q": "What does a WSP committee stand for in South African workplaces?",
+  "o": [
+   "Workplace Safety Protocol",
+   "Workplace Skills Plan",
+   "Work Standards and Policies",
+   "Worker Support Programme"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km11-p50",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "The three defining characteristics of Big Data are:",
+  "o": [
+   "Speed, Size and Structure",
+   "Value, Veracity and Validity",
+   "Volume, Velocity and Variety",
+   "Visual, Verbal and Virtual"
+  ],
+  "a": 2
+ }
+]

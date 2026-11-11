@@ -1,0 +1,339 @@
+[- os  OUT OF 100%
+Name:  Surname:
+
+National Certificate: Occupational Certificate: Software
+                                Developer
+
+                 ID 118707 LEVEL 5 – 220 CREDITS
+
+                          ASSESSMENT GUIDE
+                              SAQA: 118707
+
+        251201-005-00-KM-08, Obtaining, Querying,
+   Manipulating and Presenting Data with and without
+
+                                    MVC
+             Development, NQF Level 5, Credits 6
+                             CANDIDATE DETAILS
+
+Candidate Name & Surname:    Email:
+Contact Details:
+
+Candidate Identity Number
+Candidate Physical Address:
+
+Assessor Name & Surname:     Email:
+Assessor Number
+
+Assessor Identity Number
+Work Physical Address:
+
+Moderator Name & Surname:    Email:
+Moderator Number
+
+Moderator Identity Number
+Work Physical Address:
+
+Work Telephone Number:
+Declaration:
+
+I, __________________________________ (assessor) hereby declare that the information
+contained in the attached documentation is, to my knowledge, correct and valid.
+
+Candidate           Date
+signature
+
+Assessor signature  Date
+
+Moderator           Date
+signature
+SECTION A: MULTIPLE CHOICE
+
+Choose only the correct answer by circling the letter which is correct.
+
+1. What does SQL stand for?
+    A. Simple Query Logic
+    B. Standard Quick Language
+    C. Structured Query Language
+    D. Sequential Question Language
+
+2. What is the first command needed to execute in SQL?
+    A. CREATE TABLE
+    B. USE DATABASE
+    C. CREATE DATABASE
+    D. USE TABLE
+
+3. What is the primary key of a table used for?
+    A. To uniquely identify each record
+    B. To store large text fields
+    C. To index a table automatically
+    D. To allow multiple null values
+
+4. Which SQL statement is used to retrieve data from a table?
+    A. SELECT
+    B. INSERT
+    C. READ
+    D. UPDATE
+
+5. What would be the correct data type for student marks?
+    A. DATE
+    B. VARCHAR
+    C. INT
+    D. AUTO_INCREMENT
+    E. IDENTITY
+6. If you misspell the name of a column, the statement will still run correctly
+    A. TRUE
+    B. FALSE
+
+7. What is missing in this code: ‘SELECT id, name FROM users WHERE name ____
+    'A%'"
+    A. IS
+    B. LIKE
+    C. IN
+    D. ANY
+
+8. Which command removes duplicate rows?
+    A. UNIQUE
+    B. DIFFERENT
+    C. NOT LIKE
+    D. DISTINCT
+
+9. What would be used to point to a specific database object?
+    A. FROM
+    B. FIND
+    C. ECHO
+    D. IF
+
+10. Which command restricts the number of rows returned?
+    A. LIST
+    B. FIRST
+    C. TOP
+    D. LIMIT
+
+11. Which command sorts results in ascending or descending order?
+    A. GROUP BY
+    B. UPDATE
+    C. ORDER BY
+    D. REARRANGE
+12. How can you insert "Olsen" as the "LastName" in the "Students" table?
+    A. INSERT INTO Students ('Olsen') INTO LastName
+    B. INSERT ('Olsen') INTO Persons (LastName)
+    C. INSERT INTO Students (LastName) VALUES ('Olsen')
+    D. ADD RECORD LastName = ‘Olsen’ INTO Students
+
+13. A primary key can contain duplicate values in a table.
+    A. TRUE
+    B. FALSE
+
+14. Which is commonly used in backing up data in a database?
+    A. Fast backup
+    B. Incremental backup
+    C. Full backup
+    D. Differential backup
+    E. All oof the above
+
+15. What is every line of code referred to as in SQL?
+    A. Query
+    B. Command
+    C. Executable
+    D. Syntax
+
+16. When using ORDER BY, which would be appropriate for having data from largest to
+    lowest
+    A. ASC
+    B. DESC
+    C. DESCRIPTION
+    D. REVERSE
+
+17. Which of the following are types of Database Management System?
+    A. Relational DBMS
+    B. Excel Sheet
+    C. Text Editor
+    D. Hierarchical DBMS
+18. What does a foreign key do?
+    A. Sorts records in ascending order
+    B. Prevents transactions from committing
+    C. Links tables by referencing the primary key in another table
+    D. Creates a new database
+
+19. What is an index in a database used for?
+    A. Storing files
+    B. Encrypting data
+    C. Speeding up query performance
+    D. Printing records
+
+20. A primary key can contain duplicate values in a table.
+    A. FALSE
+    B. TRUE
+
+21. Which type of database stores data in tables with rows and columns?
+    A. NoSQL database
+    B. Graph database
+    C. Hierarchical database
+    D. Relational database
+
+22. Which database uses structured data?
+    A. Relational database
+    B. NoSQL database
+    C. Graph database
+    D. Hierarchical database
+
+23. What is a key benefit of using a NoSQL database?
+    A. Unstructured data is easier to read
+    B. No JOIN operations
+    C. No standardization
+    D. Typically faster
+24. Which database organises data into a tree-like structure?
+    A. Relational database
+    B. Graph database
+    C. Hierarchical database
+    D. NoSQL database
+
+25. Which attribute is part of a primary key constraint?
+    A. Must be unique
+    B. Cannot be NULL
+    C. Can repeat
+    D. Optional
+
+26. Which is the correct syntax for removing a database permanently?
+    A. CLOSE DATABASE
+    B. REMOVE * FROM DATABASE
+    C. DROP DATABASE
+    D. DELETE DATABASE
+
+27. What is a view in SQL?
+    A. A backup of a table
+    B. Physical storage of data
+    C. A method to encrypt data
+    D. Virtual table based on a query
+
+28. What is a collection of SQL Commands known as?
+    A. Query
+    B. Command
+    C. Line
+    D. Queue
+
+29. Which command is used to modify existing data in a table?
+    A. INSERT
+    B. ALTER
+    C. UPDATE
+    D. SELECT
+30. What would be the correct Data type for a name?
+    A. VARBINARY
+    B. VARCHAR
+    C. INT
+    D. CHAR
+
+31. Which SQL statement is used to insert new data in a database?
+    A. ADD RECORD
+    B. ADD NEW
+    C. INSERT NEW
+    D. INSERT INTO
+
+32. How do you select a column named "FirstName" from a table named "Students"?
+    A. SELECT FirstName FROM Students
+    B. SELECT Students.FirstName
+    C. EXTRACT FirstName FROM Students
+    D. READ FirstName FROM Students
+
+33. With SQL, how do you select all the columns from a table named "Students"?
+    A. SELECT * .Students
+    B. SELECT Students
+    C. SELECT ALL FROM Students
+    D. SELECT * FROM Students
+
+34. How do you select all the records from a table named "Students" where the value
+    of the column "FirstName" is "Peter"?
+    A. SELECT * FROM Students WHERE FirstName = ‘Peter’
+    B. SELECT [all] FROM Students WHERE FirstName = 'Peter'
+    C. SELECT [all] FROM Students WHERE FirstName LIKE 'Peter'
+    D. SELECT * FROM Students WHERE FirstName <>'Peter'
+
+35. The AND operator displays a record if ANY conditions listed are true. The OR
+    operator displays a record if ALL of the conditions listed are true
+    A. TRUE
+    B. FALSE
+36. How do you find someone named Michael Jackson in a table?
+    A. SELECT FirstName=' Michael', LastName='Jackson' FROM Persons
+    B. SELECT * FROM Users WHERE FirstName=' Michael' AND LastName='Jackson'
+    C. SELECT * FROM Users WHERE FirstName=' Michael' OR LastName='Jackson'
+    D. SEEK * FROM Users WHERE FirstName <> 'Michael' AND LastName <> 'Jackson'
+
+37. How would you delete a database table?
+    A. DELETE TABLE
+    B. DROP TABLE
+    C. TERMINATE TABLE
+    D. REMOVE TABLE
+
+38. The NOT NULL constraint enforces a column to not accept NULL values.
+    A. TRUE
+    B. FALSE
+
+39. Which SQL statement is used to create a database table called 'Customers'?
+    A. CREATE TABLE Customers
+    B. CREATE DATABASE TAB Customers
+    C. CREATE DATABASE TABLE Customers
+    D. CREATE DB Customers
+
+40. Which SQL statement is used to add a new column to an existing table?
+    A. MODIFY
+    B. INSERT
+    C. ALTER
+    D. ADD
+
+41. What does >= do in this code: SELECT * FROM Students WHERE StudentID >= 16?
+    A. Finds all students with a student id less than or equal to 16
+    B. Finds all students with a student id more than or equal to 16
+    C. Finds all students with a student id is only equal to 16
+    D. Finds all students with a student id less than 16
+    E. Causes an error because there are two comparators
+42. What is used if an entry has an empty value for a column?
+    A. BLANK
+    B. 0
+    C. NULL
+    D. INVALID
+    E. All the above
+
+43. What is a nested query?
+    A. A query inside a query
+    B. A query that replies to another query
+    C. A query that doesn’t work
+    D. A query that is repeated
+
+44. An SQL statement is terminated with a ____?
+    A. Full stop
+    B. Bracket
+    C. Semicolon
+    D. Colon
+
+45. You can query columns in any order?
+    A. True
+    B. False
+
+46. What is the purpose of the LIMIT clause in SQL?
+    A. It limits the number of rows returned by the SELECT statement.
+    B. It groups rows with the same values into summary rows.
+    C. It orders the results in ascending or descending order.
+    D. It filters the rows returned by the SELECT statement.
+
+47. How do you filter to show only the rows where the Age is greater than 30?
+    A. SELECT * FROM Employees WHERE Age > 30;
+    B. SELECT * FROM Employees HAVING Age > 30;
+    C. SELECT * FROM Employees WHERE Age >= 30;
+    D. SELECT * FROM Employees FILTER BY Age > 30;
+48. What is the difference between DATE and DATETIME?
+    A. DATE can be placed as plain numbers whilst DATETIME must be in quotes
+    B. DATE is an INT whilst DATETIME is a string
+    C. Date is specific to just the day whilst DATETIME records the day and time
+    D. DATE is YYYY-MM-DD whilst DATETIME is DD-MM-YYYY
+
+49. SQL is an unstructured language.
+    A. TRUE
+    B. FALSE
+
+50. Queries are faster when there’s more data.
+    A. FALSE
+    B. TRUE
+
+TOTAL = 50 x 2 = 100
+

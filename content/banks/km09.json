@@ -1,0 +1,596 @@
+[
+ {
+  "id": "km09-p1",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Define the acronym SDLC:",
+  "o": [
+   "Software drive latency cloud",
+   "Software development life cycle",
+   "Soft driver license cycle",
+   "Software development Lifespan cycle"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p2",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "At what stage is the \"User Requirement Specification\" (URS) document usually completed?",
+  "o": [
+   "Implementation Phase",
+   "Design Phase",
+   "Maintenance Phase",
+   "Analysis Phase"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km09-p3",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which of the following are considered standard phases within the SDLC?",
+  "o": [
+   "Development",
+   "Testing",
+   "Maintenance",
+   "All of the above"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km09-p4",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Which document serves as the formal agreement between developers and clients regarding system functionality?",
+  "o": [
+   "Requirements Documentation",
+   "Feasibility report",
+   "User Interface Design",
+   "Source Code Documentation"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km09-p5",
+  "t": "mcq",
+  "kt": "KT11",
+  "q": "What is the main goal of the 'Maintenance' phase?",
+  "o": [
+   "Gathering initial project requirements",
+   "Writing the primary source code",
+   "Fixing bugs and updating the system post-launch",
+   "Designing the final database schema"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km09-p6",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "What does the term 'Scope Creep' refer to in a project?",
+  "o": [
+   "Uncontrolled expansion of project requirements without extra resources",
+   "A bug that slowly uses up system memory",
+   "A security flaw allowing unauthorized data access",
+   "Deleting old code during maintenance"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km09-p7",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Which phase is most vital for preventing 'Scope Creep' early on?",
+  "o": [
+   "Deployment",
+   "Development",
+   "Requirements",
+   "Unit testing"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km09-p8",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "In the V-Model, when does 'Testing' conceptually start?",
+  "o": [
+   "Once the implementation phase is totally finished",
+   "During the requirements phase via Acceptance Test planning",
+   "When the first build reaches the QA team",
+   "Right after the budget is signed off"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p9",
+  "t": "tf",
+  "kt": "KT11",
+  "q": "True or False: The Maintenance phase is typically the shortest part of the SDLC.",
+  "a": false
+ },
+ {
+  "id": "km09-p11",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "What is the main objective of a \"Sprint\" in Agile?",
+  "o": [
+   "Archiving legacy code",
+   "Performing final User Acceptance Testing",
+   "Completing a specific workload within a set period",
+   "Documenting the full system architecture"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km09-p13",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "What is a major concern when opting for the Waterfall model?",
+  "o": [
+   "Testing and coding happen simultaneously",
+   "Changes can be added as soon as they are thought of",
+   "Very little client input is received during the long development cycle",
+   "There are no inherent flaws in the model itself"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km09-p14",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "What is a primary risk when applying Agile to a massive enterprise project?",
+  "o": [
+   "It is too rigid to handle requirement changes",
+   "It takes too much time to get to the testing phase",
+   "It demands high user involvement and many skilled developers",
+   "It creates too much documentation for developers"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km09-p15",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "What happens during an Agile 'Retrospective'?",
+  "o": [
+   "The team reviews the previous sprint to improve the next one",
+   "Tasks are assigned for the next month",
+   "The team demos features to the client",
+   "Final technical documentation is written"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km09-p16",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "In Scrum, what is the 'Definition of Done' (DoD) intended for?",
+  "o": [
+   "Assigning blame for production bugs",
+   "Ensuring a shared understanding of when a task is truly finished",
+   "Calculating the final project cost",
+   "Listing features for the next three months"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p17",
+  "t": "tf",
+  "kt": "KT04",
+  "q": "True or False: Agile projects don't need any formal requirements because they change so much.",
+  "a": false
+ },
+ {
+  "id": "km09-p18",
+  "t": "tf",
+  "kt": "KT04",
+  "q": "True or False: Waterfall is the best choice for projects where requirements change daily.",
+  "a": false
+ },
+ {
+  "id": "km09-p19",
+  "t": "mcq",
+  "kt": "KT16",
+  "q": "Which notation represents linear time complexity?",
+  "o": [
+   "O(1)",
+   "O(n)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p20",
+  "t": "mcq",
+  "kt": "KT16",
+  "q": "You need to find a value in an array that is already sorted. Which is the fastest method?",
+  "o": [
+   "Linear Search",
+   "Binary Search",
+   "Bubble Sort",
+   "Selection Sort"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p21",
+  "t": "mcq",
+  "kt": "KT16",
+  "q": "If an algorithm is O(log n), what happens to the time if the input size doubles?",
+  "o": [
+   "Time doubles",
+   "Time quadruples",
+   "Time stays exactly the same",
+   "Time increases by a very small, constant amount"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km09-p22",
+  "t": "mcq",
+  "kt": "KT15",
+  "q": "Which of these is a 'Divide and Conquer' style algorithm?",
+  "o": [
+   "Merge Sort",
+   "Insertion Sort",
+   "Bubble Sort",
+   "Linear Search"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km09-p23",
+  "t": "mcq",
+  "kt": "KT16",
+  "q": "Why is O(n log n) preferred over O(n²) for large data sets?",
+  "o": [
+   "O(n log n) is easier to debug",
+   "It uses more memory but is faster",
+   "It scales better as execution time grows more slowly with input size",
+   "n\\ log\\ n is always a larger number than n^2"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km09-p24",
+  "t": "mcq",
+  "kt": "KT16",
+  "q": "What is the Big O complexity of the following code? Python def find_item(data, target): for item in data: if item == target: return True return False",
+  "o": [
+   "O(1)",
+   "O(n)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p25",
+  "t": "mcq",
+  "kt": "KT16",
+  "q": "What is the Big O complexity of this nested loop? Python def print_pairs(data): for i in data: for j in data: print(i, j)",
+  "o": [
+   "O(n)",
+   "O(n²)",
+   "O(log n)",
+   "O(1)"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p26",
+  "t": "mcq",
+  "kt": "KT16",
+  "q": "Calculate the complexity for this specific loop: Python def process(data): for i in data: print(i)",
+  "o": [
+   "O(n)",
+   "O(n-1)",
+   "O(2n)",
+   "All of the above (effectively O(n))"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km09-p27",
+  "t": "mcq",
+  "kt": "KT16",
+  "q": "What is the complexity of this math operation? Python def constant_operation(n): x = 100 y = 50 print(x + y)",
+  "o": [
+   "O(n)",
+   "O(1)",
+   "O(n²)",
+   "O(log n)"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p28",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "If an app fails immediately after an update, what is the first recommended action?",
+  "o": [
+   "Ask users for better Wi-Fi",
+   "Revert to the last stable version (Rollback)",
+   "Force the developers to restart the whole project",
+   "Charge stakeholders a fee"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p29",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "What is the goal of 'Integration Testing'?",
+  "o": [
+   "Checking if code follows style guides",
+   "Testing the interfaces and interactions between different modules",
+   "Testing a single function's return value",
+   "End-user usability testing"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p30",
+  "t": "mcq",
+  "kt": "KT18",
+  "q": "Which attack involves injecting malicious SQL into form fields?",
+  "o": [
+   "Ransomware",
+   "SQL Injection",
+   "Database confusion",
+   "App attack"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p31",
+  "t": "mcq",
+  "kt": "KT18",
+  "q": "What is the term for injecting malicious scripts into web pages?",
+  "o": [
+   "Worm",
+   "Social engineering",
+   "XSS – Cross site scripting",
+   "Phishing"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km09-p32",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "What is 'Regression Testing'?",
+  "o": [
+   "Checking if new changes broke existing, working features",
+   "Deleting unused code automatically",
+   "Testing on the oldest possible OS",
+   "Testing UI colors with a client"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km09-p33",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "What is the primary benefit of 'Code Reviews'?",
+  "o": [
+   "Replacing the need for QA testing",
+   "Sharing knowledge, finding bugs, and maintaining standards",
+   "Converting code into an executable",
+   "Designing the UI with the client"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p34",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "Which practice involves developers merging their code into a shared mainline multiple times a day?",
+  "o": [
+   "Continuous Integration",
+   "Waterfall Deployment",
+   "Isolated Development",
+   "Manual Consolidation"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km09-p35",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "What is the primary purpose of UML?",
+  "o": [
+   "Tracking employee hours",
+   "Writing test scripts",
+   "Providing a visual standard for system structure and behavior",
+   "Automatic cloud deployment"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km09-p36",
+  "t": "tf",
+  "kt": "KT09",
+  "q": "True or False: 'Unit Testing' is used to test the entire system as one single unit.",
+  "a": false
+ },
+ {
+  "id": "km09-p37",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "What is the difference between Functional and Non-Functional requirements?",
+  "o": [
+   "Functional is mandatory; Non-Functional is optional",
+   "Functional describes \"what\" the system does; Non-Functional describes \"how\" it performs",
+   "Functional is for users; Non-Functional is for developers",
+   "There is no real difference"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p38",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Why is 'Ambiguity' in requirements dangerous?",
+  "o": [
+   "It leads to different interpretations and incorrect coding",
+   "It is too long to read",
+   "It is too technical for clients",
+   "It is written in a foreign language"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km09-p39",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "What is the difference between Business and User Requirements?",
+  "o": [
+   "Business defines \"why\" the project exists; User defines \"what\" the user needs to do",
+   "Business is about the database; User is about the website",
+   "Business is for external clients; User is for internal staff",
+   "They are the same thing"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km09-p40",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Why perform 'Requirements Validation' at the end of the phase?",
+  "o": [
+   "To delete the hardest requirements",
+   "To ensure the list is complete, consistent, and meets stakeholder needs",
+   "To calculate the project manager's pay",
+   "To begin coding as fast as possible"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p41",
+  "t": "mcq",
+  "kt": "KT15",
+  "q": "Which category does the \"Merge Sort\" algorithm fall under?",
+  "o": [
+   "Searching Algorithm",
+   "Sorting Algorithm",
+   "Tasting Algorithm",
+   "Merge Algorithm"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p42",
+  "t": "mcq",
+  "kt": "KT13",
+  "q": "When selecting a programming language for a project, what is a key factor to consider?",
+  "o": [
+   "How many people on the team speak English",
+   "Whether the language is considered \"difficult\"",
+   "The team's expertise and the availability of support libraries",
+   "All of the above"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km09-p43",
+  "t": "mcq",
+  "kt": "KT13",
+  "q": "Which of the following is classified as a \"low-level\" language?",
+  "o": [
+   "Java",
+   "Python",
+   "Assembly",
+   "Bash"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km09-p44",
+  "t": "mcq",
+  "kt": "KT11",
+  "q": "If you are adding entirely new features to a system after it has been deployed, what type of maintenance are you performing?",
+  "o": [
+   "Corrective maintenance",
+   "Perfective maintenance",
+   "Adaptive maintenance",
+   "Controlling maintenance"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p45",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "During the deployment phase, which tool is used to block unauthorized traffic from entering your application based on a list of allowed addresses?",
+  "o": [
+   "Firewall",
+   "Intrusion detection system",
+   "Application service gate",
+   "All of the Above"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km09-p46",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "What is the primary goal of the 'High-Level Design' (HLD) phase?",
+  "o": [
+   "To define the overall architecture and main modules of the system",
+   "To write specific unit tests",
+   "To fix bugs found during integration testing",
+   "To conduct the very first user interviews"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km09-p47",
+  "t": "mcq",
+  "kt": "KT16",
+  "q": "What is the Big O time complexity of the following code? Python def nested(data): for i in range(len(data)): for j in range(i, len(data)): print(data[i], data[j])",
+  "o": [
+   "O(1)",
+   "O(log n)",
+   "O(n)",
+   "O(n²)"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km09-p48",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "In the Waterfall model, what is the most frequent cause of 'Scope Creep' in the later stages?",
+  "o": [
+   "Changing the project manager halfway through",
+   "Requirements that were poorly defined or misunderstood at the start",
+   "The testing phase taking too long",
+   "Developers adding features for fun"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km09-p49",
+  "t": "mcq",
+  "kt": "KT16",
+  "q": "Look at the complexity graph below. What Big O notation does the steepest line (typically representing exponential or quadratic growth) represent? O(n) n",
+  "o": [
+   "O(n)",
+   "O(1)",
+   "O(n²)",
+   "None of the above"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km09-p50",
+  "t": "tf",
+  "kt": "KT09",
+  "q": "True or False: Integration testing is used to verify that a single, isolated function returns the correct value.",
+  "a": false
+ }
+]

@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>web-lab self-test</title>
+<style>body{font-family:system-ui;margin:20px;background:#111;color:#eee} .ok{color:#6f6} .no{color:#f77} pre{white-space:pre-wrap}</style></head>
+<body>
+<h2>Web-lab solution self-test</h2>
+<div id="status">running…</div>
+<pre id="out"></pre>
+<div id="frames" style="position:absolute;left:-9999px;width:500px;height:400px"></div>
+<script src="/js/ui.js"></script>
+<script>
+(async () => {
+  const sols = await (await fetch('/__selftest/solutions.json')).json();
+  const out = document.getElementById('out');
+  let bad = 0, total = 0; const failures = [];
+  for (const s of sols) {
+    const sb = makeSandbox(300);
+    document.getElementById('frames').appendChild(sb.frame);
+    const f = s.files || {};
+    await sb.load(buildSandboxDoc({ html: f.html || '', css: f.css || '', js: f.js || '' }));
+    await new Promise(r => setTimeout(r, s.wait || 200));
+    const res = await sb.runChecks(s.checks.map(c => c.js));
+    res.forEach((ok, i) => { total++; if (!ok) { bad++; failures.push(s.where + ' :: ' + (s.checks[i].label || s.checks[i].js.slice(0, 80))); } });
+    out.textContent += (res.every(Boolean) ? '✔ ' : '✖ ') + s.where + '  ' + res.filter(Boolean).length + '/' + res.length + '\n';
+    sb.frame.remove();
+  }
+  document.getElementById('status').innerHTML = bad ? '<b class="no">FAILURES: ' + bad + ' of ' + total + ' checks</b>' : '<b class="ok">ALL ' + total + ' CHECKS PASS across ' + sols.length + ' labs</b>';
+  out.textContent += '\n' + failures.join('\n');
+  window.__done = true;
+})();
+</script></body></html>

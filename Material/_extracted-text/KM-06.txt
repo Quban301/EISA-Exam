@@ -1,0 +1,250 @@
+Software Development with
+HTML5, Open-Source
+Frameworks and Libraries
+
+MODULE 6
+Focus Areas
+
+• Core and Object-Oriented Programming
+• Web and Desktop Applications
+• HTML5, CSS and JavaScript
+CORE PROGRAMMING (10%)
+
+KM06-KT01
+CORE PROGRAMMING - DEFINITIONS
+
+• Core Class: A class written to store key code used repeatedly within
+  a program to increase efficiency
+
+• Spark Core: The base of projects providing distributed task
+  dispatching and scheduling
+
+• Resilient Distributed Datasets (RDD): A fundamental data structure
+  in Spark representing a logical collection of partitioned data
+RESILIENT DISTRIBUTED DATASETS (RDD) OPERATIONS
+
+                              2 Creation Methods:
+1. Referencing datasets in external storage
+2. Applying transformations to existing RDDs
+
+• Spark Shell: An interactive tool for data analysis available in Scala or
+  Python
+RDD Transformations
+
+• RDD Transformations: Returns a pointer to a new RDD and creates
+  dependencies between them.
+
+• Key Transformations:
+
+   • map(func): Forms a new dataset by passing elements through a function
+   • filter(func): Selects elements where the function returns true
+   • union(other): Combines elements from two datasets
+RDD Actions
+
+• RDD Actions: Operations that return values after computation
+
+• Common Actions:
+
+   • reduce(func) :Aggregates datasets elements
+   • collect() :Returns all elements as an array
+   • count() :Returns the number of elements
+   • first() :Retrieves the first element
+CORE PROGRAMMING CONCEPTS
+
+• Variable Declaration: Naming containers to hold data like text or
+  numbers
+
+• Flow Control:
+
+   • Looping: Repeating code blocks for iterative tasks
+   • Branching: Using conditional statements to take different paths based on
+
+      logic
+
+• Debugging: The process of finding and fixing code errors
+ESSENTIAL DEVELOPMENT TOOLS
+
+• RAD Studio: A powerful IDE for building native apps on Windows, iOS,
+  and Linux with minimal coding
+
+• Embold: A software analytics platform that identifies stability and
+  security issues in source code
+
+• Cloud9 IDE: An online environment supporting language like C++,
+  Python, and Ruby
+
+• Notepad++ :A lightweight C++ based editor that supports multiple
+  language and multitasking
+
+• IntelliJ IDEA: A versatile IDE featuring smart code completion and version
+  control support
+
+• Sublime Text: Often used for web application development
+OBJECT-ORIENTED
+PROGRAMMING (10%)
+
+KM06-KT02
+Intro to Object-Oriented Programming(OOP)
+
+• OOP: A model that organizes software design around data (objects)
+  rather than just functions
+
+• Object: A data field with unique attributes and behaviours
+
+• Suitability: Best for large, complex programs that require frequent
+  updates
+PRINCIPLES OF OOP
+
+                               Principles of OOP:
+
+• Encapsulation: Wrapping data and code into a single unit
+
+• Abstraction: Selecting only relevant details from a large data pool
+  to show the object
+
+   • Example: In a dating app, selecting hobbies and names rather than tax info
+
+• Inheritance: Allowing a new class to take on the properties of an
+  existing class
+
+• Polymorphism: The ability of different classes to be treated as
+  instances of the same class through the same interface
+OBJECTS AND CLASSES
+
+• Class: A “blueprint” or description of properties and behaviours on
+  paper.
+
+• Object: The actual running entity that performs actions in a
+  program using the class’s fields
+GENERAL SOFTWARE
+DEVELOPMENT (15%)
+
+KM06-KT03
+PROGRAMMING LOGIC
+
+• Logic Programming: A paradigm that impact software design
+  through systematic development
+
+• Impact: Good logic is the fundamental key to being a successful
+  developer and navigating various languages
+USER INTERFACE (UI) DESIGN
+
+                                     Purpose:
+The graphical or textual interfaces users interact with to provide and
+receive information
+
+                                    Elements:
+Buttons, menus, text boxes, and visual displays
+
+                                       Goals:
+Directing attention through colour/texture and creating hierarchy
+with typography
+INPUT CAPTURE AND DATA STORAGE
+
+• Input Validation: Reduces the “attack surface” of applications and
+  ensures data meets requirements
+
+• Data Storage: Using memory, files or databases (like SQL) to save
+  information for later retrieval
+WEB APPLICATIONS (25%)
+
+KM06-KT04/05
+WEB APPLICATIONS
+
+• Web Application: Programs that use browsers and technology to
+  perform tasks over the internet
+
+• Technical Stack:
+
+   • Server-side: PHP, ASP, or ASP.NET for storage and processing
+   • Client-side: JavaScript and HTML for presentation
+WEB APPLICATION ARCHITECTURE
+
+1. Request: User triggers a request via browser
+2. Web Server: Forwards the request to the application server
+3. Application Server: Performs the task (eg, querying a database)
+4. Response: Results are sent back to the user’s display
+BENEFITS OF WEB APPLICATIONS
+
+                             Benefits of web apps:
+1. Cross platform: Runs on any device with a compatible browser
+2. Consistency: All users access the same version
+3. Reduced Costs: Lower maintenance requirements and no local
+
+    installation needed
+DESKTOP APPLICATION AND DATABASES
+
+• Desktop Examples:
+
+   • Windows File Explorer
+   • Microsoft Office
+   • Adobe Photoshop
+   • Discord
+
+• Common Databases:
+
+   • Oracle: Widely used relational system
+   • Others: MySQL, MS SQL Server, PostgreSQL, and MongoDB
+HTML5 (15%)
+
+KM06-KT06
+HTML5 – The Modern Standard
+
+• HTML5: The current standard for structuring and presenting
+  content on the web, replacing HTML 4.01
+                                  Key Partners:
+
+W3C and WHATWG
+                                 Major Feature:
+
+Native support for video and drag-and-drop without third-party
+plugins
+NEW FEATURES IN HTML5
+
+                           New features in HTML5:
+• Semantic Elements: <header>, <footer>, and <section>
+• Canvas: A 2D drawing surface programmable via JavaScript
+• Geolocation: Allows users to share physical location with the app
+• Persistent Local Storage: Storing data without external plugins
+CSS (15%)
+
+KM06-KT07
+CSS – CASCADING STYLE SHEETS
+
+• CSS(Cascading Style Sheets): A stylesheet language used to
+  describe the presentation and rendering of HTML/XML documents
+
+• Media: Can describe how elements look on screens, paper, or in
+  speech
+
+• Layouts: Manages positioning, text flow, and content overflow
+  (hidden, scroll, or auto)
+JavaScript (15%)
+
+KM06-KT08
+JavaScript – DYNAMIC WEB PAGES
+
+• JavaScript: A lightweight, interpreted programming language used
+  to make web pages interactive
+                            Client-side Mechanism:
+
+Allows validating input before sending it to the server, saving traffic
+                                   Advantages:
+
+Immediate feedback to visitors and richer interfaces (drag-and-drop)
+JavaScript Limitations and Requirements
+
+                                   Limitations:
+
+No direct file reading/writing (for security), no multi-threading, and
+not for networking apps
+
+• Hardware Environment:
+
+   • RAM: 512 MB minimum
+   • Hard Disc: Up to 3GB free space requires
+
+• Operating Systems:
+
+   • Windows10, Linux, Unix, and Ma
+

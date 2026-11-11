@@ -1,0 +1,374 @@
+Name:  OUT OF 100%
+       Surname:
+
+                    National Certificate: Occupational Certificate:
+                                    Software Developer
+
+                            ID 118707 LEVEL 5 – 220 CREDITS
+
+                                    ASSESSMENT GUIDE
+                                        SAQA: 118707
+
+251201-005-00-KM-04, Logical Thinking and Basic Calculations, NQF Level 4, Credits 2
+
+                                CANDIDATE DETAILS
+Candidate Name:               Contact Details:
+Physical Address:             Email:
+Identity Number               Email:
+Tel:                          Email
+Assessor Name:
+Assessor Number
+Moderator Name:
+Moderator Number
+
+Physical Address:
+
+Tel:
+
+Declaration:
+
+I, __________________________________ (assessor) hereby declare that the information contained in the
+attached documentation is, to my knowledge, correct and valid.
+
+Candidate signature           Date
+____________________________  ______________
+Assessor signature            Date
+____________________________  ______________
+Moderator signature           Date
+____________________________  ______________
+KM-04: Logical Thinking and Basic Calculations
+MULTIPLE CHOICE QUESTION PAPER
+
+Total Questions: 50
+Duration: 2 Hours
+Total Marks: 100
+Each Question Counts: 2%
+
+EXAMINATION INSTRUCTIONS
+Read all questions carefully before answering.
+Answer ALL questions.
+Choose the MOST correct answer from the options provided
+Each question has ONLY ONE correct answer.
+Use a blue or black pen only.
+Do NOT use pencil, correction fluid (Tipex), or erasable ink.
+
+If you wish to change the answer:
+Draw a single line (cross out) through the incorrect answer.
+Clearly mark the new answer next to it.
+Do NOT scribble or overwrite answers.
+
+Keep your handwriting neat and readable.
+No cell phones, smart devices, notes, textbooks, or internet access are allowed unless authorised by the
+facilitator.
+Any form of cheating, plagiarism, or communication with other learners during the assessment will result in
+disciplinary action.
+Ensure your name, surname, and date are written clearly on the answer sheet.
+Manage your time wisely. You have 2 hours to complete all 50 questions.
+Do not leave the examination venue without submitting your answer sheet to the invigilator/facilitator.
+Raise your hand if you require assistance from the invigilator.
+1. What is the first recommended step when faced with a big task?
+         A. Start working immediately without planning
+         B. Look at the big picture and understand what the end product should look like
+         C. Delegate the entire task
+         D. Ignore parts that seem difficult
+
+2. In mathematical modelling, a 'model' is best described as:
+         A. An exact replica of reality
+         B. A simplified abstraction of reality that uses mathematical concepts and language
+         C. A physical object
+         D. A programming language
+
+3. What are additive patterns?
+         A. Patterns that multiply by the same amount each time
+         B. Patterns that add the same amount each time the pattern is extended
+         C. Patterns that subtract alternately
+         D. Patterns with no rule
+
+4. According to the guide, math can help you tell time because knowing math — particularly fractions —
+    helps you read which type of clock?
+         A. Digital clock
+         B. Smart phone clock
+         C. Analog clock
+         D. Wall-mounted LED clock
+
+5. A pattern described as ABAB and one described as CDCD are considered:
+         A. Different patterns
+         B. Equivalent patterns
+         C. Mirror images
+         D. Unrelated sequences
+
+6. What does the guide say about verification (as part of solving a problem)?
+         A. It is dynamic testing
+         B. It is static testing
+         C. It is not required
+         D. It replaces validation
+
+7. Which of the following is a benefit of mathematics listed in the guide?
+         A. It makes you a worse cook
+         B. It reduces problem-solving ability
+         C. It helps you have better problem-solving skills through analytical and reasoning thinking
+         D. It is only useful for scientists
+
+8. Pi (π) is described as which type of number?
+         A. A rational number expressed as a fraction
+         B. An irrational number that is also transcendental, with an infinite non-repeating decimal
+         C. A whole number
+         D. A negative integer
+
+9. In the binary number system, which two digits are used to represent all values?
+         A. 1 and 2
+         B. 0 and 1
+         C. 0 and 9
+         D. A and B
+
+10. What is the decimal number 4 expressed in binary?
+         A. 011
+         B. 10
+         C. 100
+         D. 1000
+
+11. When adding two binary 1s together, the result is:
+         A. 11
+         B. 2
+         C. 0 with a carry of 1
+         D. 10
+
+12. In scientific notation, a number N × 10ⁿ requires N to be:
+         A. Greater than 10
+         B. Between 0 and 1
+         C. Greater than or equal to 1 and less than 10
+         D. Any positive number
+
+13. If you move the decimal point to the LEFT n places when converting to scientific notation, the exponent
+    n is:
+         A. Negative
+         B. Positive
+         C. Zero
+         D. Undefined
+
+14. To convert Celsius to Fahrenheit, which formula is used?
+         A. (°C − 32) × 5/9
+         B. (°C × 1.8) + 32
+         C. (°C + 32) / 1.8
+         D. °C × 100
+
+15. A rational number is best defined as:
+         A. A number that cannot be written as a fraction
+         B. A number that can be expressed as p/q where q ≠ 0
+         C. A number with infinite non-repeating decimals
+         D. A number that is always negative
+16. Pi (π) and √2 are examples of:
+         A. Rational numbers
+         B. Integers
+         C. Irrational numbers
+         D. Whole numbers
+
+17. To convert the repeating decimal 0.4444... to a fraction, the result is:
+         A. 4/10
+         B. 4/9
+         C. 2/5
+         D. 44/99
+
+18. The symbols used for irrational numbers in standard mathematical notation include:
+         A. Z for integers, Q for rationals
+         B. P for irrational numbers, Q for rational numbers, R for real numbers
+         C. I for integers, F for fractions
+         D. X and Y only
+
+19. A rounding error is best described as:
+         A. A calculation performed with imaginary numbers
+         B. A mathematical miscalculation caused by altering a number to an integer or one with fewer
+              decimals
+         C. An intentional rounding of all answers
+         D. A type of programming error only
+
+20. In a Cartesian coordinate system, the point where the x-axis and y-axis intersect is called:
+         A. The vertex
+         B. The median
+         C. The origin (0,0)
+         D. The apex
+
+21. Quadrant I of the Cartesian plane contains:
+         A. Only negative x and y values
+         B. Only positive x and y values
+         C. Positive x and negative y
+         D. Negative x and positive y
+
+22. In an ordered pair (x, y), which coordinate is always listed first?
+         A. y-coordinate
+         B. z-coordinate
+         C. x-coordinate
+         D. Neither; the order varies
+
+23. On a map using Cartesian coordinates, the x-axis equivalent is called:
+         A. Northings
+         B. Eastings
+         C. Altitude
+         D. Longitude only
+
+24. Quadrant III of the Cartesian plane is located in the:
+         A. Top right
+         B. Top left
+         C. Bottom right
+         D. Bottom left
+
+25. The Pythagorean theorem applies to which type of triangle?
+         A. Equilateral
+         B. Isosceles
+         C. Right-angled
+         D. Obtuse
+
+26. According to the Pythagorean theorem, if a and b are the two shorter sides and c is the hypotenuse,
+    the formula is:
+         A. c = a + b
+         B. c² = a² + b²
+         C. c² = a² - b²
+         D. a² = b² + c²
+
+27. The distance d between two points (x₁, y₁) and (x₂, y₂) on a Cartesian grid is:
+         A. d = (x₂ - x₁) + (y₂ - y₁)
+         B. d = √((x₂−x₁)² + (y₂−y₁)²)
+         C. d = |x₂ - x₁| × |y₂ - y₁|
+         D. d = x₂ × y₂
+
+28. In the expression 7 + 3 × 2, using standard operator precedence the result is:
+         A. 20
+         B. 13
+         C. 10
+         D. 7
+
+29. Operator associativity for addition and subtraction in most languages is:
+         A. Right to left
+         B. Non-associative
+         C. Left to right
+         D. Random
+
+30. In PEMDAS, what does the 'E' stand for?
+         A. Equals
+         B. Exponents
+         C. Evaluation
+         D. Elimination
+31. Which operator category has the highest precedence in C according to the guide?
+         A. Assignment
+         B. Additive
+         C. Postfix (including () and [])
+         D. Logical AND
+
+32. Parentheses in a mathematical expression are evaluated in which order (PEMDAS)?
+         A. Last
+         B. Second, after exponents
+         C. First
+         D. Third, after multiplication
+
+33. In integer division, the number being divided is called the:
+         A. Divisor
+         B. Quotient
+         C. Dividend
+         D. Remainder
+
+34. When two negative integers are multiplied together, the result is:
+         A. Negative
+         B. Positive
+         C. Zero
+         D. Undefined
+
+35. When dividing −16 by 8, the result is:
+         A. +2
+         B. −2
+         C. 0
+         D. 16
+
+36. Which symbols are listed in the guide as names/symbols used for integer division?
+         A. @ and #
+         B. div, /, \ and %
+         C. & and |
+         D. = and ==
+
+37. The remainder that is left over when a number is divided by another is found using which operation?
+         A. Integer division (div)
+         B. Modulus (mod / %)
+         C. Exponentiation
+         D. Multiplication
+
+38. What does the modulus operation return?
+         A. The quotient of a division
+         B. The remainder when one integer is divided by another
+         C. The product of two numbers
+         D. The absolute value
+
+39. What is 7 % 2?
+         A. 3
+         B. 0
+         C. 2
+         D. 1
+
+40. What is 25 % 5?
+         A. 5
+         B. 1
+         C. 0
+         D. 25
+
+41. In Python, what is the symbol for the modulo operator?
+         A. //
+         B. mod
+         C. **
+         D. %
+
+42. The modulus operator is useful for which of the following?
+         A. Performing floating point calculations only
+         B. Quickly determining if one number is a factor of another, and reducing a random number to a
+              smaller range
+         C. Only sorting arrays
+         D. Comparing two strings
+
+43. Adding 1 to a variable in programming is called:
+         A. Decrementing
+         B. Modulo
+         C. Incrementing
+         D. Instantiation
+
+44. In C++ and Java, the compound assignment operator x += 1 is equivalent to:
+         A. x = 1
+         B. x = x - 1
+         C. x = x + 1
+         D. x = x * 1
+
+45. The ++ operator (e.g., x++) is known as the:
+         A. Decrement operator
+         B. Bitwise AND operator
+         C. Increment operator
+         D. Assignment operator
+
+46. What is a limitation of using the ++ and -- increment/decrement operators?
+         A. They work on floating-point variables
+         B. The variable can only be incremented or decremented by ONE
+         C. They are only available in Python
+         D. They cannot be used in loops
+
+47. The programming language C++ gets its name because:
+         A. C was the previous version and ++ suggests it has been incremented or improved
+         B. C stands for computer
+         C. ++ is a special file type
+         D. It was created in 1970
+
+48. When evaluating 10 + 4 × 3 / 2 in C, the correct result is:
+         A. 21
+         B. 16
+         C. 12
+         D. 10
+
+49. Which step is performed LAST in the combined order of operations?
+         A. Parentheses
+         B. Multiplication
+         C. Addition and subtraction
+         D. Exponents
+
+50. In the expression 6 + (8−3) × 2, what is the result?
+         A. 22
+         B. 16
+         C. 14
+         D. 18
+
+Total: 100%
+Hours: 2 hours
+

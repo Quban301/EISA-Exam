@@ -1,0 +1,379 @@
+Name:  OUT OF 100%
+       Surname:
+
+                          National Certificate: Occupational Certificate:
+                                          Software Developer
+
+                                  ID 118707 LEVEL 5 – 220 CREDITS
+
+                                          ASSESSMENT GUIDE
+                                              SAQA: 118707
+
+       251201-005-00-KM-01, Computers and Computing Systems, NQF Level 4, Credits 12
+
+                                      CANDIDATE DETAILS
+Candidate Name:               Contact Details:
+Physical Address:             Email:
+Identity Number               Email:
+Tel:                          Email
+Assessor Name:
+Assessor Number
+Moderator Name:
+Moderator Number
+
+Physical Address:
+
+Tel:
+
+Declaration:
+
+I, __________________________________ (assessor) hereby declare that the information contained in the
+attached documentation is, to my knowledge, correct and valid.
+
+Candidate signature           Date
+____________________________  ______________
+Assessor signature            Date
+____________________________  ______________
+Moderator signature           Date
+____________________________  ______________
+KM-01: Computers and Computing Systems
+MULTIPLE CHOICE QUESTION PAPER
+
+Total Questions: 50
+Duration: 2 Hours
+Total Marks: 100
+Each Question Counts: 2%
+
+EXAMINATION INSTRUCTIONS
+Read all questions carefully before answering.
+Answer ALL questions.
+Choose the MOST correct answer from the options provided
+Each question has ONLY ONE correct answer.
+Use a blue or black pen only.
+Do NOT use pencil, correction fluid (Tipex), or erasable ink.
+
+If you wish to change the answer:
+Draw a single line (cross out) through the incorrect answer.
+Clearly mark the new answer next to it.
+Do NOT scribble or overwrite answers.
+
+Keep your handwriting neat and readable.
+No cell phones, smart devices, notes, textbooks, or internet access are allowed unless authorised by the
+facilitator.
+Any form of cheating, plagiarism, or communication with other learners during the assessment will result in
+disciplinary action.
+Ensure your name, surname, and date are written clearly on the answer sheet.
+Manage your time wisely. You have 2 hours to complete all 50 questions.
+Do not leave the examination venue without submitting your answer sheet to the invigilator/facilitator.
+Raise your hand if you require assistance from the invigilator.
+1. In the troubleshooting process, what does establishing a “theory of probable cause” acknowledge?
+         A. That the root cause has been fully confirmed
+         B. That the identified root cause may not have been accurately identified, but is specific enough
+              to begin troubleshooting
+         C. That no further research will be required
+         D. That the problem must always be complex
+
+2. According to Barry Boehm, verification answers which question?
+         A. Are we building the right product?
+         B. Are we building the product right?
+         C. Is the product ready for release?
+         D. Is the customer satisfied?
+
+3. Verification is described as which type of testing?
+         A. Dynamic testing
+         B. Static testing
+         C. Black box testing
+         D. Integration testing
+
+4. Why should you have a rollback plan before implementing a fix?
+         A. To speed up the internet connection
+         B. To be able to reverse your settings and return to where you began if the fix fails
+         C. To avoid documenting the problem
+         D. To skip the research phase
+
+5. Which personal protective equipment is recommended to protect workers' eyes from airborne dust,
+    debris, chemicals, or welding sparks?
+         A. Hard hats
+         B. Safety goggles
+         C. Ear muffs
+         D. Steel-capped boots
+
+6. What is the minimum safe distance OSHA recommends from overhead power lines?
+         A. 3 feet
+         B. 5 feet
+         C. 10 feet
+         D. 20 feet
+
+7. The Lock Out Tag Out (LOTO) system used when working with electrical wires consists of how many
+    steps?
+         A. Three
+         B. Four
+         C. Five
+         D. Six
+8. When lifting a heavy object, which is described as the single most important thing you can do?
+         A. Twist your body
+         B. Bend your knees
+         C. Lift with your back
+         D. Lift above shoulder level
+
+9. RAM is described as which kind of memory?
+         A. Non-volatile
+         B. Volatile
+         C. Read-only
+         D. Optical
+
+10. Which storage device uses NAND flash memory and has no moving parts?
+         A. Hard Disk Drive (HDD)
+         B. Solid-State Drive (SSD)
+         C. Floppy disk
+         D. Magnetic tape
+
+11. What are the two main parts of a processor?
+         A. RAM and ROM
+         B. The Arithmetic Logic Unit (ALU) and the Control Unit (CU)
+         C. Cache and registers
+         D. Input and output units
+
+12. Which type of hard drive transmits data one bit at a time using serial signalling technology?
+         A. PATA
+         B. SATA
+         C. SCSI
+         D. IDE
+
+13. The motherboard is also referred to as the:
+         A. Power supply
+         B. Main circuit board
+         C. Expansion card
+         D. Hard drive
+
+14. What is the purpose of the CMOS battery on the motherboard?
+         A. To power the cooling fans
+         B. To store BIOS settings as well as the time and date
+         C. To connect the video card
+         D. To boost the processor speed
+
+15. Which three units together make up the Central Processing Unit (CPU)?
+         A. Input unit, output unit, and power unit
+         B. Memory unit, control unit, and arithmetic & logical unit
+         C. RAM, ROM, and cache
+         D. BIOS, CMOS, and chipset
+
+16. Clock speed of a CPU is measured in which unit?
+         A. Bytes
+         B. GHz (gigahertz)
+         C. Volts
+         D. Ohms
+
+17. In the Von Neumann architecture, which register stores the address in RAM of the next instruction?
+         A. Accumulator (AC)
+         B. Memory Data Register (MDR)
+         C. Program Counter (PC)
+         D. Instruction Register (IR)
+
+18. A CPU that obeys four sets of commands at a time is called a:
+         A. Single-core processor
+         B. Dual-core processor
+         C. Quad-core processor
+         D. Octa-core processor
+
+19. What does the “D” in DRAM refer to?
+         A. Direct
+         B. Dynamic
+         C. Digital
+         D. Dual
+
+20. Which memory type is non-volatile and stores data controlling the most basic computer functions such
+    as starting up?
+         A. RAM
+         B. ROM
+         C. DRAM
+         D. VRAM
+
+21. Why does dynamic RAM (DRAM) need to be refreshed regularly?
+         A. Because its transistors overheat
+         B. Because its capacitors tend to leak their charge fairly quickly
+         C. Because it is synchronized to the motherboard
+         D. Because it is dual-ported
+
+22. What does the acronym BIOS stand for?
+         A. Basic Internal Operating System
+         B. Basic Input/Output System
+         C. Binary Input Output Service
+         D. Boot Internal Operating Sequence
+
+23. Each time a PC powers on, BIOS runs a process to check attached devices. What is this process called?
+         A. POST (Power-On Self-Test)
+         B. CMOS setup
+         C. Bootstrap migration
+         D. Disk defragmentation
+
+24. What does CMOS stand for?
+         A. Complementary Metal Oxide Semiconductor
+         B. Computer Memory Operating System
+         C. Central Management Of Storage
+         D. Complementary Memory Output System
+
+25. What is the smallest physical storage unit on a disk, almost always 512 bytes in size?
+         A. Track
+         B. Cluster
+         C. Sector
+         D. Cylinder
+
+26. A cylinder consists of:
+         A. A single sector on one platter
+         B. The set of tracks that are at the same head position on the disk
+         C. The boot record of the drive
+         D. The outermost track only
+
+27. What does disk formatting do to existing files on a drive?
+         A. Compresses them
+         B. Erases them
+         C. Encrypts them
+         D. Backs them up automatically
+
+28. What is the main purpose of an Uninterruptible Power Supply (UPS)?
+         A. To increase processor speed
+         B. To provide a stable, uninterrupted power supply and protect equipment during a power outage
+         C. To cool the motherboard
+         D. To store BIOS settings
+
+29. According to Ohm's law, current (I) is equal to:
+         A. Voltage multiplied by resistance
+         B. Voltage divided by resistance (V/R)
+         C. Power divided by voltage
+         D. Resistance divided by voltage
+
+30. In the plumbing analogy used to explain electricity, voltage is equivalent to:
+         A. The flow rate
+         B. The pipe size
+         C. The water pressure
+         D. The waterwheel
+31. Which port connects a monitor to a computer's video card and has 15 holes?
+         A. Serial port
+         B. VGA port
+         C. Ethernet port
+         D. PS/2 port
+
+32. Which type of power supply can work on any electric power system in the world and is described as
+    “universal”?
+         A. Unregulated
+         B. Linear regulated
+         C. Switching
+         D. Ripple regulated
+
+33. Which Ethernet cable category uses shielded twisted pairs and supports speeds of 10Gbps and higher?
+         A. Cat5
+         B. Cat5e
+         C. Cat6
+         D. Cat7
+
+34. What is Single Sign-On (SSO)?
+         A. A method that requires a different password for each application
+         B. An identification method that lets users log in to multiple applications with one set of
+              credentials
+         C. A type of firewall
+         D. A backup procedure
+
+35. In the SSO context, what is OAuth primarily used for?
+         A. Encrypting hard drives
+         B. Authorizing users (while SAML authenticates users)
+         C. Authenticating users only
+         D. Defragmenting disks
+
+36. What distinguishes authentication from authorization?
+         A. Authentication proves who you are; authorization verifies you have rights to do what you want
+              to do
+         B. They are exactly the same process
+         C. Authorization always happens before authentication
+         D. Authentication grants access to all resources automatically
+
+37. In a peer-to-peer network, how does each node behave?
+         A. Only as a client
+         B. Only as a server
+         C. As both a client and a server
+         D. As a dedicated router
+38. Which networking device operates at the physical layer and regenerates a weak signal without
+    amplifying it?
+         A. Router
+         B. Repeater
+         C. Gateway
+         D. Bridge
+
+39. A switch is best described as a:
+         A. Multiport repeater operating at the physical layer
+         B. Multiport bridge operating at the data link layer that can perform error checking
+         C. Protocol converter operating at any layer
+         D. Network interface card
+
+40. Which of the following is an output device?
+         A. Scanner
+         B. Keyboard
+         C. Monitor
+         D. Microphone
+
+41. MICR, commonly used in banks to process cheques, stands for:
+         A. Magnetic Ink Card Reader
+         B. Multiple Input Character Reader
+         C. Magnetic Image Code Reader
+         D. Machine Input Character Recognition
+
+42. What role does a printer driver perform?
+         A. It supplies ink to the printer
+         B. It acts as the translator between your computer and your printer
+         C. It physically feeds paper into the tray
+         D. It stores print jobs permanently
+
+43. Which of the following is a defining characteristic of a mobile device?
+         A. It must always be plugged into a power source
+         B. It is portable, handheld, and can function without a physical connection to a network and
+              power source
+         C. It cannot send or receive information wirelessly
+         D. It has no internal storage
+
+44. What is the primary purpose of preventive maintenance (PM)?
+         A. To repair equipment only after it fails
+         B. To keep equipment running and prevent costly unplanned downtime from unexpected failure
+         C. To increase the cost of operations
+         D. To delete user data regularly
+
+45. Which ESD tool protects computer equipment by being grounded to a computer chassis?
+         A. Antistatic wrist strap
+         B. Compressed air
+         C. Loopback adapter
+         D. Toner probe
+
+46. Which is a core function of an operating system?
+         A. Manufacturing hardware components
+         B. Memory management, processor management, device management, and file management
+         C. Generating electricity for the computer
+         D. Replacing the BIOS chip
+
+47. The number in a FAT version (e.g., FAT16) refers to:
+         A. The number of partitions allowed
+         B. The number of bits used for each entry in the allocation table
+         C. The maximum file size in gigabytes
+         D. The rotation speed of the disk
+
+48. What is a device driver?
+         A. A physical cable connecting hardware
+         B. A small software program the computer uses to communicate with hardware or devices
+         C. A type of expansion slot
+         D. A cooling component
+
+49. What does RPO (Recovery Point Objective) determine?
+         A. The maximum acceptable downtime after a disaster
+         B. The maximum age of files that must be recovered, determining the minimum frequency of
+              backups
+         C. The physical location of the recovery site
+         D. The number of staff on the recovery team
+
+50. Which type of malware makes all your files unreadable and holds your data hostage until a ransom is
+    paid?
+         A. Spyware
+         B. Adware
+         C. Ransomware
+         D. Worm
+
+Total: 100%
+Hours: 2 hours
+

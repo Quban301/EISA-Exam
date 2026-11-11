@@ -1,0 +1,702 @@
+[
+ {
+  "id": "km10-p1",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Governance can best be defined as:",
+  "o": [
+   "A method of coding applications quickly",
+   "A system of rules, processes, and responsibilities used to control an organization",
+   "A marketing strategy used by businesses",
+   "A financial budgeting process",
+   "A process of selling products online"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p2",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is an example of governance in a software company?",
+  "o": [
+   "Employees arriving late at work",
+   "Developers playing games during lunch",
+   "Rules controlling who can deploy code to production",
+   "Customers buying software licenses",
+   "Social media advertising"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p3",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Accountability means:",
+  "o": [
+   "Avoiding responsibility for mistakes",
+   "Allowing managers to work alone",
+   "Being responsible for actions and able to explain them",
+   "Delegating all work to staff",
+   "Increasing software prices"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p4",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is considered non-compliance?",
+  "o": [
+   "Using licensed software",
+   "Following workplace policies",
+   "Protecting passwords",
+   "Sharing confidential customer data without permission",
+   "Reporting security incidents"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km10-p5",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which governance framework is commonly applied in South Africa?",
+  "o": [
+   "ISO 5000",
+   "King IV",
+   "Linux Kernel",
+   "Agile Sprint Framework",
+   "Java SE"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p6",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which statement about compliance is TRUE?",
+  "o": [
+   "Compliance only applies to managers",
+   "Compliance means ignoring company procedures",
+   "Compliance involves following laws, rules, and policies",
+   "Compliance only affects financial departments",
+   "Compliance is optional in organizations"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p7",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "The Labour Relations Act (LRA) mainly deals with:",
+  "o": [
+   "Website design",
+   "Employee rights and workplace fairness",
+   "Cybersecurity attacks",
+   "Computer hardware repairs",
+   "Software testing"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p8",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "POPIA stands for:",
+  "o": [
+   "Protection of Private Internet Accounts Act",
+   "Protection of Personal Information Act",
+   "Privacy of Public Internet Access",
+   "Protection of Password Information Agency",
+   "Public Online Privacy Investigation Act"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p9",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which of the following is considered personal information under POPIA?",
+  "o": [
+   "Public weather reports",
+   "Gaming usernames only",
+   "ID numbers and banking details",
+   "Monitor screen sizes",
+   "Office desk colours"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p10",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Under POPIA, developers should:",
+  "o": [
+   "Store passwords in plain text",
+   "Share customer data publicly",
+   "Encrypt sensitive information",
+   "Ignore data protection",
+   "Disable security systems"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p11",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "The BCEA mainly regulates:",
+  "o": [
+   "Network security",
+   "Working conditions and leave",
+   "Mobile app development",
+   "Cloud computing",
+   "Graphic design"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p12",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "B-BBEE promotes:",
+  "o": [
+   "Software piracy",
+   "Economic inclusion and transformation",
+   "Illegal employment practices",
+   "Cybercrime investigations",
+   "Hardware manufacturing"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p13",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Ethics refers to:",
+  "o": [
+   "Computer storage devices",
+   "Knowing the difference between right and wrong",
+   "Programming languages",
+   "Social networking systems",
+   "Financial auditing software"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p14",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Which type of ethics focuses on real-life decisions?",
+  "o": [
+   "Meta-Ethics",
+   "Normative Ethics",
+   "Applied Ethics",
+   "Corporate Ethics",
+   "Digital Ethics"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p15",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "A developer reporting security vulnerability is an example of:",
+  "o": [
+   "Corruption",
+   "Applied ethics",
+   "Financial misconduct",
+   "Plagiarism",
+   "Network failure"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p16",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Which principle is part of ethical leadership?",
+  "o": [
+   "Dishonesty",
+   "Manipulation",
+   "Integrity",
+   "Harassment",
+   "Bias"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p17",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Which of the following is unethical workplace behaviour?",
+  "o": [
+   "Respecting company policy",
+   "Bullying employees",
+   "Encrypting passwords",
+   "Reporting risks",
+   "Team collaboration"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p18",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "An effect of unethical behaviour in the workplace may include:",
+  "o": [
+   "Increased teamwork",
+   "Better trust",
+   "Improved morale",
+   "Lawsuits and resignations",
+   "Lower security risks"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km10-p19",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Plagiarism refers to:",
+  "o": [
+   "Purchasing legal software",
+   "Copying work and pretending it is your own",
+   "Registering patents",
+   "Encrypting files",
+   "Installing antivirus software"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p20",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Copyright infringement is mainly a:",
+  "o": [
+   "Financial process",
+   "Legal issue",
+   "Hardware issue",
+   "Coding standard",
+   "Human resource activity"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p21",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Which of the following is an example of intellectual property?",
+  "o": [
+   "Electricity bill",
+   "Source code",
+   "Office chair",
+   "Water supply",
+   "Internet cable"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p22",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Spamming refers to:",
+  "o": [
+   "Encrypting information",
+   "Sending unwanted messages to many users",
+   "Repairing servers",
+   "Updating databases",
+   "Compressing files"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p23",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Software licenses are important because they:",
+  "o": [
+   "Allow illegal copying",
+   "Remove copyright laws",
+   "Give permission to use software legally",
+   "Prevent internet access",
+   "Eliminate software costs"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p24",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Security is primarily used to protect:",
+  "o": [
+   "Only computer screens",
+   "Systems, applications, and information",
+   "Furniture and office paint",
+   "Employee uniforms",
+   "Marketing campaigns"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p25",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "A weakness that attackers can exploit is called a:",
+  "o": [
+   "Threat",
+   "Risk",
+   "Vulnerability",
+   "Audit",
+   "Regulation"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p26",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Which of the following is a cyber threat?",
+  "o": [
+   "Strong password",
+   "Firewall",
+   "Hacker",
+   "Security policy",
+   "Encrypted database"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p27",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Weak passwords are an example of:",
+  "o": [
+   "Governance",
+   "Vulnerabilities",
+   "Budgets",
+   "Productivity",
+   "Legislation"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p28",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Which cybersecurity domain focuses on protecting software applications?",
+  "o": [
+   "Operational Security",
+   "Information Security",
+   "Application Security",
+   "Disaster Recovery",
+   "Physical Security"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p29",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Digital forensics is mainly used for:",
+  "o": [
+   "Painting office buildings",
+   "Designing logos",
+   "Investigating electronic evidence",
+   "Writing advertisements",
+   "Creating games"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p30",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Recovering deleted files is an example of:",
+  "o": [
+   "Ethical leadership",
+   "Network design",
+   "Digital forensics",
+   "Productivity management",
+   "Budget planning"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p31",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "Performance management helps organisations to:",
+  "o": [
+   "Ignore goals",
+   "Reduce teamwork",
+   "Stay productive and efficient",
+   "Avoid planning",
+   "Increase system failures"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p32",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "Which management function involves setting goals and strategies?",
+  "o": [
+   "Leading",
+   "Controlling",
+   "Planning",
+   "Organising",
+   "Monitoring"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p33",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "Assigning tasks and resources is part of:",
+  "o": [
+   "Organising",
+   "Planning",
+   "Ethics",
+   "Auditing",
+   "Coding"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km10-p34",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "Efficiency means:",
+  "o": [
+   "Producing more useful output",
+   "Using fewer resources to complete work",
+   "Ignoring deadlines",
+   "Increasing waste",
+   "Reducing employee numbers"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p35",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "Productivity refers to:",
+  "o": [
+   "Completing more quality work",
+   "Using weaker passwords",
+   "Increasing risks",
+   "Ignoring standards",
+   "Deleting databases"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km10-p36",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "A Quality Management System (QMS) ensures:",
+  "o": [
+   "Illegal operations",
+   "Consistent quality",
+   "Poor communication",
+   "Increased downtime",
+   "Higher cybercrime"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p37",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "ISO 9001 is related to:",
+  "o": [
+   "Social media management",
+   "Quality standards",
+   "Mobile gaming",
+   "Antivirus software",
+   "Graphic design"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p38",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "Continual Improvement means:",
+  "o": [
+   "Avoiding changes",
+   "Constantly improving processes and systems",
+   "Reducing productivity intentionally",
+   "Ignoring customer complaints",
+   "Removing all security controls"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p39",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "Business sustainability refers to:",
+  "o": [
+   "Temporary operations",
+   "Running a business responsibly long-term",
+   "Avoiding profits",
+   "Removing governance",
+   "Ignoring customers"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p40",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "Supply and demand relate to:",
+  "o": [
+   "Cybersecurity laws",
+   "Market availability and customer needs",
+   "Employee leave days",
+   "Password security",
+   "Database backups"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p41",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "A budget is used to:",
+  "o": [
+   "Estimate income and expenses",
+   "Delete company records",
+   "Manage social media accounts",
+   "Replace governance structures",
+   "Track passwords only"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km10-p42",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "Which pricing strategy uses the formula: Cost + Profit?",
+  "o": [
+   "Competitive Pricing",
+   "Perceived Value Pricing",
+   "Cost-Plus Pricing",
+   "Dynamic Pricing",
+   "Open Pricing"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p43",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "Competitive pricing means:",
+  "o": [
+   "Pricing based on competitors",
+   "Giving products away for free",
+   "Ignoring customer needs",
+   "Charging random prices",
+   "Using illegal pricing methods"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km10-p44",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "Overhead costs may include:",
+  "o": [
+   "Salaries and electricity",
+   "Passwords and usernames",
+   "Source code comments",
+   "Antivirus definitions",
+   "Software bugs"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km10-p45",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "Direct labour costs refer to:",
+  "o": [
+   "Building rental costs",
+   "Employee wages linked directly to work performed",
+   "Advertising expenses",
+   "Internet browsing history",
+   "Customer complaints"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p46",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "Input costs are:",
+  "o": [
+   "Unnecessary expenses",
+   "Resources or materials used in production",
+   "Security incidents",
+   "Governance reports",
+   "Legal penalties"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p47",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "Developers and testers are examples of:",
+  "o": [
+   "Financial resources",
+   "ICT resources",
+   "Human resources",
+   "Physical resources",
+   "Operational controls"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km10-p48",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "Servers and buildings are examples of:",
+  "o": [
+   "Physical resources",
+   "Human resources",
+   "Ethical frameworks",
+   "Governance principles",
+   "Compliance controls"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km10-p49",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "Cloud systems and databases are classified as:",
+  "o": [
+   "Human resources",
+   "ICT resources",
+   "Financial resources",
+   "Ethical standards",
+   "Labour regulations"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km10-p50",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "A professional software developer should:",
+  "o": [
+   "Ignore workplace laws",
+   "Share customer passwords",
+   "Protect user data and act ethically",
+   "Use pirated software",
+   "Avoid teamwork"
+  ],
+  "a": 2
+ }
+]

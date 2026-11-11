@@ -1,0 +1,377 @@
+Name:  OUT OF 100%
+
+       Surname:
+
+National Certificate: Occupational Certificate: Software
+                                Developer
+
+                 ID 118707 LEVEL 5 – 220 CREDITS
+
+                          ASSESSMENT GUIDE
+                              SAQA: 118707
+
+                              251201-005-00-KM-11
+                                 4IR & Future Skills
+
+                              NQF Level 4, Credits 2
+                             CANDIDATE DETAILS
+
+Candidate Name & Surname:    Email:
+Contact Details:
+
+Candidate Identity Number
+Candidate Physical Address:
+
+Assessor Name & Surname:     Email:
+Assessor Number
+
+Assessor Identity Number
+Work Physical Address:
+
+Moderator Name & Surname:    Email:
+Moderator Number
+
+Moderator Identity Number
+Work Physical Address:
+
+Work Telephone Number:
+                                                                Declaration:
+
+I, __________________________________ (assessor) hereby declare that the information contained in
+the attached documentation is, to my knowledge, correct and valid.
+
+Candidate  Date
+signature
+
+Assessor   Date
+signature
+Moderator  Date
+signature
+4IR & Future Skills
+MULTIPLE CHOICE QUESTION PAPER
+
+Total Questions: 50
+Duration: 2 Hours
+Total Marks: 100
+Each Question Counts: 2%
+
+EXAMINATION INSTRUCTIONS
+Read all questions carefully before answering.
+Answer ALL questions.
+Choose the MOST correct answer from the options provided
+Each question has ONLY ONE correct answer.
+Use a blue or black pen only.
+Do NOT use pencil, correction fluid (Tipex), or erasable ink.
+
+If you wish to change the answer:
+Draw a single line (cross out) through the incorrect answer.
+Clearly mark the new answer next to it.
+Do NOT scribble or overwrite answers.
+
+Keep your handwriting neat and readable.
+No cell phones, smart devices, notes, textbooks, or internet access are allowed unless
+authorised by the facilitator.
+Any form of cheating, plagiarism, or communication with other learners during the assessment
+will result in disciplinary action.
+Ensure your name, surname, and date are written clearly on the answer sheet.
+Manage your time wisely. You have 2 hours to complete all 50 questions.
+Do not leave the examination venue without submitting your answer sheet to the
+invigilator/facilitator.
+Raise your hand if you require assistance from the invigilator.
+1. What does 4IR stand for?
+    A. Fourth Internet Revolution
+    B. Fourth Industrial Revolution
+    C. Future Industry Reformation
+    D. Fourth Integrated Revolution
+
+2. Which previous revolution did 4IR build upon?
+    A. The Agricultural Revolution
+    B. The Steam Revolution
+    C. The Digital Revolution
+    D. The Industrial Revolution
+
+3. What is the key characteristic of 4IR technologies?
+    A. They replace all human workers permanently
+    B. They blur the line between the digital and physical world
+    C. They only affect the manufacturing sector
+    D. They are limited to developed countries
+
+4. What does AI stand for?
+    A. Automated Integration
+    B. Advanced Infrastructure
+    C. Artificial Intelligence
+    D. Automated Interaction
+
+5. Machine Learning (ML) is best described as:
+    A. A programming language for robots
+    B. A subset of AI that lets programs learn from new data without being reprogrammed
+    C. A cloud storage solution
+    D. A cybersecurity tool
+6. We are in the 5th Industrial Revolution?
+    A. True
+    B. False
+
+7. What does Deep Learning absorb to learn complex patterns?
+    A. Only structured spreadsheet data
+    B. Huge volumes of unstructured data such as text, images and video
+    C. Only numerical datasets
+    D. Pre-written programming rules
+
+8. Cybersecurity protects systems and networks across which three layers?
+    A. Hardware, software and users
+    B. People, processes and technology
+    C. Cloud, mobile and desktop
+    D. Servers, routers and browsers
+
+9. What does IoT stand for?
+    A. Integration of Technology
+    B. Industry of Tools
+    C. Internet of Things
+    D. Interface of Technology
+
+10. RPA software bots are primarily used to:
+    A. Design mobile applications
+    B. Automate repetitive GUI-based tasks to reduce manual effort
+    C. Build machine learning models
+    D. Manage cloud infrastructure
+
+11. Afro-centric approach involves spirituality?
+    A. True
+    B. False
+12. What is not a critical success factors for Design Thinking according to SAP?
+    A. Speed
+    B. Leadership
+    C. Environment
+    D. Process
+
+13. What does RPA stand for?
+    A. Remote Processing Application
+    B. Robotic Process Automation
+    C. Rapid Program Analysis
+    D. Real-time Processing Algorithm
+
+14. Which of the following is a subset of Artificial Intelligence?
+    A. Cloud Computing
+    B. Cybersecurity
+    C. Machine Learning
+    D. Data Storage
+
+15. What is QA automation used for?
+    A. Designing user interfaces
+    B. Running tests on software being developed
+    C. Managing cloud storage
+    D. Creating programming languages
+
+16. E-waste refers to:
+    A. Digital data deleted from a server
+    B. Discarded electrical or electronic devices at the end of their useful life
+    C. Electronic marketing waste
+    D. Errors in electronic communication
+17. What is CSS used for in web development?
+    A. Adding interactivity to a website
+    B. Controlling presentation, formatting, and layout
+    C. Storing website databases
+    D. Connecting to internet servers
+
+18. Which programming language is 'write once, run anywhere' and runs on the JVM?
+    A. Python
+    B. C#
+    C. Java
+    D. JavaScript
+
+19. Which language runs directly in the browser and powers web interactivity?
+    A. SQL
+    B. C++
+    C. Python
+    D. JavaScript
+
+20. JavaScript was invented by Brendan Eich and released in which year?
+    A. 1990
+    B. 1995
+    C. 2000
+    D. 2005
+
+21. Which HTML version became the current standard in 2014?
+    A. HTML 3.2
+    B. HTML 4.0
+    C. HTML 4.5
+    D. HTML 5.0
+22. Which language is best suited to Windows, web and game development within the
+    Microsoft ecosystem?
+    A. Java
+    B. C++
+    C. Python
+    D. C#
+
+23. Disruptive thinking is defined as:
+    A. Breaking company rules deliberately
+    B. Thinking that challenges the traditional way of doing things to drive transformational
+         innovation
+    C. Disrupting competitors' products
+    D. Avoiding the use of new technology
+
+24. Which operating system dominates servers and supercomputing?
+    A. Windows Server
+    B. macOS
+    C. Android
+    D. Linux
+
+25. Which mobile operating system holds approximately 72% of global market share?
+    A. iOS
+    B. Android
+    C. Windows Mobile
+    D. HarmonyOS
+
+26. Which of the following is NOT listed as a level of MS Office proficiency?
+    A. Fundamental
+    B. Proficient
+    C. Expert
+    D. Advanced
+27. The Afro-centric approach to 4IR means:
+    A. Rejecting all foreign technology
+    B. Importing solutions from other continents unchanged
+    C. Taking the best from global products and adapting them to solve African challenges
+         locally
+    D. Only using software made in Africa
+
+28. Which philosophy is linked to community-centred technology solutions in the Afro-
+    centric context?
+    A. Kaizen
+    B. Ubuntu
+    C. Agile
+    D. Lean
+
+29. Emotional Intelligence (EQ) falls under which category of skills?
+    A. Technical hard skills
+    B. Soft skills
+    C. Computing knowledge
+    D. QA automation skills
+
+30.Which component of 4IR is a 'transformative and disruptive set of technologies'?
+    A. Data Science
+    B. Quality Engineering Automation
+    C. Cloud Computing
+    D. Internet of Things
+
+31. Which of the following is NOT a concern related to IoT growth?
+    A. Privacy
+    B. Security
+    C. Cost of internet access
+    D. Both privacy and security are concerns
+32. Which type of communication includes body language, tone of voice and facial
+    expressions?
+    A. Written communication
+    B. Verbal communication
+    C. Non-verbal communication
+    D. Visual communication
+
+33. Poor communication in the workplace can result in:
+    A. Faster project delivery
+    B. Missed deadlines, rework, conflict and low morale
+    C. Stronger team relationships
+    D. Reduced project costs
+
+34. What does BRS stand for in software development?
+    A. Basic Runtime System
+    B. Business Requirement Specifications
+    C. Backend Resource Schema
+    D. Business Reporting Standards
+
+35. What does ERP stand for
+    A. Effective Resource Procurement
+    B. Erotic Roleplay
+    C. Engineering Resource Planning
+    D. Enterprise Resource Planning
+
+36. What is open source?
+    A. Software sold at a low price
+    B. A government-run internet programme
+    C. An operating system developed by Microsoft
+    D. Source code made freely available
+37. How many e-waste categories does the EPA classify?
+    A. 5
+    B. 7
+    C. 10
+    D. 15
+
+38. Customer service covers support given:
+    A. Only after a product is delivered
+    B. Only during the sale
+    C. Before, during and after a product or service is delivered
+    D. Only when a complaint is received
+
+39. Which of the following is an INTRAPERSONAL skill?
+    A. Conflict resolution and negotiation
+    B. Building trust and maintaining healthy relationships
+    C. Adapting communication style to different people
+    D. Resilience: bouncing back from setbacks and failures
+
+40. What is the purpose of design thinking?
+    A. To create artistic designs for products
+    B. To help people find solutions to customer problems through empathy and
+         prototyping
+    C. To train employees in graphic design
+    D. To develop marketing strategies
+
+41. What is a key principle of teamwork in the workplace?
+    A. Each person works independently
+    B. Common goals and collaboration
+    C. Competition between team members
+    D. One person makes all decisions
+42. Which of the following is a barrier to communication?
+    A. Clear language
+    B. Active listening
+    C. Language differences and noise
+    D. Open-door policies
+
+43. What does a job description typically include?
+    A. Employee personal details only
+    B. Purpose, job and person specification, content, and alignment to performance
+         standards
+    C. Only the salary information
+    D. A list of company products
+
+44. What is customer care focused on?
+    A. Maximising sales at all costs
+    B. Meeting and exceeding customer needs and ensuring satisfaction
+    C. Reducing the number of customers
+    D. Automating all customer interactions
+
+45. What is the purpose of an agenda in a meeting?
+    A. To record who attended the meeting
+    B. To outline the topics to be discussed in advance
+    C. To summarise decisions made after the meeting
+    D. To assign tasks to team members
+
+46. What is a technical report used for?
+    A. Marketing the company's products
+    B. Documenting technical processes, findings or recommendations
+    C. Recording attendance at meetings
+    D. Managing customer databases
+    47. Which skill involves managing one's own emotions and behaviour?
+         A. Interpersonal skills
+         B. Intrapersonal skills
+         C. Communication skills
+         D. Leadership skills
+
+    48. What does a WSP committee stand for in South African workplaces?
+         A. Workplace Safety Protocol
+         B. Workplace Skills Plan
+         C. Work Standards and Policies
+         D. Worker Support Programme
+
+    49. When did the 4IR begin
+         A. 2016
+         B. 2012
+         C. 2005
+         D. 2010
+
+    50. The three defining characteristics of Big Data are:
+         A) Speed, Size and Structure
+         B) Value, Veracity and Validity
+         C) Volume, Velocity and Variety
+         D) Visual, Verbal and Virtual
+
+Total: 100%
+Hours: 2 hours
+

@@ -1,0 +1,317 @@
+251201-005-00-KM-02, Desktop and Professional
+     Software to Communicate and Visualise
+        Information, NQF Level 4, Credits 8
+
+                   Learner Workbook
+                   MODULE TWO (2)
+                                                             Version 1.0  Page 2 of 14
+
+        Document Version                  1.0
+
+Document Version                   Initials Description
+Date Published
+Publisher
+
+      Document Change History
+
+Date                      Version
+
+                          1.0
+
+Module #                       251201005-KM-02
+NQF Level                      4
+Notional hours                 80
+Credit(s)                      8
+Occupational Code              251201005
+SAQA QUAL ID                   118707
+Qualification Title            Occupational Certificate: Software Developer Level-5 (220 Credits).
+Version 1.0  Page 3 of 14
+
+CONTACT INFORMATION:
+
+ Name
+ Contact Address
+ Telephone (H)
+ Telephone (W)
+ Facsimile
+ Cellular
+ E-mail
+
+Purpose
+The main focus of the learning in this knowledge module is to build an understanding of the functioning
+and
+purpose of information, computer technology and computer hardware units. The learning of this module
+will
+also enable the learner to acquire an understanding of the principles of electronic communication and the
+operation and functioning of soft-ware packages, including the design of presentations
+The learning will enable learners to demonstrate an understanding of:
+
+    • K M-02-KT01 : Electronic Communication 15%
+    • K M-02-KT02 : Software Apps for office use 15%
+    • K M-02-KT03 : Operating a software package 15%
+    • K M-02-KT04 : Text documents using an appropriate software package 40%
+    • K M-02-KT05 : Presentations using and appropriate software package 15%
+Entry Requirements
+    • NQF 4
+Provider Accreditation Requirements for the Knowledge Module
+Version 1.0  Page 4 of 14
+
+Physical Requirements:
+    • The provider must have lesson plans and structured learning material or provide learners with
+         access to structured learning material that addresses all the topics in all the knowledge modules
+         as well as the applied knowledge in the practical skills
+    • QCTO/ MICT SETA requirements
+
+Human Resource Requirements:
+    • Lecturer/learner ratio of 1:20 (Maximum)
+    • Qualification of lecturer (SME):
+    • NQF 6 in industry recognized qualifications with 1 years’ experience in the IT industry
+    • AI vendor certification (where applicable)
+    • Assessors and moderators: accredited by the MICT SETA
+
+Legal Requirements:
+    • Legal (product) licenses to use the software for learning and training (where applicable)
+    • OHS compliance certificate
+    • Ethical clearance (where necessary)
+
+Exemptions
+    • No exemptions, but the module can be achieved in full through a normal RPL process
+
+Assessments
+Integrated Formative Assessment: The skills development provider will use the curriculum to guide them
+on the stipulated internal assessment criteria and weighting. They will also apply the scope of practical skills
+and applied knowledge as stipulated by the internal assessment criteria. This formative assessment leads
+to entrance into the integrated external summative assessment.
+
+Integrated Summative Assessment: An external integrated summative assessment, conducted through the
+relevant QCTO Assessment Quality partner is required for the issuing of this qualification. The external
+integrated summative assessment will focus on the exit level outcomes and associated assessment criteria.
+Version 1.0  Page 5 of 14
+
+The assessment will be conducted through written assessment and the evaluation of practical tasks at
+decentralised approved assessment sites by a panel of assessors evaluated by assessor(s) registered with
+the AQP within a period of 1 day.
+
+ TABLE OF CONTENTS
+
+             Document Version............................................................................................................................................... 2
+             Document Change History................................................................................................................................. 2
+TABLE OF CONTENTS........................................................................................................................................................... 5
+PURPOSE OF THE QUALIFICATION.................................................................................................................................. 6
+QUALIFICATION RULES ........................................................................................................................................................ 7
+EXIT LEVEL OUTCOMES ....................................................................................................................................................... 9
+KM-02-KT01 : Electronic Communication 15% ..............................................................................................................10
+KM-02-KT02 : Software Apps for office use 15%.......................................................................................................... 11
+KM-02-KT03 : Operating a software package 15%......................................................................................................12
+KM-02-KT04 : Text documents using an appropriate software package 40% ....................................................13
+KM02-KT05 : Presentations using and appropriate software package 15% .........................................................14
+                              Version 1.0  Page 6 of 14
+
+PURPOSE OF THE QUALIFICATION
+
+The purpose of this qualification is to prepare a learner to operate as a Software Developer
+A Software Developer analyses a set of requirements, translates these into a working software solution
+using a programming language. They test, implement and maintain software applications to meet client
+specifications as well as functional and technical requirements
+A qualified learner will be able to:
+
+    • _Interrogate the specification and problem and interpret it into code and articulate in writing.
+    • _Build a logical flow using the framework and methodologies at their disposal to propose possible
+
+         solutions to business challenges.
+    • _Programme effectively using a suitable programming language to develop and test new solutions
+
+         and update existing solutions.
+Version 1.0  Page 7 of 14
+
+QUALIFICATION RULES
+
+This qualification is made up of the following compulsory Knowledge and Practical Skills Modules:
+Knowledge Modules:
+
+    • 251201005-KM-01, Computers and Computing Systems, NQF Level 4, Credits 12
+    • 251201005-KM-02, Desktop and Professional Software to Communicate and Visualise Information,
+    • NQF Level 4, Credits 8
+    • 251201005-KM-03, Automated Webscraping as a Data Source, NQF Level 5, Credits 8
+    • 251201005-KM-04, Logical Thinking and Basic Calculations, NQF Level 4, Credits 2
+    • 251201005-KM-05, Computing Theory, NQF Level 4, Credits 2
+    • 251201005-KM-06, Software Development with HTML5, Opensource Frameworks and Libraries,
+    • NQF Level 5, Credits 16
+    • 251201005-KM-07, UML as Standard Modelling Language for Software and Systems Development,
+    • NQF Level 5, Credits 4
+    • 251201005-KM-08, Obtaining, Querying, Manipulating and Presenting Data with and without MVC,
+    • NQF Level 5, Credits 6
+    • 251201005-KM-09, Software Development Life Cycle, Programming Languages, Algorithms and
+    • Security, NQF Level 5, Credits 3
+    • 251201005-KM-10, Introduction to Software Developer Governance, Legislation and Ethics, NQF
+    • Level 4, Credits 2
+    • 251201005-KM-11, 4IR and Future Skills, NQF Level 4, Credits 2
+    • 251201005-KM-12, Design Thinking Principles for Innovation, NQF Level 4, Credits 1
+Total number of credits for Knowledge Modules: 66
+Practical Skills Modules:
+    • 251201005-PM-01, Use Software to Communicate and Visualise Information, NQF Level 4, Credits
+    •3
+Version 1.0  Page 8 of 14
+
+    • 251201005-PM-02, Use and Manage Spreadsheets and Workbooks, NQF Level 4, Credits 3
+    • 251201005-PM-03, Use Desktop Applications to Analyse, Visualise and report on Data, NQF Level
+    • 5, Credits 3
+    • 251201005-PM-04, Use a Visual Analytics Platform and Visualisation Tools to Analyse, Visualise
+    • and report on Data, NQF Level 5, Credits 3
+    • 251201005-PM-05, Query and Massage Data, NQF Level 5, Credits 3
+    • 251201005-PM-06, Apply Logical Thinking and Maths, NQF Level 4, Credits 3
+    • 251201005-PM-07, Apply Code to use a Software Toolkit/Platform in the Field of Study or
+    • Employment, NQF Level 5, Credits 3
+    • 251201005-PM-08, Develop Software using HTML5, Opensource Frameworks and Libraries, NQF
+    • Level 5, Credits 16
+    • 251201005-PM-09, Design and Build Web Applications, Desktop Graphical User Interfaces or
+    • Mobile Apps, NQF Level 5, Credits 8
+    • 251201005-PM-10, Use a Cloud Automation Platform to Create Solutions, NQF Level 4, Credits 8
+    • 251201005-PM-11, Develop Software using Python, NQF Level 5, Credits 12
+    • 251201005-PM-12, Apply the Development Cycle when Developing Software, NQF Level 5, Credits
+    • 16
+    • 251201005-PM-13, Participate in a Design Thinking for Innovation Workshop, NQF Level 4, Credits
+    •4
+    • 251201005-PM-14, Function Ethically and Effectively in a Team, NQF Level 4, Credits 4
+Total number of credits for Practical Skills Modules: 89
+
+Work Experience Modules:
+    • 251201005-WM-01, Technical Requirement Analysis and Refinement, NQF Level 5, Credits 15
+    • 251201005-WM-02, Modelling Processes, NQF Level 5, Credits 15
+    • 251201005-WM-03, Programming for Software Solution Development, NQF Level 5, Credits 25
+    • 251201005-WM-04, Capstone project, NQF Level 5, Credits 10
+
+Total number of credits for Work Experience Modules: 65
+                     Version 1.0  Page 9 of 14
+
+EXIT LEVEL OUTCOMES
+
+• Interrogate the specification and problem and interpret it into code and articulate in writing (15%)
+• Build a logical flow using industry standard frameworks and methodologies to propose possible
+
+    solutions to business challenges in order to meet both functional and technical requirements (25%)
+• Programme effectively using a suitable programming language to develop new solutions and
+
+    update existing solutions. Range: e.g. software applications, web sites, data communication
+    processes and user interfaces, database connection for CRUD (create-read-update-delete)
+    statements (35%)
+• Test and maintain software and recommend improvements to ensure strong functionality and
+    optimisation to meet both functional and technical requirements (20%)
+• Function effectively, efficiently and ethically in the workplace to achieve company and team goals
+    and targets (5%)
+                                           Version 1.0  Page 10 of 14
+
+KM-02-KT01 : Electronic Communication 15%
+
+    1. Electronic communication options are identified and the purposes thereof are described and
+         applied
+
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+____________________________________________________________
+                                               Version 1.0  Page 11 of 14
+
+KM-02-KT02 : Software Apps for office use 15%
+
+1. Demonstrated how to find files in computer
+
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+____________________________________________________________
+                                               Version 1.0  Page 12 of 14
+
+KM-02-KT03 : Operating a software package 15%
+
+1. Describe how create a new folder
+
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+____________________________________________________________
+                                                                                  Version 1.0  Page 13 of 14
+KM-02-KT04 : Text documents using an appropriate software package 40%
+
+1. Define page formats
+
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+_________________________________________________________________________________________________________
+____________________________________________________________
+                                                                                  Version 1.0  Page 14 of 14
+KM02-KT05 : Presentations using and appropriate software package 15%
+
+1. Demonstrate an ability to use software for creating presentations using various tools,
+    functionalities and options
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    _________________________________________________________________________________________________
+    ___________________________________________________________________________________________
+

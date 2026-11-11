@@ -1,0 +1,385 @@
+Name:  OUT OF 100%
+       Surname:
+
+                  National Certificate: Occupational Certificate:
+                                  Software Developer
+
+                          ID 118707 LEVEL 5 – 220 CREDITS
+
+                                  ASSESSMENT GUIDE
+                                      SAQA: 118707
+
+       251201-005-00-KM-06, Programming Libraries, NQF Level 5, Credits 16
+
+                                CANDIDATE DETAILS
+Candidate Name:               Contact Details:
+Physical Address:             Email:
+Identity Number               Email:
+Tel:                          Email
+Assessor Name:
+Assessor Number
+Moderator Name:
+Moderator Number
+
+Physical Address:
+
+Tel:
+
+Declaration:
+
+I, __________________________________ (assessor) hereby declare that the information contained in the
+attached documentation is, to my knowledge, correct and valid.
+
+Candidate signature           Date
+____________________________  ______________
+Assessor signature            Date
+____________________________  ______________
+Moderator signature           Date
+____________________________  ______________
+KM-06: Programming Libraries
+MULTIPLE CHOICE QUESTION PAPER
+
+Total Questions: 50
+Duration: 2 Hours
+Total Marks: 100
+Each Question Counts: 2%
+
+EXAMINATION INSTRUCTIONS
+Read all questions carefully before answering.
+Answer ALL questions.
+Choose the MOST correct answer from the options provided
+Each question has ONLY ONE correct answer.
+Use a blue or black pen only.
+Do NOT use pencil, correction fluid (Tipex), or erasable ink.
+
+If you wish to change the answer:
+Draw a single line (cross out) through the incorrect answer.
+Clearly mark the new answer next to it.
+Do NOT scribble or overwrite answers.
+
+Keep your handwriting neat and readable.
+No cell phones, smart devices, notes, textbooks, or internet access are allowed unless authorised by the
+facilitator.
+Any form of cheating, plagiarism, or communication with other learners during the assessment will result in
+disciplinary action.
+Ensure your name, surname, and date are written clearly on the answer sheet.
+Manage your time wisely. You have 2 hours to complete all 50 questions.
+Do not leave the examination venue without submitting your answer sheet to the invigilator/facilitator.
+Raise your hand if you require assistance from the invigilator.
+1. What is a core class in programming?
+         A. A class that only stores data with no methods
+         B. A class written to store key code that a programmer uses many times within a program, making
+              overall code more efficient
+         C. A base class that cannot be subclassed
+         D. A class that only runs once
+
+2. Which of the following is listed as a core programming concept?
+         A. Video editing
+         B. Variable declaration, data types, flow control, OOP, and debugging
+         C. Network hardware installation
+         D. Graphic design
+
+3. What does 'branching' allow a program to do?
+         A. Only repeat code
+         B. Take different paths based on certain conditions, enabling decision-making
+         C. Declare variables
+         D. Stop running
+
+4. Input validation reduces the attack surface of applications by:
+         A. Encrypting all data by default
+         B. Providing security to certain forms of data by checking incoming data before it is processed
+         C. Deleting all user input
+         D. Blocking all network access
+
+5. Which of the following is named as a core programming IDE tool?
+         A. Google Chrome
+         B. IntelliJ IDEA — written in Java, with smart code completion and developer tools
+         C. Microsoft Excel
+         D. Adobe Photoshop
+
+6. To create a well-structured application, the guide lists which first step?
+         A. Submit it to the App Store
+         B. Immediately start coding
+         C. Generate an app idea
+         D. Do competitive market research
+
+7. Object-Oriented Programming (OOP) organizes software design around:
+         A. Functions and logic only
+         B. Data (objects) rather than functions and logic
+         C. Only loops and conditionals
+         D. Hardware components
+
+8. Which OOP principle states that all important information is contained inside an object and only select
+    information is exposed?
+         A. Inheritance
+         B. Polymorphism
+         C. Encapsulation
+         D. Abstraction
+
+9. Inheritance in OOP is described as:
+         A. The ability to hide data
+         B. Objects being designed to share behaviours and take on more than one form
+         C. The ability of one object to acquire some or all properties of another object, enabling code
+              reuse
+         D. Restricting access to data
+
+10. Polymorphism in OOP allows:
+         A. Only one type of object to exist
+         B. Objects of different types to pass through the same interface, reducing the need to duplicate
+              code
+         C. Data to be hidden from all external objects
+         D. Classes to only have one method
+
+11. In OOP, a class is best described as:
+         A. An instance of an object
+         B. A user-defined data type that acts as the blueprint for individual objects, attributes, and
+              methods
+         C. A runtime value
+         D. A compiled executable
+
+12. Abstraction in OOP is described as:
+         A. Making all data public
+         B. The process of selecting relevant data from a larger pool to show only details relevant to the
+              object
+         C. Creating multiple instances of a class
+         D. Sharing all methods between classes
+
+13. Good programming logic requires which of the following practices?
+         A. Reinventing the wheel for every problem
+         B. Using data structures, clean and refactored code, structured code, and practising thinking in
+              small problems
+         C. Using only one programming language
+         D. Avoiding all frameworks
+
+14. A variable in programming is a name given to:
+         A. A function only
+         B. A computer memory location in order to store data; it acts as a container
+         C. A hardware register
+         D. A network address
+15. Which type of variable is declared outside of a function and can be accessed from any part of the
+    program?
+         A. Local variable
+         B. Instance variable
+         C. Class variable
+         D. Global variable
+
+16. The For Each Next loop in Visual Basic differs from the For Next loop in that:
+         A. For Each Next uses indexes
+         B. For Each Next passes through the elements in a set, not the indexes
+         C. For Each Next only works with numbers
+         D. For Next is not a valid loop
+
+17. User Interface (UI) design focuses on:
+         A. Backend server logic only
+         B. Anticipating what users need to do and ensuring the interface has elements that are easy to
+              access, understand, and use
+         C. Only visual aesthetics with no usability consideration
+         D. Database schema design
+
+18. Which UI design best practice states that the interface should not draw attention to itself?
+         A. Make the interface as complex as possible
+         B. Keep the interface simple; the best interfaces are almost invisible to the user
+         C. Use as many colours as possible
+         D. Add as many features as possible
+
+19. The Select Case statement in programming is best used when:
+         A. You need to handle only one condition
+         B. You want to execute code blocks dependent on the value of a single variable or expression
+         C. You need nested loops
+         D. You need to declare variables
+
+20. Data storage in software applications can involve:
+         A. Only RAM storage
+         B. Databases (such as using SQL) or files on the user's device
+         C. Only cloud storage
+         D. Only cookies
+
+21. Two key properties that distinguish a web application from a traditional website are:
+         A. A one-to-one relationship with each user and ability to permanently change stored data
+         B. Only displaying static content
+         C. Only using HTML
+         D. Requiring no internet connection
+
+22. Input validation should be applied at which two levels?
+         A. Physical and digital
+         B. Syntactical (correct syntax of structured fields) and semantic (correctness in a business context)
+         C. Only at the database level
+         D. Only at the UI level
+
+23. An HTML form (web form) is:
+         A. A type of database
+         B. An online page that allows for user input, rendered in browsers using HTML
+         C. A CSS styling rule
+         D. A JavaScript function
+
+24. Allow list validation is preferred over block list because:
+         A. Block lists are easier to maintain
+         B. Allow listing defines exactly what IS authorized; block lists are easily bypassed and may block
+              legitimate input like O'Brian
+         C. Block lists are more secure
+         D. Allow lists require less code
+
+25. The primary purpose of feedback to users in web applications is:
+         A. To distract the user
+         B. To inform the user about the status of their actions, including whether input is accepted or
+              incorrect
+         C. To display advertising
+         D. To reset the form automatically
+
+26. Which of the following is listed as a tool for creating web applications?
+         A. Adobe Photoshop
+         B. GitHub and jQuery
+         C. Microsoft Excel
+         D. Apache Open Office
+
+27. A web application is defined as:
+         A. A desktop-only software
+         B. A computer program that utilizes web browsers and web technology to perform tasks over the
+              Internet
+         C. An application that runs without internet
+         D. A mobile-only application
+
+28. Server-side scripts in web applications handle:
+         A. Only visual display
+         B. The storage and retrieval of information
+         C. Keyboard input only
+         D. Network hardware management
+
+29. A benefit of web applications over desktop applications is:
+         A. They require specific operating systems
+         B. They run on multiple platforms regardless of OS or device as long as the browser is compatible
+         C. They are always faster
+         D. They require large local storage
+
+30. The application life cycle for web components includes which first step?
+         A. Deploy the application
+         B. Package the application
+         C. Develop the web component code
+         D. Submit to the app store
+
+31. A graphical user interface (GUI) is listed under which category of user interfaces?
+         A. Command line interface (CLI)
+         B. Natural language interface
+         C. Graphical user interface (GUI)
+         D. Voice user interface (VUI)
+
+32. HTML5 is a cooperation between which two organizations?
+         A. Microsoft and Apple
+         B. W3C (World Wide Web Consortium) and WHATWG (Web Hypertext Application Technology
+              Working Group)
+         C. Google and Facebook
+         D. IBM and Oracle
+
+33. Which new feature in HTML5 allows embedding audio or video without third-party plugins?
+         A. <frame> tag
+         B. <embed> tag only
+         C. <audio> and <video> elements
+         D. <object> tag only
+
+34. The HTML5 <canvas> element supports:
+         A. Only text content
+         B. A two-dimensional drawing surface that can be programmed with JavaScript
+         C. Database storage
+         D. Network requests
+
+35. HTML formatting element <strong> is used for:
+         A. Strikethrough text
+         B. Bold text without extra importance (that's <b>); <strong> marks important text
+         C. Superscript text
+         D. Deleted text
+
+36. The five key HTML5 structural elements used to organize page content are:
+         A. div, span, p, table, a
+         B. header, nav, main, aside, footer
+         C. input, form, button, label, select
+         D. h1, h2, h3, h4, h5
+
+37. The simplest HTML5 validation feature that makes an input mandatory is:
+         A. The 'optional' attribute
+         B. The 'required' attribute
+         C. The 'validate' attribute
+         D. The 'mandatory' attribute
+
+38. In HTML5 graphics, which two types exist?
+         A. PNG and JPEG
+         B. Canvas and Scalable Vector Graphics (SVG)
+         C. GIF and BMP
+         D. TIFF and WebP
+
+39. CSS stands for:
+         A. Computer Style Sheets
+         B. Cascading Style Sheets
+         C. Creative Styling System
+         D. Coloured Style Sheets
+
+40. A CSS selector points to:
+         A. The CSS file name
+         B. The HTML element you want to style
+         C. A JavaScript function
+         D. A database table
+
+41. The Document Object Model (DOM) is:
+         A. A programming language
+         B. A programming interface for web documents that represents the page as nodes and objects so
+              programs can change structure, style, and content
+         C. A type of CSS selector
+         D. A database schema
+
+42. Which CSS position value is the default and does NOT respond to left, right, top, or bottom properties?
+         A. relative
+         B. absolute
+         C. fixed
+         D. static
+
+43. In a fluid (%) layout, elements are sized using percentages which allows the layout to:
+         A. Stay fixed regardless of screen size
+         B. Stretch, expand, or contract to the size of the user's device
+         C. Overflow on all screens
+         D. Only work on mobile devices
+
+44. CSS animations consist of two components:
+         A. A font and a colour
+         B. A style describing the animation and a set of keyframes indicating start/end states
+         C. A selector and a property
+         D. An element and a class
+45. An advantage of CSS mentioned in the guide is:
+         A. It requires separate styling for each HTML page
+         B. CSS saves time — you can write CSS once and reuse the same sheet in multiple HTML pages
+         C. CSS is not supported in modern browsers
+         D. CSS can only change font colours
+
+46. JavaScript was first known as:
+         A. Java
+         B. LiveScript
+         C. EcmaScript
+         D. JScript
+
+47. Client-side JavaScript is used when the script is:
+         A. Only run on the server
+         B. Included in or referenced by an HTML document, executed by the browser
+         C. Stored in a database
+         D. Compiled to binary
+
+48. A key advantage of JavaScript is:
+         A. It requires full page reloads for all actions
+         B. Less server interaction — you can validate user input before sending to the server, reducing
+              server load
+         C. It cannot handle user events
+         D. It only works in Internet Explorer
+
+49. JavaScript animations can handle things CSS cannot, such as:
+         A. Changing font colours
+         B. Moving along a complex path with a timing function different from Bezier curves, or animations
+              on a canvas
+         C. Only fading elements in or out
+         D. Changing background colours
+
+50. The <IMG> element's ALT attribute is used for:
+         A. Setting image size
+         B. Providing alternate text for the image for those who cannot see graphics
+         C. Setting image borders
+         D. Linking to another page
+
+Total: 100%
+Hours: 2 hours
+

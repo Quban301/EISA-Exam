@@ -1,0 +1,639 @@
+[
+ {
+  "id": "km02-p1",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What does the abbreviation TCP/IP stand for?",
+  "o": [
+   "Transfer Control Protocol / Internet Protocol",
+   "Total Computer Protocol / Internet Provider",
+   "Transmission Cable Protocol / Internal Process",
+   "Text Communication Protocol / Image Protocol"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km02-p2",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What is the function of a modem when connecting to an ISP?",
+  "o": [
+   "It stores web pages locally",
+   "It converts digital signals to analogue and analogue signals to digital",
+   "It blocks viruses from the network",
+   "It increases the size of the hard drive"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p3",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "In ADSL (Asymmetric Digital Subscriber Line), how do download and upload speeds compare?",
+  "o": [
+   "Upload speed is higher than download speed",
+   "Download speed is higher than upload speed",
+   "Download and upload speeds are exactly the same",
+   "Neither download nor upload is possible"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p4",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "A website is best defined as:",
+  "o": [
+   "A single web page only",
+   "A collection of web pages and related content identified by a common domain name and published on at least one web server",
+   "A type of email program",
+   "A physical server in a data centre"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p5",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which of the following is described as an old, slow way of connecting to the internet that uses a phone line and cannot support video/audio chat?",
+  "o": [
+   "Broadband",
+   "Fibre optic",
+   "Dialup connection",
+   "Satellite"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km02-p6",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "In the context of digital learning, what does MOOC stand for?",
+  "o": [
+   "Mobile Online Open Class",
+   "Massive Open Online Course",
+   "Managed Offline Online Course",
+   "Multiple Open Operating Course"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p7",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which type of virtual meeting allows participants to connect using only a telephone or cell phone line, where only their voices are heard?",
+  "o": [
+   "Videoconferencing",
+   "Web conferencing",
+   "Teleconferencing",
+   "Webinar"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km02-p8",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "According to the guide, which year was the World Wide Web (www) technology launched?",
+  "o": [
+   "1970",
+   "1980",
+   "1990",
+   "1995"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km02-p9",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which Microsoft application is identified as an electronic spreadsheet program?",
+  "o": [
+   "Word",
+   "Excel",
+   "Access",
+   "PowerPoint"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p10",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which Microsoft product is given as a common example of a desktop database?",
+  "o": [
+   "Excel",
+   "Access",
+   "Outlook",
+   "OneNote"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p11",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which presentation tool is described as a cloud-based service for presenting ideas from a virtual canvas?",
+  "o": [
+   "Google Slides",
+   "Haiku Deck",
+   "Prezi",
+   "Sway"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km02-p12",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "An electronic document is best described as:",
+  "o": [
+   "Any printed paper output only",
+   "Any electronic media content intended to be used in electronic form or as printed output",
+   "A computer program or system file",
+   "A type of hardware device"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p13",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What is a key feature of an Electronic Meeting System (EMS) that helps overcome limitations of face- to-face meetings?",
+  "o": [
+   "It eliminates the need for any software",
+   "Electronic brainstorming, often in an anonymous format, with voting and discussion tools",
+   "It requires all participants to be in one room",
+   "It only works with paper documents"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p14",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Which is listed as a benefit of email as a form of electronic communication?",
+  "o": [
+   "It requires postage stamps",
+   "Ease of usage and it is completely free",
+   "It can only send plain text",
+   "It works without the internet"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p16",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "What does a Fax machine primarily do?",
+  "o": [
+   "Plays audio files",
+   "Scans a document electronically and broadcasts signals over a telephone line so a copy is replicated at the receiving end",
+   "Stores files in the cloud",
+   "Edits video footage"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p17",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "What is the main difference between moving and copying a file?",
+  "o": [
+   "Moving creates a duplicate; copying deletes the original",
+   "Moving deletes the original and places it elsewhere; copying makes a duplicate in another location",
+   "There is no difference",
+   "Copying always changes the file name"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p18",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Which keyboard shortcut opens File Explorer in Windows?",
+  "o": [
+   "Win + E",
+   "Ctrl + A",
+   "Alt + F4",
+   "Win + D"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km02-p19",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "When dragging a file from a USB memory stick to your home folder (a different device), what happens by default?",
+  "o": [
+   "The file is deleted",
+   "The file is moved",
+   "The file is copied",
+   "Nothing happens"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km02-p20",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "To format a floppy diskette at the MS-DOS prompt, which command is used?",
+  "o": [
+   "format a:",
+   "del a:",
+   "copy a:",
+   "dir a:"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km02-p21",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Which characters can NOT be used in a folder name?",
+  "o": [
+   "Letters and numbers",
+   "Slashes, colons, semicolons, dashes, or periods",
+   "Spaces",
+   "Capital letters"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p22",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "Which keyboard shortcut is used to undo an action?",
+  "o": [
+   "Ctrl + Z",
+   "Ctrl + C",
+   "Ctrl + V",
+   "Ctrl + P"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km02-p23",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "To open a folder on the desktop using a mouse, you place the pointer over it and then:",
+  "o": [
+   "Single-click once",
+   "Double-click (click twice in rapid succession on the left mouse button)",
+   "Right-click and choose Delete",
+   "Press the spacebar"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p24",
+  "t": "mcq",
+  "kt": "KT03",
+  "q": "If desktop icons are not showing, how can you restore the Recycle Bin icon?",
+  "o": [
+   "Reinstall Windows",
+   "Go to Settings > Personalization > Themes > Desktop icon settings and check the Recycle Bin box",
+   "Format the hard drive",
+   "Buy a new monitor"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p25",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Which keyboard shortcut selects all text in a Word document?",
+  "o": [
+   "Ctrl + A",
+   "Ctrl + S",
+   "Ctrl + X",
+   "Ctrl + B"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km02-p26",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "To select a single word in Word quickly, you should:",
+  "o": [
+   "Press Enter",
+   "Double-click that word",
+   "Right-click and choose Delete",
+   "Press the spacebar twice"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p27",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "In the Find and Replace feature, which option changes every occurrence of a word at once?",
+  "o": [
+   "Find Next",
+   "Replace",
+   "Replace All",
+   "Match case"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km02-p28",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "When inserting text, what does Overtype mode do?",
+  "o": [
+   "Adds new text without affecting existing text",
+   "Replaces the text you type over as you type in new text",
+   "Deletes the entire document",
+   "Changes the font automatically"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p29",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "To use different page-number formats in different sections of a document, you must first:",
+  "o": [
+   "Delete the header",
+   "Create a section break (e.g., Layout > Breaks > Next Page) and deselect Link to Previous",
+   "Change the font size",
+   "Save the file as a PDF"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p30",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Which tool is used to copy formatting from one piece of text and apply it to another?",
+  "o": [
+   "Format Painter",
+   "Find and Replace",
+   "Spell Checker",
+   "Track Changes"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km02-p31",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "According to the guide, Word deals with formatting on which three levels?",
+  "o": [
+   "Files, folders, and drives",
+   "Characters, paragraphs, and sections",
+   "Headings, footers, and margins",
+   "Fonts, colours, and sizes"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p32",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "The keyboard shortcut Ctrl+B in Word is used to:",
+  "o": [
+   "Toggle bold on and off",
+   "Toggle italics on and off",
+   "Underline text",
+   "Change case"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km02-p33",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "What does CSS stand for in the context of stylesheets?",
+  "o": [
+   "Computer Style System",
+   "Cascading Style Sheets",
+   "Central Style Source",
+   "Coded Style Standard"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p34",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Which menu path is used in Word to insert a special symbol?",
+  "o": [
+   "Home > Replace",
+   "Insert > Symbol",
+   "Design > Page Borders",
+   "References > Insert Table of Figures"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p35",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "In a mail merge, what is the list of names and data (e.g., an Excel spreadsheet or Outlook contacts) called?",
+  "o": [
+   "The merge field",
+   "The data source",
+   "The main document",
+   "The bookmark"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p36",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Before you can create a table of figures in Word, you must first:",
+  "o": [
+   "Print the document",
+   "Add captions to all the figures and tables you want included",
+   "Insert page numbers",
+   "Change the page orientation"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p37",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "What is the purpose of a bookmark in Word?",
+  "o": [
+   "To change the font colour",
+   "To mark a place that you want to find again easily",
+   "To delete a paragraph",
+   "To merge two documents"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p38",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "When Track Changes is on, what is stored in the document's markup?",
+  "o": [
+   "Only the final version",
+   "Every change to the document along with the user who performed the change",
+   "Only spelling errors",
+   "Nothing is stored"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p39",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "To accept all tracked changes in a document, you select:",
+  "o": [
+   "Review > Reject Change > Reject All Changes",
+   "Review > Accept Change > Accept All Changes",
+   "Home > Replace All",
+   "Insert > Bookmark"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p40",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "In page layout / desktop publishing, what is a 'bleed'?",
+  "o": [
+   "A spelling error",
+   "The area outside the trim that artwork extends into, usually set to one-eighth inch (.125\")",
+   "A type of font",
+   "The space between paragraphs"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p41",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Which two programs are named as the most popular page layout programs in desktop publishing?",
+  "o": [
+   "Microsoft Word and Notepad",
+   "Adobe InDesign and QuarkXPress",
+   "Excel and Access",
+   "Google Slides and Prezi"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p42",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Where should the bulk of text entry be done before laying out a document in a page layout program?",
+  "o": [
+   "In a word processor",
+   "Directly in the page layout program only",
+   "In a spreadsheet",
+   "In an email client"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km02-p43",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Layout design is best described as:",
+  "o": [
+   "The process of writing computer code",
+   "The process of arranging visual elements such as text, images, and shapes on a given page",
+   "A method of formatting a hard drive",
+   "A way to send emails"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p44",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "In layout design, what is 'white space'?",
+  "o": [
+   "Text that is coloured white",
+   "The blank space between elements, which can draw attention to an element and make it stand out",
+   "A type of font",
+   "The border around a page"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p45",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "Which design principle places the highest emphasis on the most important focal point to guide the user through an image?",
+  "o": [
+   "Proximity",
+   "Visual hierarchy",
+   "Contrast",
+   "Balance"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p46",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "A SmartArt graphic is used to:",
+  "o": [
+   "Format a hard drive",
+   "Quickly and easily make a visual representation of your information",
+   "Send a fax",
+   "Check spelling"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p47",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "A text box is best described as:",
+  "o": [
+   "A physical box for storing documents",
+   "A section or object on a page that allows a user to enter text",
+   "A type of printer",
+   "A keyboard shortcut"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p48",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "What is animation defined as in the guide?",
+  "o": [
+   "A type of spreadsheet",
+   "The illusion of motion, created through a series of still drawings, poses, or images viewed rapidly one after another",
+   "A method of printing",
+   "A network protocol"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km02-p49",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "What is the key difference between 2D and 3D animation?",
+  "o": [
+   "2D has width and height (flat); 3D adds depth, plus shadows, shading, and perspective",
+   "2D is always more expensive than 3D",
+   "3D can only be done by hand",
+   "There is no difference"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km02-p50",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "A presentation program (presentation software) has which three major functions?",
+  "o": [
+   "Printing, scanning, and faxing",
+   "An editor for text, a method for inserting/manipulating graphics and media, and a slide-show system to display content",
+   "Email, browsing, and chatting",
+   "Formatting, partitioning, and defragmenting"
+  ],
+  "a": 1
+ }
+]

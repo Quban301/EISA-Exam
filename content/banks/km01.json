@@ -1,0 +1,639 @@
+[
+ {
+  "id": "km01-p1",
+  "t": "mcq",
+  "kt": "KT17",
+  "q": "In the troubleshooting process, what does establishing a “theory of probable cause” acknowledge?",
+  "o": [
+   "That the root cause has been fully confirmed",
+   "That the identified root cause may not have been accurately identified, but is specific enough to begin troubleshooting",
+   "That no further research will be required",
+   "That the problem must always be complex"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p2",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "According to Barry Boehm, verification answers which question?",
+  "o": [
+   "Are we building the right product?",
+   "Are we building the product right?",
+   "Is the product ready for release?",
+   "Is the customer satisfied?"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p3",
+  "t": "mcq",
+  "kt": "KT01",
+  "q": "Verification is described as which type of testing?",
+  "o": [
+   "Dynamic testing",
+   "Static testing",
+   "Black box testing",
+   "Integration testing"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p4",
+  "t": "mcq",
+  "kt": "KT17",
+  "q": "Why should you have a rollback plan before implementing a fix?",
+  "o": [
+   "To speed up the internet connection",
+   "To be able to reverse your settings and return to where you began if the fix fails",
+   "To avoid documenting the problem",
+   "To skip the research phase"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p5",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which personal protective equipment is recommended to protect workers' eyes from airborne dust, debris, chemicals, or welding sparks?",
+  "o": [
+   "Hard hats",
+   "Safety goggles",
+   "Ear muffs",
+   "Steel-capped boots"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p6",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "What is the minimum safe distance OSHA recommends from overhead power lines?",
+  "o": [
+   "3 feet",
+   "5 feet",
+   "10 feet",
+   "20 feet"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km01-p8",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "When lifting a heavy object, which is described as the single most important thing you can do?",
+  "o": [
+   "Twist your body",
+   "Bend your knees",
+   "Lift with your back",
+   "Lift above shoulder level"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p9",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "RAM is described as which kind of memory?",
+  "o": [
+   "Non-volatile",
+   "Volatile",
+   "Read-only",
+   "Optical"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p10",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "Which storage device uses NAND flash memory and has no moving parts?",
+  "o": [
+   "Hard Disk Drive (HDD)",
+   "Solid-State Drive (SSD)",
+   "Floppy disk",
+   "Magnetic tape"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p11",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "What are the two main parts of a processor?",
+  "o": [
+   "RAM and ROM",
+   "The Arithmetic Logic Unit (ALU) and the Control Unit (CU)",
+   "Cache and registers",
+   "Input and output units"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p12",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "Which type of hard drive transmits data one bit at a time using serial signalling technology?",
+  "o": [
+   "PATA",
+   "SATA",
+   "SCSI",
+   "IDE"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p13",
+  "t": "mcq",
+  "kt": "KT04",
+  "q": "The motherboard is also referred to as the:",
+  "o": [
+   "Power supply",
+   "Main circuit board",
+   "Expansion card",
+   "Hard drive"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p14",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "What is the purpose of the CMOS battery on the motherboard?",
+  "o": [
+   "To power the cooling fans",
+   "To store BIOS settings as well as the time and date",
+   "To connect the video card",
+   "To boost the processor speed"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p15",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Which three units together make up the Central Processing Unit (CPU)?",
+  "o": [
+   "Input unit, output unit, and power unit",
+   "Memory unit, control unit, and arithmetic & logical unit",
+   "RAM, ROM, and cache",
+   "BIOS, CMOS, and chipset"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p16",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "Clock speed of a CPU is measured in which unit?",
+  "o": [
+   "Bytes",
+   "GHz (gigahertz)",
+   "Volts",
+   "Ohms"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p17",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "In the Von Neumann architecture, which register stores the address in RAM of the next instruction?",
+  "o": [
+   "Accumulator (AC)",
+   "Memory Data Register (MDR)",
+   "Program Counter (PC)",
+   "Instruction Register (IR)"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km01-p18",
+  "t": "mcq",
+  "kt": "KT05",
+  "q": "A CPU that obeys four sets of commands at a time is called a:",
+  "o": [
+   "Single-core processor",
+   "Dual-core processor",
+   "Quad-core processor",
+   "Octa-core processor"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km01-p19",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "What does the “D” in DRAM refer to?",
+  "o": [
+   "Direct",
+   "Dynamic",
+   "Digital",
+   "Dual"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p20",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "Which memory type is non-volatile and stores data controlling the most basic computer functions such as starting up?",
+  "o": [
+   "RAM",
+   "ROM",
+   "DRAM",
+   "VRAM"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p21",
+  "t": "mcq",
+  "kt": "KT06",
+  "q": "Why does dynamic RAM (DRAM) need to be refreshed regularly?",
+  "o": [
+   "Because its transistors overheat",
+   "Because its capacitors tend to leak their charge fairly quickly",
+   "Because it is synchronized to the motherboard",
+   "Because it is dual-ported"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p22",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "What does the acronym BIOS stand for?",
+  "o": [
+   "Basic Internal Operating System",
+   "Basic Input/Output System",
+   "Binary Input Output Service",
+   "Boot Internal Operating Sequence"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p23",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "Each time a PC powers on, BIOS runs a process to check attached devices. What is this process called?",
+  "o": [
+   "POST (Power-On Self-Test)",
+   "CMOS setup",
+   "Bootstrap migration",
+   "Disk defragmentation"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km01-p24",
+  "t": "mcq",
+  "kt": "KT07",
+  "q": "What does CMOS stand for?",
+  "o": [
+   "Complementary Metal Oxide Semiconductor",
+   "Computer Memory Operating System",
+   "Central Management Of Storage",
+   "Complementary Memory Output System"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km01-p25",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "What is the smallest physical storage unit on a disk, almost always 512 bytes in size?",
+  "o": [
+   "Track",
+   "Cluster",
+   "Sector",
+   "Cylinder"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km01-p26",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "A cylinder consists of:",
+  "o": [
+   "A single sector on one platter",
+   "The set of tracks that are at the same head position on the disk",
+   "The boot record of the drive",
+   "The outermost track only"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p27",
+  "t": "mcq",
+  "kt": "KT08",
+  "q": "What does disk formatting do to existing files on a drive?",
+  "o": [
+   "Compresses them",
+   "Erases them",
+   "Encrypts them",
+   "Backs them up automatically"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p28",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "What is the main purpose of an Uninterruptible Power Supply (UPS)?",
+  "o": [
+   "To increase processor speed",
+   "To provide a stable, uninterrupted power supply and protect equipment during a power outage",
+   "To cool the motherboard",
+   "To store BIOS settings"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p29",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "According to Ohm's law, current (I) is equal to:",
+  "o": [
+   "Voltage multiplied by resistance",
+   "Voltage divided by resistance (V/R)",
+   "Power divided by voltage",
+   "Resistance divided by voltage"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p30",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "In the plumbing analogy used to explain electricity, voltage is equivalent to:",
+  "o": [
+   "The flow rate",
+   "The pipe size",
+   "The water pressure",
+   "The waterwheel"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km01-p31",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "Which port connects a monitor to a computer's video card and has 15 holes?",
+  "o": [
+   "Serial port",
+   "VGA port",
+   "Ethernet port",
+   "PS/2 port"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p32",
+  "t": "mcq",
+  "kt": "KT09",
+  "q": "Which type of power supply can work on any electric power system in the world and is described as “universal”?",
+  "o": [
+   "Unregulated",
+   "Linear regulated",
+   "Switching",
+   "Ripple regulated"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km01-p33",
+  "t": "mcq",
+  "kt": "KT10",
+  "q": "Which Ethernet cable category uses shielded twisted pairs and supports speeds of 10Gbps and higher?",
+  "o": [
+   "Cat5",
+   "Cat5e",
+   "Cat6",
+   "Cat7"
+  ],
+  "a": 3
+ },
+ {
+  "id": "km01-p34",
+  "t": "mcq",
+  "kt": "KT24",
+  "q": "What is Single Sign-On (SSO)?",
+  "o": [
+   "A method that requires a different password for each application",
+   "An identification method that lets users log in to multiple applications with one set of credentials",
+   "A type of firewall",
+   "A backup procedure"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p35",
+  "t": "mcq",
+  "kt": "KT24",
+  "q": "In the SSO context, what is OAuth primarily used for?",
+  "o": [
+   "Encrypting hard drives",
+   "Authorizing users (while SAML authenticates users)",
+   "Authenticating users only",
+   "Defragmenting disks"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p36",
+  "t": "mcq",
+  "kt": "KT24",
+  "q": "What distinguishes authentication from authorization?",
+  "o": [
+   "Authentication proves who you are; authorization verifies you have rights to do what you want to do",
+   "They are exactly the same process",
+   "Authorization always happens before authentication",
+   "Authentication grants access to all resources automatically"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km01-p37",
+  "t": "mcq",
+  "kt": "KT11",
+  "q": "In a peer-to-peer network, how does each node behave?",
+  "o": [
+   "Only as a client",
+   "Only as a server",
+   "As both a client and a server",
+   "As a dedicated router"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km01-p38",
+  "t": "mcq",
+  "kt": "KT11",
+  "q": "Which networking device operates at the physical layer and regenerates a weak signal without amplifying it?",
+  "o": [
+   "Router",
+   "Repeater",
+   "Gateway",
+   "Bridge"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p39",
+  "t": "mcq",
+  "kt": "KT11",
+  "q": "A switch is best described as a:",
+  "o": [
+   "Multiport repeater operating at the physical layer",
+   "Multiport bridge operating at the data link layer that can perform error checking",
+   "Protocol converter operating at any layer",
+   "Network interface card"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p40",
+  "t": "mcq",
+  "kt": "KT13",
+  "q": "Which of the following is an output device?",
+  "o": [
+   "Scanner",
+   "Keyboard",
+   "Monitor",
+   "Microphone"
+  ],
+  "a": 2
+ },
+ {
+  "id": "km01-p41",
+  "t": "mcq",
+  "kt": "KT13",
+  "q": "MICR, commonly used in banks to process cheques, stands for:",
+  "o": [
+   "Magnetic Ink Card Reader",
+   "Multiple Input Character Reader",
+   "Magnetic Image Code Reader",
+   "Machine Input Character Recognition"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km01-p42",
+  "t": "mcq",
+  "kt": "KT14",
+  "q": "What role does a printer driver perform?",
+  "o": [
+   "It supplies ink to the printer",
+   "It acts as the translator between your computer and your printer",
+   "It physically feeds paper into the tray",
+   "It stores print jobs permanently"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p43",
+  "t": "mcq",
+  "kt": "KT15",
+  "q": "Which of the following is a defining characteristic of a mobile device?",
+  "o": [
+   "It must always be plugged into a power source",
+   "It is portable, handheld, and can function without a physical connection to a network and power source",
+   "It cannot send or receive information wirelessly",
+   "It has no internal storage"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p44",
+  "t": "mcq",
+  "kt": "KT16",
+  "q": "What is the primary purpose of preventive maintenance (PM)?",
+  "o": [
+   "To repair equipment only after it fails",
+   "To keep equipment running and prevent costly unplanned downtime from unexpected failure",
+   "To increase the cost of operations",
+   "To delete user data regularly"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p45",
+  "t": "mcq",
+  "kt": "KT02",
+  "q": "Which ESD tool protects computer equipment by being grounded to a computer chassis?",
+  "o": [
+   "Antistatic wrist strap",
+   "Compressed air",
+   "Loopback adapter",
+   "Toner probe"
+  ],
+  "a": 0
+ },
+ {
+  "id": "km01-p46",
+  "t": "mcq",
+  "kt": "KT18",
+  "q": "Which is a core function of an operating system?",
+  "o": [
+   "Manufacturing hardware components",
+   "Memory management, processor management, device management, and file management",
+   "Generating electricity for the computer",
+   "Replacing the BIOS chip"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p47",
+  "t": "mcq",
+  "kt": "KT19",
+  "q": "The number in a FAT version (e.g., FAT16) refers to:",
+  "o": [
+   "The number of partitions allowed",
+   "The number of bits used for each entry in the allocation table",
+   "The maximum file size in gigabytes",
+   "The rotation speed of the disk"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p48",
+  "t": "mcq",
+  "kt": "KT21",
+  "q": "What is a device driver?",
+  "o": [
+   "A physical cable connecting hardware",
+   "A small software program the computer uses to communicate with hardware or devices",
+   "A type of expansion slot",
+   "A cooling component"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p49",
+  "t": "mcq",
+  "kt": "KT22",
+  "q": "What does RPO (Recovery Point Objective) determine?",
+  "o": [
+   "The maximum acceptable downtime after a disaster",
+   "The maximum age of files that must be recovered, determining the minimum frequency of backups",
+   "The physical location of the recovery site",
+   "The number of staff on the recovery team"
+  ],
+  "a": 1
+ },
+ {
+  "id": "km01-p50",
+  "t": "mcq",
+  "kt": "KT24",
+  "q": "Which type of malware makes all your files unreadable and holds your data hostage until a ransom is paid?",
+  "o": [
+   "Spyware",
+   "Adware",
+   "Ransomware",
+   "Worm"
+  ],
+  "a": 2
+ }
+]

@@ -1,0 +1,388 @@
+Name:  OUT OF 100%
+       Surname:
+
+                     National Certificate: Occupational Certificate:
+                                     Software Developer
+
+                             ID 118707 LEVEL 5 – 220 CREDITS
+
+                                     ASSESSMENT GUIDE
+                                         SAQA: 118707
+
+251201-005-00-KM-07, UML as Standard Modelling Language for Software and Systems
+                               Development, NQF Level 5, Credits 4
+
+                                 CANDIDATE DETAILS
+Candidate Name:               Contact Details:
+Physical Address:             Email:
+Identity Number               Email:
+Tel:                          Email
+Assessor Name:
+Assessor Number
+Moderator Name:
+Moderator Number
+
+Physical Address:
+
+Tel:
+
+Declaration:
+
+I, __________________________________ (assessor) hereby declare that the information contained in the
+attached documentation is, to my knowledge, correct and valid.
+
+Candidate signature           Date
+____________________________  ______________
+Assessor signature            Date
+____________________________  ______________
+Moderator signature           Date
+____________________________  ______________
+KM-07: UML as Standard Modelling Language for Software and Systems Development
+MULTIPLE CHOICE QUESTION PAPER
+
+Total Questions: 50
+Duration: 2 Hours
+Total Marks: 100
+Each Question Counts: 2%
+
+EXAMINATION INSTRUCTIONS
+Read all questions carefully before answering.
+Answer ALL questions.
+Choose the MOST correct answer from the options provided
+Each question has ONLY ONE correct answer.
+Use a blue or black pen only.
+Do NOT use pencil, correction fluid (Tipex), or erasable ink.
+
+If you wish to change the answer:
+Draw a single line (cross out) through the incorrect answer.
+Clearly mark the new answer next to it.
+Do NOT scribble or overwrite answers.
+
+Keep your handwriting neat and readable.
+No cell phones, smart devices, notes, textbooks, or internet access are allowed unless authorised by the
+facilitator.
+Any form of cheating, plagiarism, or communication with other learners during the assessment will result in
+disciplinary action.
+Ensure your name, surname, and date are written clearly on the answer sheet.
+Manage your time wisely. You have 2 hours to complete all 50 questions.
+Do not leave the examination venue without submitting your answer sheet to the invigilator/facilitator.
+Raise your hand if you require assistance from the invigilator.
+1. A modelling language is best defined as:
+         A. A natural human language
+         B. An artificial language that can express information in a structure defined by a consistent set of
+              rules
+         C. A programming language like Java
+         D. A database query language
+
+2. The key difference between UML models and UML diagrams is that:
+         A. They are exactly the same thing
+         B. Models are abstract representations of a system while diagrams provide a visual representation
+              of an aspect of that model
+         C. Diagrams contain code and models do not
+         D. Models are only used during testing
+
+3. Which UML diagram type is used to identify common sets of activities that users perform and is
+    particularly useful for developing test plans?
+         A. Class diagram
+         B. Sequence diagram
+         C. Use case diagram
+         D. Component diagram
+
+4. In a use case diagram, the 'includes' relationship is indicated by:
+         A. A solid line with no arrowhead
+         B. A dotted arrow pointing to the common use case
+         C. A solid arrow pointing from the extended to the basic use case
+         D. A dashed line with a hollow arrowhead
+
+5. The 'extends' relationship in use case diagrams describes:
+         A. A use case contained in other use cases
+         B. A situation where one use case handles exceptions or variations from the basic use case
+         C. An actor communicating with a use case
+         D. A child use case generalizing a parent
+
+6. A use case diagram is used to capture requirements from:
+         A. Only the developer's perspective
+         B. The user's point of view, showing who uses the system and what they want to achieve
+         C. Only the system administrator's view
+         D. The hardware perspective
+
+7. An activity diagram in UML is basically:
+         A. A class hierarchy
+         B. A flowchart representing the flow from one activity to another activity
+         C. A database schema
+         D. A deployment topology
+8. Swim lanes (partitions) in an activity diagram are used to:
+         A. Show the timing of messages
+         B. Organize actions by showing which participant is responsible for which actions
+         C. Connect classes
+         D. Define data types
+
+9. A flow final node in UML 2.0 (shown as a circle with an X) terminates:
+         A. The entire activity
+         B. Only its own path without ending the overall activity
+         C. All parallel flows simultaneously
+         D. The entire system
+
+10. A receive signal node with NO incoming flows in an activity diagram means:
+         A. The node is never used
+         B. The node is always waiting for a signal whenever its containing activity is active
+         C. The node is disabled
+         D. The flow ends here
+
+11. A class diagram is described as which type of diagram?
+         A. Behavioural and dynamic
+         B. Static — it represents the static view of an application
+         C. A runtime interaction view
+         D. A deployment view
+
+12. In UML class visibility, a minus sign (−) before an attribute or method means:
+         A. Public visibility
+         B. Protected visibility
+         C. Private — only visible inside the namespace that owns it
+         D. Package visibility
+
+13. The purpose of a class diagram includes which of the following?
+         A. Showing dynamic interactions over time
+         B. Analysis and design of the static view and base for component and deployment diagrams
+         C. Showing timing constraints
+         D. Modelling concurrent processes
+
+14. A generalization relationship in UML class diagrams represents:
+         A. Two classes that have no relationship
+         B. A parent-child (inheritance) relationship where the child inherits from the parent
+         C. A dependency between modules
+         D. A timing constraint
+
+15. In UML, an interface defines:
+         A. The internal implementation details of a class
+         B. A set of operations that other model elements must implement
+         C. A database table structure
+         D. A deployment node
+
+16. A UML constraint is:
+         A. A programming error
+         B. An expression that restricts the semantics of an element and must always be true
+         C. A type of class
+         D. A component interface
+
+17. An instance link in an object diagram represents:
+         A. A class hierarchy
+         B. A connection between two objects, drawn as a solid line
+         C. A generalization relationship
+         D. A timing event
+
+18. An object that is created from a class is called:
+         A. A method
+         B. An attribute
+         C. An instance of that class
+         D. A package
+
+19. A UML template is:
+         A. A pre-built diagram
+         B. A parameterized model element describing a pattern for a group of model elements; must be
+              bound before use
+         C. A class that cannot be instantiated
+         D. A deployment node
+
+20. In a sequence diagram, a lifeline is represented by:
+         A. A horizontal dashed line
+         B. A vertical parallel dashed line showing the object's existence in time
+         C. A solid rectangle
+         D. A bold horizontal arrow
+
+21. A synchronous message in a sequence diagram is represented by:
+         A. A dashed line with an open arrowhead
+         B. An arrow with a solid arrowhead — the sender waits for the receiver to process and return
+         C. A filled circle
+         D. A rectangle with a folded corner
+
+22. An activation bar in a sequence diagram indicates:
+         A. That an object has been deleted
+         B. That an object is active or instantiated during an interaction; its length indicates the duration
+         C. The start of the system
+         D. A constraint on message timing
+
+23. A reflexive message in a sequence diagram is:
+         A. A message sent from a destroyed object
+         B. A message where the caller sends a message to itself, indicated by an arrow starting and ending
+              at the same lifeline
+
+         C. A return message
+         D. An asynchronous message
+
+24. The key difference between a communication diagram and a sequence diagram is that:
+         A. They are completely different in notation
+         B. A communication diagram emphasises the messages exchanged between objects while a
+              sequence diagram emphasises time and order of events
+         C. Communication diagrams use no arrows
+         D. Sequence diagrams have no objects
+
+25. In a communication diagram, sequence numbers on messages indicate:
+         A. The class hierarchy
+         B. The order in which messages are exchanged between objects
+         C. Object visibility
+         D. Timing constraints
+
+26. Communication and sequence diagrams are described as:
+         A. Completely different in purpose
+         B. Semantically equivalent — they present the same information and can be converted to each
+              other
+         C. Communication diagrams contain code; sequence diagrams do not
+         D. Unrelated UML diagram types
+
+27. In a timing diagram, time passes on the:
+         A. y-axis from top to bottom
+         B. x-axis from left to right
+         C. Both axes simultaneously
+         D. z-axis only
+
+28. A timing diagram is described as being like:
+         A. A class diagram
+         B. An inverted sequence diagram with time on the x-axis and components on the y-axis
+         C. A package diagram
+         D. A use case diagram
+
+29. In a timing diagram, a state invariant graphically represents:
+         A. A message between objects
+         B. The status of an object at a given time
+         C. A class attribute
+         D. A method call
+
+30. A deadline constraint in real-time timing diagrams specifies:
+         A. The minimum time between two events
+         B. The maximum time interval between two events; if exceeded, the result is considered incorrect
+         C. The exact duration of a process
+         D. The number of participants
+
+31. A duration constraint in a timing diagram represents:
+         A. The start time of an event
+         B. The minimum and maximum duration for which a defined part of the timing diagram can occur
+         C. The class hierarchy
+         D. A package dependency
+
+32. An interaction overview diagram is a form of which diagram type?
+         A. Class diagram
+         B. Activity diagram in which the nodes represent interaction diagrams
+         C. Component diagram
+         D. Package diagram
+
+33. An interaction occurrence in an interaction overview diagram is shown as:
+         A. A filled black circle
+         B. A reference frame with 'ref' in the top-left corner
+         C. A diamond shape
+         D. A swim lane
+
+34. The difference between an interaction occurrence and an interaction element is that:
+         A. They are identical
+         B. An interaction element displays the contents of the referenced diagram inline, while an
+              occurrence only references it
+         C. An occurrence is shown with a dashed border
+         D. Elements are circles and occurrences are squares
+
+35. A composite structure diagram depicts:
+         A. Only class hierarchies
+         B. The internal structure of structured classifiers using parts, ports, and connectors
+         C. Package dependencies
+         D. State transitions
+
+36. Ports in composite structure diagrams define:
+         A. The class name
+         B. The interaction point between a classifier and its environment or internal parts
+         C. The number of methods in a class
+         D. Database fields
+
+37. Assembly connectors in composite structure diagrams show that:
+         A. A class is abstract
+         B. A component requires an interface that another component provides
+         C. Two classes have the same attributes
+         D. A port is private
+
+38. A component in UML is described as:
+         A. A class with no methods
+         B. An encapsulated, reusable, and replaceable part of your software, ranging from the size of a
+              class to a large subsystem
+
+         C. A use case
+         D. An actor in a system
+
+39. In a component diagram, a full circle (ball) represents:
+         A. A required interface
+         B. A dependency arrow
+         C. A provided interface (an interface created or provided by the component)
+         D. A port
+
+40. A required interface of a component describes:
+         A. The services the component provides to others
+         B. The services a component needs from another class or component to function
+         C. The internal attributes of the component
+         D. The component's life cycle
+
+41. A black-box component view shows:
+         A. The internal implementation details
+         B. How a component looks from the outside, including required and provided interfaces, without
+              showing internal details
+         C. Only the class attributes
+         D. The database tables
+
+42. Package diagrams in UML are used to:
+         A. Model dynamic behaviour
+         B. Show the organization and arrangement of UML elements such as classes, diagrams, or other
+              packages in a hierarchical structure
+         C. Show timing constraints
+         D. Describe state machines
+
+43. A key difference between a class and a namespace in programming is that:
+         A. They are exactly the same
+         B. A namespace is a way of grouping identifiers to avoid clashes without creating instances; a class
+              implies you can create objects from it
+         C. A namespace can have methods
+         D. Classes cannot contain variables
+
+44. Package visibility in UML means the element is visible to:
+         A. All elements in the entire system
+         B. Only elements within the nearest enclosing package
+         C. Only the element itself
+         D. Elements in all packages
+
+45. A state machine diagram in UML is used to model:
+         A. Only the static structure of a system
+         B. The dynamic behaviour of a system by showing states and transitions triggered by events
+         C. Only database schemas
+         D. Package dependencies
+
+46. In state machines, an event can be:
+         A. Only a button click
+         B. A signal, a call, the passing of time, or a change in state
+         C. Only a timer
+         D. Only a database change
+
+47. A signal in UML state machine context represents:
+         A. A synchronous method call
+         B. An asynchronous stimulus dispatched by one object and received by another
+         C. A class attribute
+         D. A package import
+
+48. A deployment diagram in UML models:
+         A. The class hierarchy of a system
+         B. The physical deployment of artifacts on nodes, showing the hardware and software
+              configuration
+         C. Only package structures
+         D. Sequence interactions
+
+49. In UML 2, physical elements like files and documents (previously called components) are now referred
+    to as:
+         A. Components
+         B. Artifacts
+         C. Packages
+         D. Nodes
+
+50. Component diagrams support which key software design benefit?
+         A. Making all components tightly coupled
+         B. Enabling plug-and-play capability through swappable, reusable components with identical
+              provided and required interfaces
+         C. Removing all interfaces
+         D. Eliminating the need for testing
+
+Total: 100%
+Hours: 2 hours
+
