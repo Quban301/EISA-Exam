@@ -19,7 +19,8 @@ Cloudflare dashboard, **Storage & Databases > D1**, **Create database**, name it
 | Build command | *(leave empty)* |
 | Build output directory | `public` |
 
-Make sure it is a **Pages** project, not a Worker.
+Make sure it is a **Pages** project, not a Worker. If the screen asks for a **Deploy command**
+(`npx wrangler deploy`), you are in the Worker flow: do not deploy. Go back and look for the **Pages** tab or link.
 
 ## 3. Connect the database and Node support
 In the project's **Settings**, for the **Production** environment:
