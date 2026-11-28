@@ -1,0 +1,11 @@
+# Cloudflare Pages settings. With this file in the repository, these values replace the ones in the dashboard.
+name = "eisa-exam"
+pages_build_output_dir = "public"
+compatibility_date = "2025-09-15"
+compatibility_flags = ["nodejs_compat"]
+
+# the database that holds logins and progress (the code expects the binding name DB)
+[[d1_databases]]
+binding = "DB"
+database_name = "eisa"
+database_id = "c0fda6b5-0ec9-4023-85de-cbedf0585e97"
