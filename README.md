@@ -98,6 +98,8 @@ You can also drop `.ogg`, `.mp3` or `.wav` files straight into `public/audio/goo
 
 Other tools: `node tools/api-test.js <learner> <pw> <admin> <pw>` (full end-to-end run against a running server), `SELFTEST=1 node server.js` then open `/__selftest/` (verifies all web-lab solutions in a real browser).
 
+**Cloudflare Pages:** see [CLOUDFLARE.md](CLOUDFLARE.md).
+
 ## 8 · Honest notes
 
 * "Mapped to a lesson" means each official unit has a lesson that teaches it. It is not a guarantee about what the examiners will ask or how deeply.

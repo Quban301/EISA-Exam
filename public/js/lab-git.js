@@ -137,13 +137,14 @@ Labs.kinds.git = (spec, ctx) => {
   const inp = h('input', { type: 'text', placeholder: 'type a command and press Enter…', autocomplete: 'off', spellcheck: 'false' });
   const promptEl = h('span.p', { style: { color: 'var(--green)', whiteSpace: 'nowrap' } }, prompt());
   const hist = []; let hi = 0;
+  const typed = []; // every command entered, so the repository can be rebuilt after a refresh
   inp.addEventListener('keydown', e => {
-    if (e.key === 'Enter') { const v = inp.value; inp.value = ''; if (v.trim()) hist.push(v); hi = hist.length; run(v); promptEl.textContent = prompt(); out.scrollTop = out.scrollHeight; renderGoals(); }
+    if (e.key === 'Enter') { const v = inp.value; inp.value = ''; if (v.trim()) { hist.push(v); typed.push(v); } hi = hist.length; run(v); promptEl.textContent = prompt(); out.scrollTop = out.scrollHeight; renderGoals(); }
     else if (e.key === 'ArrowUp') { e.preventDefault(); if (hi > 0) inp.value = hist[--hi]; } else if (e.key === 'ArrowDown') { e.preventDefault(); inp.value = hi < hist.length - 1 ? hist[++hi] : ''; if (hi >= hist.length - 1) hi = hist.length; }
   });
   say('Welcome to the Git practice terminal 🌿  Remote repo: ' + url + '\nType help for commands. Use ↑ for history.', 'di');
   const el = Labs.shell(spec, ctx, { controls: [h('button.btn.sm.ghost', { onclick: () => { inp.focus(); } }, '⌨ Focus terminal')],
     body: h('div', h('div.split', h('div', out, h('div.term-in', promptEl, inp)), h('div', h('b', 'Goals'), goalBox, h('div.callout.fun', h('b', 'Remember the flow'), 'clone → cd → branch → change → add → commit → push'))), ) });
   setTimeout(renderGoals, 30);
-  return { el, evaluate: async () => renderGoals() };
+  return { el, evaluate: async () => renderGoals(), snapshot: () => typed.slice(), restore: lines => { lines.forEach(v => { typed.push(v); hist.push(v); run(v); }); hi = hist.length; promptEl.textContent = prompt(); renderGoals(); } };
 };

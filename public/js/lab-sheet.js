@@ -239,5 +239,5 @@ Labs.kinds.sheet = (spec, ctx) => {
   const controls = [h('button.btn.sm.ghost', { onclick: chart }, '📊 Chart selection'), h('button.btn.sm.ghost', { onclick: () => { Object.keys(sh.raw).forEach(k => delete sh.raw[k]); Object.assign(sh.raw, spec.data || {}); sh.memo = {}; paint(); refreshSel(); evaluate(); } }, '↺ Reset')];
   if (spec.fnHelp) controls.push(h('span.tag.blue', spec.fnHelp));
   const el = Labs.shell(spec, ctx, { controls, body: h('div', h('div.fbar', nameBox, bar), wrap, status, checksBox) });
-  return { el, evaluate: async () => evaluate() };
+  return { el, evaluate: async () => evaluate(), snapshot: () => Object.assign({}, sh.raw), restore: raw => { Object.keys(sh.raw).forEach(k => delete sh.raw[k]); Object.assign(sh.raw, raw); sh.memo = {}; paint(); refreshSel(); evaluate(); } };
 };

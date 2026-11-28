@@ -40,7 +40,9 @@ const Assess = (() => {
     Labs.state.blind = view.kind === 'final-practical' || view.kind === 'mock-practical';
     const saved = store.get(); const answers = saved.answers || {}, flags = new Set(saved.flags || []); const results = {};
     const items = view.items || view.tasks; let cur = 0, submitting = false;
-    const persist = () => store.set({ answers, flags: [...flags] });
+    // practical work and its latest scores are saved too, so a refresh or a closed browser loses nothing
+    const work = saved.work || {}; Object.assign(results, saved.results || {});
+    const persist = () => store.set({ answers, flags: [...flags], work, results });
     const timerEl = h('span.pill.timer', '⏱'); const palette = h('div.qnav'); const main = h('div'); const progress = h('span.muted');
     const wrap = h('div.page' + (mod ? '.c-' + mod.color : '')); root.appendChild(wrap);
     live = { hash: '#/assess/' + view.kind + (view.mid ? '/' + view.mid : ''), el: wrap };
@@ -57,6 +59,16 @@ const Assess = (() => {
     const tm = setInterval(tick, 500); tick();
 
     function isAnswered(i) { const it = items[i]; if (isTasks) return (results[it.id] && results[it.id].score > 0) || (answers[it.id] != null && answers[it.id] !== ''); return answers[it.id] != null && answers[it.id] !== ''; }
+    function keep(id) { if (!labs[id] || submitting) return; work[id] = labs[id].snapshot(); persist(); }
+    function makeLab(it) {
+      const lab = labs[it.id] = Labs.mount(Object.assign({}, it, { env: it.type }), { mode: 'exam', update: res => { results[it.id] = { score: Math.round(res.frac * it.marks * 100) / 100, answer: res.answer, detail: res.detail }; keep(it.id); drawPalette(); } });
+      if (work[it.id] != null) lab.restore(work[it.id]);
+      ['input', 'change', 'keyup', 'click'].forEach(ev => lab.el.addEventListener(ev, () => setTimeout(() => keep(it.id), 0)));
+      return lab;
+    }
+    const onLeave = () => { if (wrap.isConnected) Object.keys(labs).forEach(keep); else removeEventListener('pagehide', onLeave); };
+    addEventListener('pagehide', onLeave);
+
     function drawPalette() {
       palette.innerHTML = '';
       items.forEach((it, i) => palette.appendChild(h('button.qn' + (isAnswered(i) ? '.ans' : '') + (flags.has(it.id) ? '.flag' : '') + (i === cur ? '.cur' : ''), { title: isTasks ? it.title : '', onclick: () => { cur = i; show(); } }, String(i + 1))));
@@ -83,7 +95,7 @@ const Assess = (() => {
           if (it.type === 'short') { const ta = h('textarea', { rows: it.rows || 9, placeholder: it.placeholder || 'Type your answer…' }); ta.value = answers[it.id] || ''; ta.addEventListener('input', () => { answers[it.id] = ta.value; persist(); drawPalette(); }); holder.appendChild(ta); }
           else it.o.forEach((o, i) => holder.appendChild(h('button.opt' + (answers[it.id] === i ? '.sel' : ''), { onclick: () => { answers[it.id] = i; persist(); show(); } }, h('span.k', String.fromCharCode(65 + i)), h('span', { html: o }))));
         } else {
-          if (!labs[it.id]) labs[it.id] = Labs.mount(Object.assign({}, it, { env: it.type }), { mode: 'exam', update: res => { results[it.id] = { score: Math.round(res.frac * it.marks * 100) / 100, answer: res.answer, detail: res.detail }; drawPalette(); } });
+          if (!labs[it.id]) makeLab(it);
           holder.appendChild(labs[it.id].el);
         }
         main.append(holder, nav);
@@ -99,14 +111,21 @@ const Assess = (() => {
       try {
         const payloadResults = {};
         if (isTasks) {
+          // labs are marked off screen: a lab that is not on the page cannot run its live preview
+          const host = h('div', { style: { position: 'fixed', left: '-10000px', top: '0', width: '900px' } });
+          document.body.appendChild(host);
+          const code = items.filter(it => !['short', 'mcq'].includes(it.type));
+          code.forEach(it => { if (!labs[it.id] && work[it.id] != null) { submitting = false; makeLab(it); submitting = true; } if (labs[it.id]) host.appendChild(labs[it.id].el); });
+          await sleep(1600); // let each lab finish its own start-up runs first
           for (const it of items) {
             if (['short', 'mcq'].includes(it.type)) { payloadResults[it.id] = it.type === 'mcq' ? { choice: answers[it.id] } : { answer: answers[it.id] || '' }; continue; }
             if (labs[it.id]) { const r = await labs[it.id].evaluate(); payloadResults[it.id] = { score: Math.round((r.frac || 0) * it.marks * 100) / 100, answer: r.answer, detail: r.detail }; }
             else payloadResults[it.id] = { score: 0, answer: '', detail: 'not attempted' };
           }
+          host.remove();
         }
         const r = await api('POST', '/api/assess/submit', { id: view.id, answers, results: payloadResults });
-        store.clear(); live = null; document.body.classList.remove('in-test'); await refreshState(); results_(root, view, mod, r);
+        removeEventListener('pagehide', onLeave); store.clear(); live = null; document.body.classList.remove('in-test'); await refreshState(); results_(root, view, mod, r);
       } catch (e) { toast('Submit failed: ' + e.message, 'warn'); submitting = false; submitBtn.disabled = false; show(); }
     }
     if (resumed) toast('Resumed your attempt ↩');

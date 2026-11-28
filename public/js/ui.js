@@ -38,7 +38,22 @@ const fmtTime = s => { s = Math.max(0, Math.round(s)); const m = Math.floor(s / 
 const fmtDate = iso => iso ? new Date(iso).toLocaleString([], { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }) : '-';
 const ago = iso => { if (!iso) return 'never'; const s = (Date.now() - new Date(iso)) / 1000; if (s < 90) return 'just now'; if (s < 3600) return Math.round(s / 60) + ' min ago'; if (s < 86400) return Math.round(s / 3600) + ' h ago'; return Math.round(s / 86400) + ' d ago'; };
 
+// On Cloudflare the slow part of password protection happens here, in the browser (see lib/auth.js).
+let deriveMode = null;
+const derives = () => deriveMode || (deriveMode = fetch('/api/mode').then(r => (r.ok ? r.json() : {})).then(m => !!m.derive).catch(() => { deriveMode = null; return false; }));
+async function protect(path, body) {
+  const login = path === '/api/login', create = path === '/api/admin/users', reset = /^\/api\/admin\/users\/[\w-]+\/password$/.test(path);
+  if (!body || !(login || create || reset) || !(await derives())) return body;
+  const password = String(body.password || ''), username = String(body.username || '').trim().toLowerCase();
+  if (!login && password.length < 6) throw new Error('Password must be at least 6 characters');
+  const enc = new TextEncoder();
+  const base = await crypto.subtle.importKey('raw', enc.encode(password), 'PBKDF2', false, ['deriveBits']);
+  const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: enc.encode('eisa-ready|' + username), iterations: 210000 }, base, 256);
+  return Object.assign({}, body, { password: 'k1:' + [...new Uint8Array(bits)].map(b => b.toString(16).padStart(2, '0')).join('') });
+}
+
 async function api(method, path, body) {
+  body = await protect(path, body);
   const r = await fetch(path, { method, credentials: 'same-origin', headers: body ? { 'Content-Type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
   let data = {}; try { data = await r.json(); } catch (e) { /* empty */ }
   if (!r.ok) {

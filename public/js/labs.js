@@ -194,7 +194,16 @@ const Labs = (() => {
   function mount(spec, ctx) {
     const k = kinds[spec.env];
     if (!k) return { el: h('div.callout.warn', 'Unknown lab type: ' + spec.env), evaluate: async () => ({ frac: 0 }) };
-    return k(spec, ctx);
+    const lab = k(spec, ctx);
+    // most labs keep their work in form fields; the spreadsheet and Git terminal bring their own
+    const fields = () => [...lab.el.querySelectorAll('textarea, input, select')];
+    if (!lab.snapshot) lab.snapshot = () => fields().map(x => x.value);
+    if (!lab.restore) lab.restore = values => fields().forEach((x, i) => {
+      if (x.readOnly || values[i] == null) return;
+      x.value = values[i];
+      x.dispatchEvent(new Event(x.tagName === 'SELECT' ? 'change' : 'input'));
+    });
+    return lab;
   }
   return { mount, kinds, shell, checkList, finish, state };
 })();
