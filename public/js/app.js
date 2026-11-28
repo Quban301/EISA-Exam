@@ -9,7 +9,7 @@ const App = (() => {
   function topbar() {
     const lp = levelProgress(S.state.xp); const hash = location.hash || '#/';
     const link = (href, label) => h('a' + (hash === href || (href !== '#/' && hash.startsWith(href)) ? '.on' : ''), { href }, label);
-    const nav = h('div.nav', link('#/', '🏠 Home'), link('#/plan', '🗓️ Plan'), link('#/badges', '🏅 Badges'), link('#/final', '🎓 Final exam'), S.user.role === 'admin' ? link('#/admin', '🧑‍🏫 Admin') : null);
+    const nav = h('div.nav', link('#/', '🏠 Home'), link('#/plan', '🗓️ Plan'), link('#/badges', '🏅 Badges'), link('#/final', '🎓 Exams'), S.user.role === 'admin' ? link('#/admin', '🧑‍🏫 Admin') : null);
     return h('div.topbar', h('a.brand', { href: '#/' }, h('div.logo', '{}'), h('span', 'EISA Ready')), nav, h('div.grow'),
       h('span.pill#xp-pill', '⚡ Lv ' + lp.lv + ' · ' + S.state.xp + ' XP', h('div.xpbar', h('i', { style: { width: lp.pct + '%' } }))), h('span.pill#streak-pill', '🔥 ' + S.state.streak.count),
       h('button.iconbtn', { title: 'Toggle theme', onclick: () => theme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark') }, '🌓'),
@@ -27,7 +27,7 @@ const App = (() => {
   async function boot() {
     try {
       const b = await api('GET', '/api/bootstrap');
-      Object.assign(S, { user: b.user, modules: b.modules, plan: b.plan, badgeCatalog: b.badgeCatalog, config: b.config, state: b.state });
+      Object.assign(S, { user: b.user, modules: b.modules, plan: b.plan, badgeCatalog: b.badgeCatalog, config: b.config, mockPapers: b.mockPapers || [], state: b.state });
     } catch (e) { return showLogin(); }
     const root = $('#app'); root.innerHTML = '';
     bar_ = topbar(); view = h('div#view'); root.append(bar_, view);
@@ -36,11 +36,23 @@ const App = (() => {
 
   async function route() {
     if (!S.user) return showLogin();
+    const running = Assess.active();
+    if (running) { // a test is on screen: stay on it (without redrawing, so no work is lost)
+      if (location.hash !== running) { history.replaceState(null, '', running); toast('🔒 Finish and submit your test first', 'warn'); }
+      return;
+    }
+    document.body.classList.remove('in-test');
     const hash = location.hash || '#/'; const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean);
     view.innerHTML = '<div class="loading"><div class="spin"></div></div>';
     try { await refreshState(); } catch (e) { /* offline? keep going */ }
     const nb = topbar(); bar_.replaceWith(nb); bar_ = nb; view.innerHTML = '';
     window.scrollTo({ top: 0 });
+    // an unfinished test (after a refresh, a new tab or signing in again) is reopened before anything else
+    const open = S.state && S.state.openAttempt;
+    if (open && S.user.role !== 'admin') {
+      history.replaceState(null, '', '#/assess/' + open.kind + (open.mid ? '/' + open.mid : ''));
+      return Assess.begin(view, open.kind, open.mid);
+    }
     try {
       const [a, b, c] = parts;
       if (!a) return Views.home(view);

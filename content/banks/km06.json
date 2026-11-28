@@ -58,7 +58,7 @@
   "q": "Which of the following is named as a core programming IDE tool?",
   "o": [
    "Google Chrome",
-   "IntelliJ IDEA — written in Java, with smart code completion and developer tools",
+   "IntelliJ IDEA: written in Java, with smart code completion and developer tools",
    "Microsoft Excel",
    "Adobe Photoshop"
   ],
@@ -565,7 +565,7 @@
   "q": "An advantage of CSS mentioned in the guide is:",
   "o": [
    "It requires separate styling for each HTML page",
-   "CSS saves time — you can write CSS once and reuse the same sheet in multiple HTML pages",
+   "CSS saves time; you can write CSS once and reuse the same sheet in multiple HTML pages",
    "CSS is not supported in modern browsers",
    "CSS can only change font colours"
   ],
@@ -604,7 +604,7 @@
   "q": "A key advantage of JavaScript is:",
   "o": [
    "It requires full page reloads for all actions",
-   "Less server interaction — you can validate user input before sending to the server, reducing server load",
+   "Less server interaction; you can validate user input before sending to the server, reducing server load",
    "It cannot handle user events",
    "It only works in Internet Explorer"
   ],

@@ -7,12 +7,12 @@ const Widgets = (() => {
 
   /* ---- CPU fetch-decode-execute ---- */
   W.cpu = () => {
-    const mem = ['LOAD 5', 'ADD 6', 'STORE 7', '—', '—', '7', '5', '0'];
+    const mem = ['LOAD 5', 'ADD 6', 'STORE 7', '-', '-', '7', '5', '0'];
     const R = { PC: 0, MAR: '', MDR: '', IR: '', ACC: 0 }; let step = 0, hl = '';
     const stages = ['Fetch 1: PC → MAR', 'Fetch 2: memory[MAR] → MDR', 'Fetch 3: MDR → IR, PC + 1', 'Decode: control unit reads IR', 'Execute: ALU / memory operation'];
-    const regs = h('div'), memT = h('div'), msg = h('div.callout', 'Press “Next step” to run one stage of the fetch–decode–execute cycle.');
+    const regs = h('div'), memT = h('div'), msg = h('div.callout', 'Press “Next step” to run one stage of the fetch-decode-execute cycle.');
     function draw() {
-      regs.innerHTML = ''; Object.entries(R).forEach(([k, v]) => regs.appendChild(h('div.reg' + (hl === k ? '.hl' : ''), h('b', k), String(v === '' ? '—' : v))));
+      regs.innerHTML = ''; Object.entries(R).forEach(([k, v]) => regs.appendChild(h('div.reg' + (hl === k ? '.hl' : ''), h('b', k), String(v === '' ? '-' : v))));
       memT.innerHTML = ''; memT.appendChild(h('table.res', h('tr', mem.map((_, i) => h('th', String(i)))), h('tr', mem.map((m, i) => h('td', { style: i === R.MAR && hl === 'MDR' ? { background: '#f472b633' } : {} }, m)))));
     }
     function next() {
@@ -31,7 +31,7 @@ const Widgets = (() => {
     }
     const stage = h('span.tag.pink', 'Ready');
     draw();
-    return wrap('🧠 The Fetch–Decode–Execute Cycle', h('p.muted', 'Tiny program: LOAD 5 → ADD 6 → STORE 7 (adds the numbers in memory cells 5 and 6).'), memT, regs, h('div.row', h('button.btn.sm', { onclick: next }, '▶ Next step'), stage, h('button.btn.sm.ghost', { onclick: () => { Object.assign(R, { PC: 0, MAR: '', MDR: '', IR: '', ACC: 0 }); mem[7] = '0'; step = 0; hl = ''; stage.textContent = 'Ready'; draw(); } }, '↺ Reset')), msg);
+    return wrap('🧠 The Fetch-Decode-Execute Cycle', h('p.muted', 'Tiny program: LOAD 5 → ADD 6 → STORE 7 (adds the numbers in memory cells 5 and 6).'), memT, regs, h('div.row', h('button.btn.sm', { onclick: next }, '▶ Next step'), stage, h('button.btn.sm.ghost', { onclick: () => { Object.assign(R, { PC: 0, MAR: '', MDR: '', IR: '', ACC: 0 }); mem[7] = '0'; step = 0; hl = ''; stage.textContent = 'Ready'; draw(); } }, '↺ Reset')), msg);
   };
 
   /* ---- Binary toggles ---- */
@@ -46,7 +46,7 @@ const Widgets = (() => {
     }
     inp.addEventListener('input', () => { const v = clamp(Math.round(Number(inp.value) || 0), 0, 255); for (let i = 0; i < 8; i++) bits[i] = (v >> (7 - i)) & 1; draw(); });
     draw();
-    return wrap('🔢 Binary ↔ Decimal ↔ Hex', h('p.muted', 'Click the bits to turn them on. Each position is worth double the one to its right.'), box, h('div.row', { style: { justifyContent: 'center', marginTop: '10px' } }, dec, hex, h('span.muted', 'or type a number (0–255):'), inp), h('div.center', info));
+    return wrap('🔢 Binary ↔ Decimal ↔ Hex', h('p.muted', 'Click the bits to turn them on. Each position is worth double the one to its right.'), box, h('div.row', { style: { justifyContent: 'center', marginTop: '10px' } }, dec, hex, h('span.muted', 'or type a number (0-255):'), inp), h('div.center', info));
   };
 
   /* ---- Number-base practice ---- */
@@ -60,7 +60,7 @@ const Widgets = (() => {
 
   /* ---- Memory hierarchy ---- */
   W.hierarchy = () => {
-    const L = [['CPU Registers', 'fastest · bytes · inside the CPU', 'var(--pink)', 12], ['Cache (L1/L2/L3)', 'very fast · KB–MB · on/near the CPU', 'var(--fuchsia)', 24], ['RAM', 'fast · GB · volatile main memory', 'var(--purple)', 38], ['SSD', 'moderate · 100s GB–TB · non-volatile flash', 'var(--blue)', 54], ['HDD', 'slower · TB · magnetic platters, cheapest per GB', 'var(--teal)', 70], ['Cloud / Tape / Archive', 'slowest · PB · cheapest, remote', 'var(--green)', 86]];
+    const L = [['CPU Registers', 'fastest · bytes · inside the CPU', 'var(--pink)', 12], ['Cache (L1/L2/L3)', 'very fast · KB-MB · on/near the CPU', 'var(--fuchsia)', 24], ['RAM', 'fast · GB · volatile main memory', 'var(--purple)', 38], ['SSD', 'moderate · 100s GB-TB · non-volatile flash', 'var(--blue)', 54], ['HDD', 'slower · TB · magnetic platters, cheapest per GB', 'var(--teal)', 70], ['Cloud / Tape / Archive', 'slowest · PB · cheapest, remote', 'var(--green)', 86]];
     const d = h('div.callout', 'Tap a layer. Higher = faster, smaller and more expensive per byte.');
     return wrap('🏔️ Memory & Storage Hierarchy', h('div', { style: { display: 'grid', gap: '6px' } }, L.map(([n, t, c, w]) => h('div', { style: { margin: '0 auto', width: w + '%', minWidth: '210px', background: c, color: '#fff', padding: '10px', borderRadius: '10px', textAlign: 'center', fontWeight: '800', cursor: 'pointer', boxShadow: 'var(--shadow)' }, onclick: () => { d.innerHTML = '<b>' + n + '</b> ' + t; sfx('pop'); } }, n))), d);
   };
@@ -227,7 +227,7 @@ const Widgets = (() => {
 
   /* ---- HTTP request/response journey ---- */
   W.http = () => {
-    const steps = [['🖥️ Browser', 'You type a URL. The browser asks DNS: “what IP address is example.com?”'], ['📖 DNS', 'DNS replies with the server’s IP address, e.g. 93.184.216.34.'], ['🔌 TCP/TLS', 'The browser opens a TCP connection to the server (and negotiates HTTPS encryption).'], ['📨 HTTP request', 'GET /products HTTP/1.1  — the browser sends a request with headers (and cookies).'], ['⚙️ Server-side script', 'The web server runs server-side code (Node, PHP, Python…) which may query the database.'], ['🗄️ Database', 'SELECT * FROM products — the database returns rows to the script.'], ['📦 HTTP response', 'HTTP/1.1 200 OK + HTML/JSON body. Status codes: 200 OK, 301 redirect, 404 not found, 500 server error.'], ['🎨 Rendering', 'The browser parses HTML, builds the DOM, applies CSS, then JavaScript makes the page interactive.']]; let i = 0;
+    const steps = [['🖥️ Browser', 'You type a URL. The browser asks DNS: “what IP address is example.com?”'], ['📖 DNS', 'DNS replies with the server’s IP address, e.g. 93.184.216.34.'], ['🔌 TCP/TLS', 'The browser opens a TCP connection to the server (and negotiates HTTPS encryption).'], ['📨 HTTP request', 'GET /products HTTP/1.1: the browser sends a request with headers (and cookies).'], ['⚙️ Server-side script', 'The web server runs server-side code (Node, PHP, Python…) which may query the database.'], ['🗄️ Database', 'SELECT * FROM products: the database returns rows to the script.'], ['📦 HTTP response', 'HTTP/1.1 200 OK + HTML/JSON body. Status codes: 200 OK, 301 redirect, 404 not found, 500 server error.'], ['🎨 Rendering', 'The browser parses HTML, builds the DOM, applies CSS, then JavaScript makes the page interactive.']]; let i = 0;
     const strip = h('div.row', { style: { gap: '4px' } }), msg = h('div.callout');
     function draw() { strip.innerHTML = ''; steps.forEach((s, k) => strip.appendChild(h('span.step-chip' + (k < i ? '.done' : k === i ? '.cur' : ''), s[0]))); msg.innerHTML = '<b>' + steps[i][0] + '</b> ' + esc(steps[i][1]); }
     draw();
@@ -236,9 +236,9 @@ const Widgets = (() => {
 
   /* ---- Layer stacks ---- */
   W.osi = () => {
-    const L = [['7 Application', 'HTTP, FTP, SMTP, DNS — what apps use', 'var(--pink)'], ['6 Presentation', 'Encryption, compression, data formats', 'var(--fuchsia)'], ['5 Session', 'Opens, manages and closes sessions', 'var(--violet)'], ['4 Transport', 'TCP (reliable) / UDP (fast) · ports · segments', 'var(--purple)'], ['3 Network', 'IP addressing & routing · packets · routers', 'var(--indigo)'], ['2 Data Link', 'MAC addresses · frames · switches', 'var(--blue)'], ['1 Physical', 'Cables, wireless signals, bits · hubs/repeaters', 'var(--teal)']];
+    const L = [['7 Application', 'HTTP, FTP, SMTP, DNS: what apps use', 'var(--pink)'], ['6 Presentation', 'Encryption, compression, data formats', 'var(--fuchsia)'], ['5 Session', 'Opens, manages and closes sessions', 'var(--violet)'], ['4 Transport', 'TCP (reliable) / UDP (fast) · ports · segments', 'var(--purple)'], ['3 Network', 'IP addressing & routing · packets · routers', 'var(--indigo)'], ['2 Data Link', 'MAC addresses · frames · switches', 'var(--blue)'], ['1 Physical', 'Cables, wireless signals, bits · hubs/repeaters', 'var(--teal)']];
     const d = h('div.callout', 'Tap a layer. Mnemonic (top→bottom): All People Seem To Need Data Processing.');
-    return wrap('🧅 The OSI model', h('div', { style: { display: 'grid', gap: '5px' } }, L.map(([n, t, c]) => h('div', { style: { background: c, color: '#fff', padding: '9px 14px', borderRadius: '10px', fontWeight: '800', cursor: 'pointer' }, onclick: () => { d.innerHTML = '<b>' + n + '</b> — ' + t; sfx('pop'); } }, n))), d);
+    return wrap('🧅 The OSI model', h('div', { style: { display: 'grid', gap: '5px' } }, L.map(([n, t, c]) => h('div', { style: { background: c, color: '#fff', padding: '9px 14px', borderRadius: '10px', fontWeight: '800', cursor: 'pointer' }, onclick: () => { d.innerHTML = '<b>' + n + '</b>: ' + t; sfx('pop'); } }, n))), d);
   };
 
   /* ---- Topologies ---- */
@@ -282,7 +282,7 @@ const Widgets = (() => {
   W.dtphases = () => {
     const P = [['😊 Empathise', 'Understand real users: interviews, observation, empathy maps, personas.', 'Example: shadow students trying to register for exams. They queue for hours.'], ['🎯 Define', 'Frame the problem as a point-of-view / “How might we…?” statement.', 'HMW make exam registration take under 5 minutes?'], ['💡 Ideate', 'Generate many ideas: brainstorming, SCAMPER, mind-maps, crazy 8s. Defer judgement.', 'Mobile app, QR check-in, auto-registration from enrolment…'], ['🛠️ Prototype', 'Build cheap, fast versions: paper sketches, wireframes, clickable mock-ups.', 'A 5-screen clickable wireframe of the QR flow.'], ['🧪 Test', 'Put the prototype in front of users, observe, listen, learn, then iterate.', 'Users loved QR but wanted SMS confirmation → loop back to Ideate.']]; let i = 0; const strip = h('div.row', { style: { gap: '6px' } }), msg = h('div.card.flat');
     function draw() { strip.innerHTML = ''; P.forEach((p, k) => strip.appendChild(h('button.btn.sm' + (k === i ? '' : '.ghost'), { onclick: () => { i = k; draw(); } }, p[0]))); msg.innerHTML = ''; msg.append(h('h3', P[i][0]), h('p', P[i][1]), h('div.callout.tip', P[i][2])); }
-    draw(); return wrap('🎨 Design Thinking – 5 phases (non-linear!)', strip, msg);
+    draw(); return wrap('🎨 Design Thinking: 5 phases (non-linear!)', strip, msg);
   };
 
   /* ---- Software process models ---- */
@@ -290,7 +290,7 @@ const Widgets = (() => {
     const M = {
       Waterfall: { d: 'Linear: each phase finishes before the next starts. <b>Best:</b> stable, well-understood requirements. <b>Weak:</b> late testing, costly change, little client feedback.', g: () => { const names = ['Requirements', 'Design', 'Coding', 'Testing', 'Deployment', 'Maintenance']; const n = names.map((t, i) => ({ id: 'w' + i, type: 'box', x: 10 + i * 78, y: 12 + i * 34, w: 120, h: 34, text: t, fill: ['#4f8cff44', '#8b5cf644', '#a855f744', '#f472b644', '#2dd4a044', '#38bdf844'][i] })); const e = names.slice(1).map((_, i) => ({ from: 'w' + i, to: 'w' + (i + 1), kind: 'flow', via: [[70 + i * 78, 29 + (i + 1) * 34 + 17]] })); return { w: 560, h: 240, nodes: n, edges: [] .concat(e.map((x, i) => ({ from: x.from, to: x.to, kind: 'flow' }))) }; } },
       'V-Model': { d: 'Every development phase is paired with a testing phase (verification on the left, validation on the right). Test planning starts at requirements. <b>Best:</b> safety-critical systems.', g: () => { const L = ['Requirements', 'System design', 'Architecture', 'Module design'], Rr = ['Acceptance test', 'System test', 'Integration test', 'Unit test']; const n = [{ id: 'cd', type: 'box', x: 220, y: 200, w: 120, h: 32, text: 'Coding', fill: '#f472b644' }], e = []; L.forEach((t, i) => { n.push({ id: 'l' + i, type: 'box', x: 10 + i * 60, y: 10 + i * 46, w: 130, h: 32, text: t, fill: '#4f8cff44' }); n.push({ id: 'r' + i, type: 'box', x: 420 - i * 60, y: 10 + i * 46, w: 130, h: 32, text: Rr[i], fill: '#2dd4a044' }); e.push({ from: 'l' + i, to: 'r' + i, kind: 'dash' }); if (i) { e.push({ from: 'l' + (i - 1), to: 'l' + i, kind: 'flow' }); e.push({ from: 'r' + i, to: 'r' + (i - 1), kind: 'flow' }); } }); e.push({ from: 'l3', to: 'cd', kind: 'flow' }); e.push({ from: 'cd', to: 'r3', kind: 'flow' }); return { w: 560, h: 250, nodes: n, edges: e }; } },
-      Agile: { d: 'Short iterations (sprints) deliver working software; requirements evolve; constant customer collaboration. <b>Manifesto:</b> individuals & interactions, working software, customer collaboration, responding to change.', g: () => { const names = ['Plan', 'Design', 'Develop', 'Test', 'Review', 'Release']; const n = names.map((t, i) => { const a = i / 6 * 2 * Math.PI - Math.PI / 2; return { id: 'a' + i, type: 'action', x: 230 + 150 * Math.cos(a) - 50, y: 115 + 90 * Math.sin(a) - 17, w: 100, h: 34, text: t, fill: ['#4f8cff44', '#8b5cf644', '#a855f744', '#f472b644', '#2dd4a044', '#38bdf844'][i] }; }); const e = names.map((_, i) => ({ from: 'a' + i, to: 'a' + ((i + 1) % 6), kind: 'flow' })); n.push({ id: 'c', type: 'text', x: 230, y: 118, lines: ['Sprint', '1–4 weeks'], anchor: 'middle' }); return { w: 560, h: 240, nodes: n, edges: e }; } },
+      Agile: { d: 'Short iterations (sprints) deliver working software; requirements evolve; constant customer collaboration. <b>Manifesto:</b> individuals & interactions, working software, customer collaboration, responding to change.', g: () => { const names = ['Plan', 'Design', 'Develop', 'Test', 'Review', 'Release']; const n = names.map((t, i) => { const a = i / 6 * 2 * Math.PI - Math.PI / 2; return { id: 'a' + i, type: 'action', x: 230 + 150 * Math.cos(a) - 50, y: 115 + 90 * Math.sin(a) - 17, w: 100, h: 34, text: t, fill: ['#4f8cff44', '#8b5cf644', '#a855f744', '#f472b644', '#2dd4a044', '#38bdf844'][i] }; }); const e = names.map((_, i) => ({ from: 'a' + i, to: 'a' + ((i + 1) % 6), kind: 'flow' })); n.push({ id: 'c', type: 'text', x: 230, y: 118, lines: ['Sprint', '1-4 weeks'], anchor: 'middle' }); return { w: 560, h: 240, nodes: n, edges: e }; } },
       Spiral: { d: 'Risk-driven: each loop = plan → risk analysis → build → evaluate. Great for large, risky, evolving projects; costly and needs risk expertise.', g: () => ({ w: 560, h: 250, nodes: [{ id: 'q1', type: 'box', x: 300, y: 10, w: 220, h: 60, text: 'Determine objectives', fill: '#4f8cff44' }, { id: 'q2', type: 'box', x: 300, y: 130, w: 220, h: 60, text: 'Identify & resolve risks', fill: '#8b5cf644' }, { id: 'q3', type: 'box', x: 40, y: 130, w: 220, h: 60, text: 'Develop & test', fill: '#2dd4a044' }, { id: 'q4', type: 'box', x: 40, y: 10, w: 220, h: 60, text: 'Plan next iteration', fill: '#f472b644' }], edges: [{ from: 'q1', to: 'q2', kind: 'flow' }, { from: 'q2', to: 'q3', kind: 'flow' }, { from: 'q3', to: 'q4', kind: 'flow' }, { from: 'q4', to: 'q1', kind: 'flow' }] }) },
       Prototype: { d: 'Build a quick throw-away or evolving prototype, get feedback, refine. Reduces requirement misunderstandings; risk of scope creep and poor architecture.', g: () => { const names = ['Gather basics', 'Quick design', 'Build prototype', 'Customer evaluates', 'Refine']; const n = names.map((t, i) => ({ id: 'p' + i, type: 'action', x: 10 + i * 108, y: 90, w: 100, h: 44, text: t, fill: ['#4f8cff44', '#8b5cf644', '#f472b644', '#2dd4a044', '#38bdf844'][i] })); const e = names.slice(1).map((_, i) => ({ from: 'p' + i, to: 'p' + (i + 1), kind: 'flow' })); e.push({ from: 'p4', to: 'p2', kind: 'flow', via: [[472, 190], [270, 190]], label: 'iterate' }); return { w: 560, h: 220, nodes: n, edges: e }; } },
     }; let cur = 'Waterfall'; const box = h('div'), d = h('div.callout'), tabs = h('div.tabs');

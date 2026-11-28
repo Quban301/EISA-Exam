@@ -1,22 +1,23 @@
 'use strict';
-// 14-day plan. `due` = modules that should be COMPLETE (lessons + theory + practical) by the end of that day.
-// Modules unlock in order, so the plan follows the official KM-01 → KM-12 sequence.
-// Exam hot-spots (heaviest in the real EISA): KM-06/08/09 (practical), KM-07/09/10/11 (written).
+// 7-day plan. `due` = topics that should be COMPLETE (lessons + theory + practical) by the end of that day.
+// Topics unlock in order, so the plan follows the course order.
+const day = (n, title, focus, topics, tasks) => ({ day: n, title, focus, modules: topics, due: topics, tasks });
+
 const plan = [
-  { day: 1, title: 'Warm-up: hardware & systems (part 1)', focus: 'Get the platform habit going. Hardware, motherboard, CPU, memory, BIOS and storage.', modules: ['km01'], due: [], tasks: ['Sign in, explore the map, check the badges page.', 'KM-01 lessons 1–4: problem solving, safety, system components, CPU & memory.', 'Play every game — they are the fastest way to memorise terms.', 'End of day: 15 min practice quiz on KM-01.'] },
-  { day: 2, title: 'Finish KM-01 · start office skills', focus: 'Power, ports, networking, operating systems, security fundamentals — then pass the KM-01 theory test.', modules: ['km01', 'km02'], due: ['km01'], tasks: ['KM-01 remaining lessons + theory assessment (pass mark 70%).', 'KM-01 applied scenario assessment (troubleshooting).', 'Start KM-02: electronic communication & the file system.'] },
-  { day: 3, title: 'KM-02 Office software + KM-03 Data', focus: 'Word, spreadsheets, presentations (live spreadsheet lab!) and where data comes from.', modules: ['km02', 'km03'], due: ['km02'], tasks: ['Finish KM-02 lessons, the spreadsheet practical and theory test.', 'KM-03 lessons: sources of data, web scraping, Big Data.'] },
-  { day: 4, title: 'KM-03 Data governance & POPIA · KM-04 Maths', focus: 'POPIA is worth 25% of KM-03. Then binary, operators, modulus and rounding.', modules: ['km03', 'km04'], due: ['km03', 'km04'], tasks: ['KM-03: data quality, governance, POPIA, wrangling, data structures — theory + practical.', 'KM-04: all lessons, theory and the maths practical (live JS).'] },
-  { day: 5, title: 'KM-05 Computing theory · start KM-06', focus: 'Programming concepts, then HTML5 structure.', modules: ['km05', 'km06'], due: ['km05'], tasks: ['KM-05 lessons, theory test and practical.', 'KM-06: core programming, OOP, general software development.'] },
-  { day: 6, title: 'KM-06 Web: HTML5 & CSS', focus: 'Build real pages in the live editor — tags, forms, validation, the box model, flexbox.', modules: ['km06'], due: [], tasks: ['KM-06 web applications, HTML5 and CSS lessons (live labs).', 'Aim to finish at least 3 web labs without opening the hint.'] },
-  { day: 7, title: 'KM-06 JavaScript & the web practical', focus: 'DOM, events, validation, animation — then the KM-06 theory and practical.', modules: ['km06'], due: ['km06'], tasks: ['KM-06 JavaScript lessons.', 'KM-06 theory assessment and the practical build.'] },
-  { day: 8, title: 'KM-07 UML modelling', focus: 'Use case, activity, class, sequence, state, component and deployment diagrams. 15 diagram types to recognise!', modules: ['km07'], due: ['km07'], tasks: ['KM-07 lessons — use the diagram games to learn the notation.', 'Theory + practical (label the diagrams).'] },
-  { day: 9, title: 'KM-08 Databases & SQL', focus: 'The biggest practical skill: create tables, constraints, queries, joins, aggregates, update/delete. Live SQL lab.', modules: ['km08'], due: ['km08'], tasks: ['KM-08 lessons — do every SQL lab.', 'Theory + the SQL practical (scripts and queries).', 'Re-do the exemplar-style SLMS tasks.'] },
-  { day: 10, title: 'KM-09 SDLC, algorithms & security (part 1)', focus: 'Requirements, feasibility, design, coding, testing. This module is the heart of the written EISA.', modules: ['km09'], due: [], tasks: ['KM-09 lessons on SDLC phases and models.', 'Practise written answers (they earn marks for key terms).'] },
-  { day: 11, title: 'KM-09 Algorithms, Git, testing & security (part 2)', focus: 'Big O, pseudocode, unit & integration tests, Git workflow, SQL injection/XSS, machine learning.', modules: ['km09'], due: ['km09'], tasks: ['KM-09 remaining lessons.', 'Theory test + practical (Git, algorithms, unit tests, debugging).'] },
-  { day: 12, title: 'KM-10 · KM-11 · KM-12 (the soft-skills trio)', focus: 'Governance, ethics, POPIA/LRA/BCEA, 4IR, communication, customer service, design thinking.', modules: ['km10', 'km11', 'km12'], due: ['km10', 'km11', 'km12'], tasks: ['Finish all three modules (theory + scenario assessments).', 'These topics fill the ELO 5 questions of the written paper.'] },
-  { day: 13, title: 'Revision day + practice papers', focus: 'Attack your weak spots, then sit the Final Written paper under exam conditions.', modules: [], due: [], tasks: ['Weak-spot practice quizzes (15 min each).', 'Final Exam · Written Paper (90 min).', 'Review every mark you lost.'] },
-  { day: 14, title: 'Final practical + victory lap', focus: 'Sit the Final Practical paper (120 min). Re-attempt any failed paper. Rest properly tonight.', modules: [], due: [], tasks: ['Final Exam · Practical Paper (120 min).', 'Re-sit whichever final paper you did not pass.', 'Light revision only, then sleep. You have got this.'] },
+  day(1, 'Foundations: machines, networks and maths', 'Hardware and operating systems, networks and office tools, then the maths developers use.', ['c01', 'c02', 'c03'],
+    ['Topics 1 to 3: every lesson, then the theory test and the practical for each.', 'Play the games: they are the quickest way to memorise terms.', 'Before bed: one 10-question practice quiz on your weakest topic.']),
+  day(2, 'Programming and the web', 'Programming fundamentals, object-oriented development, then HTML, CSS and JavaScript.', ['c04', 'c05', 'c06'],
+    ['Topics 4 to 6. Type every lab yourself before opening a hint.', 'This is the biggest part of the exam (programming). Do not rush the labs.']),
+  day(3, 'Advanced web, server side and SQL', 'Async data and HTML5 APIs, MVC applications, then databases.', ['c07', 'c08', 'c09'],
+    ['Topics 7 to 9.', 'In SQL, watch the table preview after every query.', 'Redo any SQL lab you needed a hint for.']),
+  day(4, 'Advanced data: SQL, spreadsheets and privacy', 'Window functions and transactions, spreadsheets and BI, then data quality and POPIA.', ['c10', 'c11', 'c12'],
+    ['Topics 10 to 12.', 'Write out the POPIA conditions from memory.']),
+  day(5, 'Python, algorithms and requirements', 'Python, data structures and algorithms, then requirements and the life cycle.', ['c13', 'c14', 'c15'],
+    ['Topics 13 to 15.', 'Run the Python examples in a real Python interpreter or online editor.', 'Practise turning a short story into requirements: that is the first exam skill.']),
+  day(6, 'Design, testing and intelligence', 'All the UML diagrams, testing, Git and security, then AI and 4IR.', ['c16', 'c17', 'c18'],
+    ['Topics 16 to 18.', 'Sketch each UML diagram on paper once.']),
+  day(7, 'People, professional practice and the finals', 'Design thinking, ethics and communication, then both final papers.', ['c19', 'c20', 'c21'],
+    ['Topics 19 to 21 in the morning.', 'Final Written paper under exam conditions.', 'Final Practical paper.', 'Review every mark you lost; re-sit before the real exam on 7 December.']),
 ];
-plan.hoursPerDay = 5;
+
 module.exports = plan;

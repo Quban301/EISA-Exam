@@ -13,7 +13,7 @@ const Lesson = (() => {
     const isTF = step.t === 'tf'; const opts = isTF ? ['True', 'False'] : step.o;
     const correct = isTF ? (step.a ? 0 : 1) : step.a;
     let tries = 0, solved = false;
-    box.appendChild(h('div.row', { style: { marginBottom: '6px' } }, h('span.tag.pink', '✅ SPOT CHECK'), meta.kt ? h('span.tag', meta.kt) : null));
+    box.appendChild(h('div.row', { style: { marginBottom: '6px' } }, h('span.tag.pink', '✅ SPOT CHECK')));
     box.appendChild(h('h3', { html: step.q }));
     if (step.code) box.appendChild(h('pre.code', { html: highlight(step.code, step.lang || 'js') }));
     const fb = h('div'); const list = h('div');
@@ -27,7 +27,7 @@ const Lesson = (() => {
           if (tries === 1) confetti(25); onDone(tries === 1);
         } else {
           b.classList.add('wrong'); b.disabled = true; sfx('bad'); fb.innerHTML = '';
-          fb.appendChild(h('div.feedback.no', '❌ Not quite — have another go.', tries >= 2 && step.why ? h('small', 'Hint: re-read the key idea above.') : null));
+          fb.appendChild(h('div.feedback.no', '❌ Not quite: have another go.', tries >= 2 && step.why ? h('small', 'Hint: think about the key idea in this question.') : null));
           if (tries === 1) track('check', { mid: meta.mid, kt: meta.kt, ok: false, key: meta.key });
         }
       } }, h('span.k', String.fromCharCode(65 + i)), h('span', { html: o }));
@@ -43,15 +43,17 @@ const Lesson = (() => {
       const v = inp.value.trim(); const ok = step.accept.some(p => new RegExp('^(?:' + p + ')$', 'i').test(v));
       fb.innerHTML = '';
       if (ok) { solved = true; sfx('good'); fb.appendChild(h('div.feedback.ok', '✅ Correct!', step.why ? h('small', { html: step.why }) : null)); track('check', { mid: meta.mid, kt: meta.kt, ok: tries === 1, key: meta.key }); inp.disabled = true; onDone(tries === 1); }
-      else { sfx('bad'); fb.appendChild(h('div.feedback.no', tries >= 3 ? 'The answer is: ' + step.show : '❌ Not quite — try again.')); if (tries === 1) track('check', { mid: meta.mid, kt: meta.kt, ok: false, key: meta.key }); if (tries >= 3) { solved = true; onDone(false); } }
+      else { sfx('bad'); fb.appendChild(h('div.feedback.no', tries >= 3 ? 'The answer is: ' + step.show : '❌ Not quite: try again.')); if (tries === 1) track('check', { mid: meta.mid, kt: meta.kt, ok: false, key: meta.key }); if (tries >= 3) { solved = true; onDone(false); } }
     };
     inp.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
-    return h('div', h('div.row', h('span.tag.pink', '✍️ TYPE IT'), meta.kt ? h('span.tag', meta.kt) : null), h('h3', { html: step.q }), step.code ? h('pre.code', { html: highlight(step.code, step.lang || 'js') }) : null, h('div.row', inp, h('button.btn', { onclick: check }, 'Check')), fb);
+    return h('div', h('div.row', h('span.tag.pink', '✍️ TYPE IT')), h('h3', { html: step.q }), step.code ? h('pre.code', { html: highlight(step.code, step.lang || 'js') }) : null, h('div.row', inp, h('button.btn', { onclick: check }, 'Check')), fb);
   }
 
   function renderWrite(step, onDone) {
     const ta = h('textarea', { placeholder: 'Write your answer in your own words…', rows: 5 }); const fb = h('div');
     const btn = h('button.btn', { onclick: () => {
+      if (ta.value.trim().split(/\s+/).filter(Boolean).length < 5) { fb.innerHTML = ''; fb.appendChild(h('div.feedback.no', 'Write your own answer first: at least a full sentence.')); sfx('bad'); return; }
+      ta.readOnly = true; btn.disabled = true;
       const hits = gradeShortClient(step, ta.value); const got = hits.filter(Boolean).length; fb.innerHTML = '';
       fb.appendChild(h('div.feedback.' + (got >= Math.ceil(hits.length / 2) ? 'ok' : 'no'), `You covered ${got} of ${hits.length} marking points.`,
         h('ul.checks', (step.pt || hits.map((_, i) => 'Point ' + (i + 1))).map((t, i) => h('li' + (hits[i] ? '.ok' : '.no'), h('span.dot', hits[i] ? '✅' : '❌'), h('span', t))))));
@@ -88,28 +90,30 @@ const Lesson = (() => {
     const li = mod.lessons.findIndex(l => l.id === lessonId), lesson = mod.lessons[li];
     const st = statOf(mod.id), isAdmin = S.user.role === 'admin';
     const prevDone = li === 0 || (S.state.lessons[mod.lessons[li - 1].id] || {}).done;
-    if (!st.unlocked && !isAdmin) { root.appendChild(h('div.page', h('div.lock-note', '🔒 This module is locked. Finish the previous module first.'), h('a.btn.ghost', { href: '#/', style: { marginTop: '12px' } }, '← Back'))); return; }
+    if (!st.unlocked && !isAdmin) { root.appendChild(h('div.page', h('div.lock-note', '🔒 This topic is locked. Finish the previous topic first.'), h('a.btn.ghost', { href: '#/', style: { marginTop: '12px' } }, '← Back'))); return; }
     const saved = S.state.lessons[lessonId] || { step: 0, done: false };
     const total = lesson.steps.length; let idx = saved.done ? 0 : Math.min(saved.step || 0, total - 1);
     const reached = new Set(); const doneSteps = new Set(); if (saved.done) lesson.steps.forEach((_, i) => doneSteps.add(i));
     const wrap = h('div.page.' + 'c-' + mod.color), player = h('div.player'); wrap.appendChild(player); root.appendChild(wrap);
     const body = h('div'), prog = h('div.bar.lg', h('i')), dots = h('div.row', { style: { gap: '5px', margin: '0 0 14px' } });
     const nextBtn = h('button.btn.green.lg', 'Continue →'), backBtn = h('button.btn.ghost', '← Back');
-    player.append(h('div.ptop', h('a.iconbtn', { href: '#/module/' + mod.id, title: 'Back to module', style: { display: 'grid', placeItems: 'center', textDecoration: 'none' } }, '✕'), prog, h('span.pill', mod.code + ' · ' + (li + 1) + '/' + mod.lessons.length)), h('div.row', { style: { marginBottom: '8px' } }, h('h2', { style: { margin: 0 } }, lesson.title)), dots, body, h('div.row', { style: { justifyContent: 'space-between', marginTop: '18px' } }, backBtn, nextBtn));
+    player.append(h('div.ptop', h('a.iconbtn', { href: '#/module/' + mod.id, title: 'Back to topic', style: { display: 'grid', placeItems: 'center', textDecoration: 'none' } }, '✕'), prog, h('span.pill', mod.code + ' · ' + (li + 1) + '/' + mod.lessons.length)), h('div.row', { style: { marginBottom: '8px' } }, h('h2', { style: { margin: 0 } }, lesson.title)), dots, body, h('div.row', { style: { justifyContent: 'space-between', marginTop: '18px' } }, backBtn, nextBtn));
+    // a question that has not been answered yet holds the learner on this step (admins can browse freely)
+    const stuck = () => !isAdmin && ['check', 'tf', 'fill', 'write'].includes(lesson.steps[idx].t) && !doneSteps.has(idx);
     function paint() {
       prog.firstChild.style.width = (100 * (doneSteps.size) / total) + '%';
-      dots.innerHTML = ''; lesson.steps.forEach((s, i) => dots.appendChild(h('button', { style: { width: '12px', height: '12px', borderRadius: '50%', border: 0, cursor: (doneSteps.has(i) || i <= Math.max(...doneSteps, -1) + 1 || isAdmin) ? 'pointer' : 'not-allowed', background: i === idx ? 'var(--pink)' : doneSteps.has(i) ? 'var(--green)' : 'var(--card2)' }, title: 'Step ' + (i + 1), onclick: () => { if (doneSteps.has(i) || isAdmin || i <= Math.max(...doneSteps, -1) + 1) { idx = i; show(); } } })));
+      dots.innerHTML = ''; lesson.steps.forEach((s, i) => dots.appendChild(h('button', { style: { width: '12px', height: '12px', borderRadius: '50%', border: 0, cursor: (doneSteps.has(i) || i <= Math.max(...doneSteps, -1) + 1 || isAdmin) ? 'pointer' : 'not-allowed', background: i === idx ? 'var(--pink)' : doneSteps.has(i) ? 'var(--green)' : 'var(--card2)' }, title: 'Step ' + (i + 1), onclick: () => { if (doneSteps.has(i) || isAdmin || i <= Math.max(...doneSteps, -1) + 1) { if (stuck() && i !== idx) { toast('✍️ Answer this question first'); return; } idx = i; track('step', { lessonId, step: idx }); show(); } } })));
     }
     function show() {
       body.innerHTML = ''; paint();
       const step = lesson.steps[idx];
       const ctx = { mid: mod.id, kt: step.kt || (lesson.kts && lesson.kts[0]), key: lessonId + ':' + idx };
-      nextBtn.disabled = !doneSteps.has(idx); backBtn.disabled = idx === 0;
+      nextBtn.disabled = !doneSteps.has(idx); backBtn.disabled = idx === 0 || stuck(); backBtn.title = stuck() ? 'Answer this question before going back' : '';
       nextBtn.textContent = idx === total - 1 ? 'Finish lesson 🏁' : 'Continue →';
-      const card = h('div.card.stepcard', renderStep(step, ctx, () => { doneSteps.add(idx); nextBtn.disabled = false; paint(); }));
+      const card = h('div.card.stepcard', renderStep(step, ctx, () => { doneSteps.add(idx); nextBtn.disabled = false; backBtn.disabled = idx === 0; backBtn.title = ''; paint(); }));
       body.appendChild(card); card.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     }
-    backBtn.onclick = () => { if (idx > 0) { idx--; show(); } };
+    backBtn.onclick = () => { if (idx > 0 && !stuck()) { idx--; show(); } };
     nextBtn.onclick = () => {
       if (idx < total - 1) { idx++; track('step', { lessonId, step: idx }); show(); } else finish();
     };
@@ -121,8 +125,8 @@ const Lesson = (() => {
       body.append(h('div.card.center.stepcard', h('div', { style: { fontSize: '3.4rem' } }, '🏆'), h('h2', 'Lesson complete!'), h('p.muted', lesson.title), r.xpGain ? h('p', h('span.pill', '+' + r.xpGain + ' XP ⚡')) : null,
         h('div.row', { style: { justifyContent: 'center', marginTop: '14px' } },
           next ? h('a.btn.green.lg', { href: '#/lesson/' + next.id }, 'Next lesson →') : null,
-          !next && allDone ? h('a.btn.pink.lg', { href: '#/module/' + mod.id }, '🎯 Take the module assessment') : null,
-          h('a.btn.ghost', { href: '#/module/' + mod.id }, 'Back to module'))));
+          !next && allDone ? h('a.btn.pink.lg', { href: '#/module/' + mod.id }, '🎯 Take the topic test') : null,
+          h('a.btn.ghost', { href: '#/module/' + mod.id }, 'Back to topic'))));
       nextBtn.parentElement.classList.add('hidden');
     }
     if (idx > 0 && !saved.done) toast('Resuming where you left off ↩', '', 1800);

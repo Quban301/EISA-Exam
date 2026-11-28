@@ -36,6 +36,8 @@ const SheetEngine = (() => {
       return op === '<>' ? !hit : hit;
     };
   }
+  // indexes of the cells that satisfy every (range, criterion) pair, starting at argument 'from'
+  const pick = (a, from) => { const pairs = []; for (let i = from; i + 1 < a.length; i += 2) pairs.push([flat([a[i]]), crit(a[i + 1])]); if (!pairs.length) throw ERR('#VALUE!'); return pairs[0][0].map((_, i) => i).filter(i => pairs.every(([r, f]) => !isErr(r[i]) && f(r[i]))); };
   const FN = {
     SUM: a => nums(a).reduce((x, y) => x + y, 0), AVERAGE: a => { const n = nums(a); if (!n.length) throw ERR('#DIV/0!'); return n.reduce((x, y) => x + y, 0) / n.length; },
     MIN: a => { const n = nums(a); return n.length ? Math.min(...n) : 0; }, MAX: a => { const n = nums(a); return n.length ? Math.max(...n) : 0; },
@@ -61,6 +63,18 @@ const SheetEngine = (() => {
     TODAY: () => Math.floor(Date.now() / 864e5) + 25569, PI: () => Math.PI,
     SUMPRODUCT: a => { const rs = a.map(x => flat([x])); return rs[0].reduce((t, _, i) => t + rs.reduce((p, r) => p * (typeof r[i] === 'number' ? r[i] : 0), 1), 0); },
     TEXT: a => { const f = str(a[1]); const x = num(a[0]); const m = f.match(/0\.(0+)/); if (/%/.test(f)) return (x * 100).toFixed(m ? m[1].length : 0) + '%'; if (m) return x.toFixed(m[1].length); return String(Math.round(x)); },
+    SUMIFS: a => pick(a, 1).reduce((t, i) => { const v = flat([a[0]])[i]; return t + (typeof v === 'number' ? v : 0); }, 0),
+    COUNTIFS: a => pick(a, 0).length,
+    AVERAGEIFS: a => { const n = pick(a, 1).map(i => flat([a[0]])[i]).filter(v => typeof v === 'number'); if (!n.length) throw ERR('#DIV/0!'); return n.reduce((x, y) => x + y, 0) / n.length; },
+    MAXIFS: a => { const n = pick(a, 1).map(i => flat([a[0]])[i]).filter(v => typeof v === 'number'); return n.length ? Math.max(...n) : 0; },
+    MINIFS: a => { const n = pick(a, 1).map(i => flat([a[0]])[i]).filter(v => typeof v === 'number'); return n.length ? Math.min(...n) : 0; },
+    IFS: a => { for (let i = 0; i + 1 < a.length; i += 2) if (num(a[i])) return a[i + 1]; throw ERR('#N/A'); },
+    SWITCH: a => { for (let i = 1; i + 1 < a.length; i += 2) if (String(a[i]).toLowerCase() === String(a[0]).toLowerCase()) return a[i + 1]; if (a.length % 2 === 0) return a[a.length - 1]; throw ERR('#N/A'); },
+    PMT: a => { const r = num(a[0]), n = num(a[1]), pv = num(a[2]); if (!n) throw ERR('#NUM!'); return r ? -pv * r / (1 - Math.pow(1 + r, -n)) : -pv / n; },
+    NPER: a => { const r = num(a[0]), pmt = num(a[1]), pv = num(a[2]); if (!r) { if (!pmt) throw ERR('#NUM!'); return -pv / pmt; } const x = pmt / (pmt + pv * r); if (!(x > 0)) throw ERR('#NUM!'); return Math.log(x) / Math.log(1 + r); },
+    WEEKDAY: a => (Math.floor(num(a[0])) + 6) % 7 + 1,
+    WORKDAY: a => { let d = Math.floor(num(a[0])), left = Math.trunc(num(a[1])); const step = Math.sign(left); while (left !== 0) { d += step; const w = (d + 6) % 7; if (w !== 0 && w !== 6) left -= step; } return d; },
+    NOW: () => Date.now() / 864e5 + 25569,
   };
   const LAZY = new Set(['IF', 'IFERROR']);
 

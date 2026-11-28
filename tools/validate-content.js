@@ -129,7 +129,7 @@ async function main() {
   // ---------- modules
   C.modules.forEach(m => {
     const W0 = m.id;
-    ['id', 'code', 'title', 'short', 'icon', 'color', 'credits', 'blurb', 'kts', 'lessons'].forEach(f => { if (m[f] == null) err(W0, 'missing ' + f); });
+    ['id', 'code', 'title', 'short', 'icon', 'color', 'blurb', 'kts', 'lessons', 'quota'].forEach(f => { if (m[f] == null) err(W0, 'missing ' + f); });
     const ktIds = new Set((m.kts || []).map(k => k.id));
     const wsum = (m.kts || []).reduce((a, k) => a + k.weight, 0);
     if (VERBOSE) console.log(`${m.code}: ${m.lessons.length} lessons, ${m.kts.length} KTs (weight sum ${wsum}), bank ${m.bank.length}`);
@@ -137,13 +137,12 @@ async function main() {
     m.lessons.forEach(l => {
       const lw = `${m.id}/${l.id}`; stats.lessons++;
       if (seenIds.has(l.id)) err(lw, 'duplicate lesson id'); seenIds.add(l.id);
-      if (!l.id.startsWith(m.id)) warn(lw, 'lesson id should start with module id');
-      (l.kts || []).forEach(k => { if (!ktIds.has(k)) err(lw, 'unknown KT ' + k); covered.add(k); });
+      (l.kts || []).forEach(k => { if (!C.pool.kts[k]) err(lw, 'unknown KT ' + k); covered.add(k); });
       if (!l.steps || l.steps.length < 4) warn(lw, 'fewer than 4 steps');
       let checksInLesson = 0;
       l.steps.forEach((s, i) => {
         const sw = `${lw}#${i + 1}`; stats.steps++;
-        if (s.kt && !ktIds.has(s.kt)) err(sw, 'unknown KT ' + s.kt);
+        if (s.kt && !C.pool.kts[s.kt]) err(sw, 'unknown KT ' + s.kt);
         if (s.t === 'check') { stats.checks++; checksInLesson++; if (!s.o || s.o.length < 3 || s.o.length > 5) err(sw, 'check needs 3-5 options'); if (!(s.a >= 0 && s.a < s.o.length)) err(sw, 'bad answer index'); }
         else if (s.t === 'tf') { stats.checks++; checksInLesson++; if (typeof s.a !== 'boolean') err(sw, 'tf needs boolean'); }
         else if (s.t === 'fill') { stats.checks++; checksInLesson++; (s.accept || []).forEach(p => { try { new RegExp(p, 'i'); } catch (e) { err(sw, 'bad regex'); } }); }
@@ -187,14 +186,51 @@ async function main() {
   fp.forEach(t => { const tw = `final/practical/${t.id}`; stats.tasks++; ftot += t.marks || 0; if (fids.has(t.id)) err(tw, 'duplicate task id'); fids.add(t.id); if (t.type === 'short') checkShort(tw, t); else if (t.type === 'mcq') { if (!(t.a >= 0 && t.a < t.o.length)) err(tw, 'bad mcq answer'); } else checkLab(tw, Object.assign({ env: t.type }, t), true); });
   if (fp.length && ftot !== 100) warn('final/practical', `marks total ${ftot}, EISA uses 100`);
 
+  // ---------- practice papers: same rules as the final
+  const paperIds = new Set();
+  C.exams.practical.forEach(p => {
+    if (paperIds.has(p.id)) err('exams', 'duplicate paper id ' + p.id); paperIds.add(p.id);
+    const ids = new Set(), byFa = {};
+    p.tasks.forEach(t => { const tw = `exam/${p.id}/${t.id}`; stats.tasks++; if (ids.has(t.id)) err(tw, 'duplicate task id'); ids.add(t.id); byFa[t.fa] = (byFa[t.fa] || 0) + t.marks; if (t.type === 'short') checkShort(tw, t); else checkLab(tw, Object.assign({ env: t.type }, t), true); });
+    if (JSON.stringify(byFa) !== JSON.stringify({ 1: 15, 2: 25, 3: 35, 4: 20, 5: 5 })) err('exam/' + p.id, 'focus area marks are ' + JSON.stringify(byFa));
+  });
+
   // ---------- plan
-  const plan = C.plan; if (plan.length !== 14) warn('plan', `has ${plan.length} days, expected 14`);
+  const plan = C.plan; if (plan.length !== 7) warn('plan', `has ${plan.length} days, expected 7`);
   const modIds = new Set(C.modules.map(m => m.id)); const dueAll = new Set();
   plan.forEach(d => { (d.modules || []).forEach(x => { if (!modIds.has(x)) err('plan day ' + d.day, 'unknown module ' + x); }); (d.due || []).forEach(x => { if (!modIds.has(x)) err('plan day ' + d.day, 'unknown due module ' + x); dueAll.add(x); }); });
   C.modules.forEach(m => { if (plan.length && !dueAll.has(m.id)) warn('plan', `${m.id} is never marked due`); });
 
   // ---------- final written quota feasibility
-  C.modules.forEach(m => { const q = C.config.finalQuota[m.id] || { q: 3, s: 0 }; const nonShort = m.bank.filter(x => x.t !== 'short').length, shorts = m.bank.filter(x => x.t === 'short').length; if (nonShort < q.q) err(m.id, `final quota needs ${q.q} MCQ/TF but bank has ${nonShort}`); if (shorts < q.s) err(m.id, `final quota needs ${q.s} short questions but bank has ${shorts}`); if (shorts < C.config.theory.short) warn(m.id, `only ${shorts} short-answer questions (theory test asks ${C.config.theory.short})`); });
+  C.modules.forEach(m => { const q = m.quota || { q: 3, s: 0 }; const nonShort = m.bank.filter(x => x.t !== 'short').length, shorts = m.bank.filter(x => x.t === 'short').length; if (nonShort < q.q) err(m.id, `final quota needs ${q.q} MCQ/TF but bank has ${nonShort}`); if (shorts < q.s) err(m.id, `final quota needs ${q.s} short questions but bank has ${shorts}`); if (shorts < C.config.theory.short) warn(m.id, `only ${shorts} short-answer questions (theory test asks ${C.config.theory.short})`); });
+
+  // ---------- topics: nothing from the pools may be lost
+  C.pool.problems.forEach(p => err('pool', p));
+  const used = {};
+  C.modules.forEach(m => m.lessons.forEach(l => (used[l.id] = (used[l.id] || []).concat(m.id))));
+  Object.keys(C.pool.lessons).forEach(id => { if (!used[id]) err('pool', 'lesson not used in any topic: ' + id); else if (used[id].length > 1) err('pool', 'lesson used twice: ' + id); });
+  const owner = {};
+  C.modules.forEach(m => m.kts.forEach(k => { if (owner[k.id]) err('pool', `topic id ${k.id} is in both ${owner[k.id]} and ${m.id}`); owner[k.id] = m.id; }));
+  C.pool.bank.forEach(q => { if (!owner[q.kt]) err('pool', `question ${q.id} (${q.kt}) belongs to no topic`); });
+  const usedTasks = new Set(C.concepts.flatMap(c => c.practical.tasks));
+  Object.keys(C.pool.tasks).forEach(id => { if (!usedTasks.has(id)) err('pool', 'practical task not used: ' + id); });
+
+  // ---------- curriculum coverage: every official unit must be taught by at least one lesson
+  const units = require('../content/curriculum.json');
+  const extra = require('../content/coverage.js');
+  const covered = new Set();
+  Object.keys(used).forEach(id => {
+    const l = C.pool.lessons[id];
+    (l.kts || []).forEach(k => { const x = k.match(/^km(\d\d)\.(KT\d\d)$/); if (x) covered.add('KM' + x[1] + '.' + x[2]); });
+    (l.covers || []).concat(extra[id] || []).forEach(u => { if (!units[u]) err(id, 'covers unknown curriculum unit ' + u); covered.add(u); });
+  });
+  const missing = Object.keys(units).filter(u => !covered.has(u));
+  missing.forEach(u => err('coverage', `${u} ${units[u]} has no lesson`));
+  console.log(`Curriculum coverage: ${Object.keys(units).length - missing.length}/${Object.keys(units).length} official units mapped to a lesson`);
+
+  const fa = {}; fp.forEach(t => (fa[t.fa] = (fa[t.fa] || 0) + t.marks));
+  if (JSON.stringify(fa) !== JSON.stringify({ 1: 15, 2: 25, 3: 35, 4: 20, 5: 5 })) err('final/practical', 'focus area marks are ' + JSON.stringify(fa));
+  console.log(`Lesson time: ${Math.round(C.modules.reduce((a, m) => a + m.minutes, 0) / 60)} h; final written draws ${C.modules.reduce((a, m) => a + m.quota.q, 0)} choice + ${C.modules.reduce((a, m) => a + m.quota.s, 0)} written questions`);
 
   // ---------- report
   const web = stats.webSolutions || []; delete stats.webSolutions;

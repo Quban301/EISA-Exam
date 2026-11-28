@@ -21,7 +21,7 @@ const Labs = (() => {
     const ul = h('ul.checks');
     items.forEach((c, i) => {
       const r = results ? results[i] : null;
-      ul.appendChild(h('li' + (r == null ? '' : r ? '.ok' : '.no'), h('span.dot', r == null ? '⬜' : r ? '✅' : '❌'), h('span', c.hid ? '🔒 Hidden test' + (r === false ? ' failed — think about edge cases!' : r ? ' passed' : '') : (c.label || c.name))));
+      ul.appendChild(h('li' + (r == null ? '' : r ? '.ok' : '.no'), h('span.dot', r == null ? '⬜' : r ? '✅' : '❌'), h('span', c.hid ? '🔒 Hidden test' + (r === false ? ' failed: think about edge cases!' : r ? ' passed' : '') : (c.label || c.name))));
     });
     return ul;
   }
@@ -106,7 +106,7 @@ const Labs = (() => {
       for (let i = 0; i < spec.mutants.length; i++) {
         const r = await runInWorker({ t: 'unit', impl: spec.mutants[i].impl, tests: ed.value });
         const k = (r.out || []).some(x => !x.ok); if (k) killed++;
-        ml.push(h('li' + (k ? '.ok' : '.no'), h('span.dot', k ? '✅' : '❌'), h('span', (ctx.mode === 'exam' ? 'Faulty version ' + (i + 1) : spec.mutants[i].name) + (k ? ' — caught by your tests' : ' — SURVIVED: your tests did not detect this bug'))));
+        ml.push(h('li' + (k ? '.ok' : '.no'), h('span.dot', k ? '✅' : '❌'), h('span', (ctx.mode === 'exam' ? 'Faulty version ' + (i + 1) : spec.mutants[i].name) + (k ? ': caught by your tests' : ': SURVIVED: your tests did not detect this bug'))));
       }
       lines.push(state.blind ? h('div.callout', h('b', '🔒 Bug-detection results are hidden in the final exam'), 'Write thorough tests: normal cases, boundaries and error cases.') : h('div', h('p', h('b', 'Bug detection: '), killed + ' of ' + spec.mutants.length + ' faulty versions caught'), h('ul.checks', ml)));
       const min = spec.min || 3;
@@ -117,7 +117,7 @@ const Labs = (() => {
       return finish(ctx, st, { frac: Math.round(frac * 100) / 100, answer: ed.value, detail: 'tests:' + cnt + ' killed:' + killed + '/' + spec.mutants.length });
     }
     const el = shell(spec, ctx, { controls: [h('button.btn.sm.green', { onclick: run }, '▶ Run my tests')],
-      body: h('div', h('div.callout.fun', h('b', 'Test API'), h('code', "test('name', () => { expect(fn(args)).toBe(value); })"), ' — also ', h('code', 'toEqual, toBeTruthy, toBeFalsy, toBeCloseTo, toThrow, not.toBe'), '.'), h('div.split', implView.el, ed.el), out) });
+      body: h('div', h('div.callout.fun', h('b', 'Test API'), h('code', "test('name', () => { expect(fn(args)).toBe(value); })"), '. Also: ', h('code', 'toEqual, toBeTruthy, toBeFalsy, toBeCloseTo, toThrow, not.toBe'), '.'), h('div.split', implView.el, ed.el), out) });
     return { el, evaluate: run };
   };
 
@@ -151,7 +151,7 @@ const Labs = (() => {
     const code = h('div.card.flat', { style: { padding: '8px' } }, spec.lines.map((l, i) => h('div.codeline', h('span.ln', String(i + 1)), h('span', { style: { whiteSpace: 'pre' } }, l))));
     const tbl = h('table.t', h('tr', ['#', 'Line', 'Error type', 'What is wrong?', 'How to fix it'].map(x => h('th', x))));
     for (let i = 0; i < n; i++) {
-      const r = { line: h('input', { type: 'number', min: 1, style: { width: '70px' } }), type: h('select', h('option', { value: '' }, '— type —'), types.map(t => h('option', { value: t }, t))), what: h('input', { type: 'text', placeholder: 'describe the error' }), fix: h('input', { type: 'text', placeholder: 'corrected code / action' }) };
+      const r = { line: h('input', { type: 'number', min: 1, style: { width: '70px' } }), type: h('select', h('option', { value: '' }, 'Select type'), types.map(t => h('option', { value: t }, t))), what: h('input', { type: 'text', placeholder: 'describe the error' }), fix: h('input', { type: 'text', placeholder: 'corrected code / action' }) };
       rows.push(r); tbl.appendChild(h('tr', h('td', String(i + 1)), h('td', r.line), h('td', r.type), h('td', r.what), h('td', r.fix)));
     }
     function check() {
@@ -179,7 +179,7 @@ const Labs = (() => {
     const dg = Diagram.el(spec.diagram);
     const list = h('div.grid.g3');
     Object.keys(spec.answers).forEach(k => {
-      const s = h('select', h('option', { value: '' }, '— choose —'), spec.options.map(o => h('option', { value: o }, o)));
+      const s = h('select', h('option', { value: '' }, 'Select answer'), spec.options.map(o => h('option', { value: o }, o)));
       sels[k] = s; list.appendChild(h('div.row', { style: { flexWrap: 'nowrap' } }, h('span.pill', { style: { background: 'var(--pink)', color: '#fff', minWidth: '34px', justifyContent: 'center' } }, k), s));
     });
     function check() {

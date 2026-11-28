@@ -1,7 +1,7 @@
 'use strict';
 /* UI toolkit: DOM helper, api, toasts, modal, confetti, sounds, shared state */
 
-const S = { user: null, modules: [], state: null, config: null, plan: [], badgeCatalog: [] };
+const S = { user: null, modules: [], state: null, config: null, plan: [], badgeCatalog: [], mockPapers: [] };
 
 function h(tag, attrs, ...kids) {
   let m = String(tag).match(/^([a-z0-9]+)?((?:[.#][\w-]+)*)$/i);
@@ -16,7 +16,7 @@ function h(tag, attrs, ...kids) {
       else if (k === 'style' && typeof v === 'object') Object.assign(el.style, v);
       else if (k.startsWith('on') && typeof v === 'function') el.addEventListener(k.slice(2), v);
       else if (k === 'value') el.value = v;
-      else if (v === true) el.setAttribute(k, '');
+      else if (v === true) el.setAttribute(k, k === 'draggable' ? 'true' : ''); // draggable="" would NOT be draggable
       else el.setAttribute(k, v);
     }
   }
@@ -35,7 +35,7 @@ const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const fmtTime = s => { s = Math.max(0, Math.round(s)); const m = Math.floor(s / 60); return m + ':' + String(s % 60).padStart(2, '0'); };
-const fmtDate = iso => iso ? new Date(iso).toLocaleString([], { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }) : '—';
+const fmtDate = iso => iso ? new Date(iso).toLocaleString([], { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }) : '-';
 const ago = iso => { if (!iso) return 'never'; const s = (Date.now() - new Date(iso)) / 1000; if (s < 90) return 'just now'; if (s < 3600) return Math.round(s / 60) + ' min ago'; if (s < 86400) return Math.round(s / 3600) + ' h ago'; return Math.round(s / 86400) + ' d ago'; };
 
 async function api(method, path, body) {
@@ -69,11 +69,29 @@ function confirmBox(title, text, yes = 'Yes', no = 'Cancel') {
   });
 }
 
-/* ---------- sounds (tiny WebAudio blips) ---------- */
+/* ---------- sounds: recorded files from public/audio when present, synth blips otherwise ---------- */
 let audioCtx = null;
 const sfxState = { on: (() => { try { return localStorage.getItem('sfx') !== 'off'; } catch (e) { return true; } })() };
+const sounds = { files: {}, cache: {}, last: {} };
+fetch('/audio/manifest.json').then(r => r.json()).then(m => {
+  sounds.files = m;
+  Object.values(m).flat().forEach(u => { const a = new Audio(u); a.preload = 'auto'; sounds.cache[u] = a; });
+}).catch(() => { /* keep the synth */ });
+// plays a random file of that kind, never the same one twice in a row
+function playFile(kind) {
+  const group = kind === 'pop' || kind === 'tick' ? 'click' : kind;
+  const list = sounds.files[group] || [];
+  if (!list.length) return false;
+  const choices = list.length > 1 ? list.filter(u => u !== sounds.last[group]) : list;
+  const url = choices[Math.floor(Math.random() * choices.length)];
+  sounds.last[group] = url;
+  const a = sounds.cache[url].cloneNode();
+  a.volume = { click: .35, good: .55, bad: .45, win: .6 }[group] || .5;
+  a.play().catch(() => { /* blocked until the first click, or format not supported */ });
+  return true;
+}
 function sfx(kind) {
-  if (!sfxState.on) return;
+  if (!sfxState.on || playFile(kind)) return;
   try {
     audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
     const seq = { good: [[660, .08], [880, .12]], bad: [[220, .16]], win: [[523, .1], [659, .1], [784, .1], [1046, .22]], tick: [[500, .04]], pop: [[720, .05]] }[kind] || [];

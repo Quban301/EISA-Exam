@@ -1,0 +1,17 @@
+# Render Blueprint: New + > Blueprint, pick this GitHub repo. A persistent disk keeps logins and progress.
+# Disks need a paid instance type (starter). Without a disk, data is wiped on every deploy/restart.
+services:
+  - type: web
+    name: eisa-ready
+    runtime: node
+    plan: starter
+    buildCommand: echo "no build step"
+    startCommand: node server.js
+    healthCheckPath: /
+    envVars:
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: eisa-data
+      mountPath: /var/data
+      sizeGB: 1

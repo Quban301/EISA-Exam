@@ -11,7 +11,7 @@ const prog = require('./lib/progress');
 const PORT = Number(process.env.PORT) || 3000;
 const HOST = process.env.HOST || '0.0.0.0';
 const PUBLIC = path.join(__dirname, 'public');
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.wasm': 'application/wasm', '.txt': 'text/plain; charset=utf-8' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.wasm': 'application/wasm', '.ogg': 'audio/ogg', '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.txt': 'text/plain; charset=utf-8' };
 
 function send(res, code, body, headers) {
   const h = Object.assign({ 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'same-origin', 'Cache-Control': 'no-store' }, headers || {});
@@ -49,7 +49,7 @@ function stateFor(user) {
     xp: p.xp, level: prog.levelOf(p.xp), streak: p.streak, badges: p.badges, stats: p.stats,
     status: prog.statusList(p), plan: prog.planInfo(p),
     lessons: Object.fromEntries(Object.entries(p.lessons).map(([k, v]) => [k, { step: v.step || 0, done: !!v.done }])),
-    finals: p.finals, kt,
+    finals: p.finals, mocks: p.mocks || {}, openAttempt: prog.openAttempt(user), kt,
     allDone: prog.allModulesComplete(p),
     attempts: p.attempts.slice(-60).map(a => ({ id: a.id, kind: a.kind, mid: a.mid, pct: a.pct, passed: a.passed, score: a.score, max: a.max, at: a.submittedAt, title: a.title })),
     todaySecs: p.active[prog.today()] || 0,
@@ -64,6 +64,7 @@ function bootstrap(user) {
     plan: C.plan,
     badgeCatalog: prog.badgeCatalog(),
     config: { theoryPass: C.config.theoryPass, practicalPass: C.config.practicalPass, finalWrittenPass: C.config.finalWrittenPass, finalPracticalPass: C.config.finalPracticalPass, theory: C.config.theory, finalWritten: C.config.finalWritten, finalPractical: C.config.finalPractical },
+    mockPapers: C.exams.practical.map(x => ({ id: x.id, title: x.title, scenario: x.scenario, tasks: x.tasks.length })),
     state: stateFor(user),
   };
 }
@@ -94,7 +95,7 @@ function adminLearner(id) {
   const u = auth.findUserById(id);
   if (!u) throw Object.assign(new Error('No such user'), { status: 404 });
   const p = prog.getP(id);
-  return { user: auth.publicUser(u), state: stateFor(u), progress: { attempts: p.attempts, active: p.active, kt: p.kt, modules: p.modules, finals: p.finals, startedAt: p.startedAt, lastSeen: p.lastSeen, stats: p.stats } };
+  return { user: auth.publicUser(u), state: stateFor(u), progress: { attempts: p.attempts, active: p.active, kt: p.kt, modules: p.modules, finals: p.finals, mocks: p.mocks || {}, startedAt: p.startedAt, lastSeen: p.lastSeen, stats: p.stats } };
 }
 
 // ---------------------------------------------------------------- API router
@@ -191,8 +192,20 @@ async function api(req, res, url) {
 }
 
 // ---------------------------------------------------------------- static files
+// Whatever audio files are in public/audio/<kind>/ are offered to the browser, so no list has to be kept by hand.
+function soundList() {
+  const out = {};
+  ['good', 'bad', 'click', 'win'].forEach(kind => {
+    let files = [];
+    try { files = fs.readdirSync(path.join(PUBLIC, 'audio', kind)).filter(f => /\.(ogg|mp3|wav)$/i.test(f)); } catch (e) { /* no folder yet */ }
+    out[kind] = files.map(f => '/audio/' + kind + '/' + encodeURIComponent(f));
+  });
+  return out;
+}
+
 function serveStatic(req, res, url) {
   let p = decodeURIComponent(url.pathname);
+  if (p === '/audio/manifest.json') return send(res, 200, soundList());
   if (p === '/') p = '/index.html';
   const file = path.normalize(path.join(PUBLIC, p));
   if (!file.startsWith(PUBLIC + path.sep) && file !== PUBLIC) return fail(res, 403, 'Forbidden');

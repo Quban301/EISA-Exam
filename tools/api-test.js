@@ -26,14 +26,29 @@ async function main() {
   r = await L('POST', '/api/login', { username: LU, password: 'wrong' }); ok(r.status === 401, 'bad password rejected');
   r = await L('GET', '/api/admin/overview'); ok(r.status === 403, 'learner cannot open admin API');
   const bs = (await L('GET', '/api/bootstrap')).data; ok(bs.modules.length === C.modules.length, 'bootstrap has all modules (' + bs.modules.length + ')');
-  const bj = JSON.stringify(bs); ok(!bj.includes('"theoryBank"') && !/kmdd-pd+/.test(bj), 'question banks (theory) not leaked to the browser');
+  const bj = JSON.stringify(bs); ok(!bj.includes('"theoryBank"') && !/"id":"(km[0-9]+-p[0-9]+|[a-z]+-b[0-9]+)"/.test(bj), 'question banks (theory) not leaked to the browser');
   r = await A('POST', '/api/login', { username: AU, password: AP }); ok(r.status === 200, 'admin login');
+
+  const before = JSON.stringify((await L('GET', '/api/state')).data.status);
+  for (const { id: mid } of C.exams.practical) {
+    r = await L('POST', '/api/assess/start', { kind: 'mock-written', mid }); ok(r.status === 200 && r.data.view.items.length > 60, `practice written (${mid}) starts while locked`);
+    const s = await L('POST', '/api/assess/submit', { id: r.data.id, answers: {} }); ok(s.status === 200 && s.data.result.passed === false, `practice written (${mid}) marks`);
+  }
+  for (const p of C.exams.practical) {
+    r = await L('POST', '/api/assess/start', { kind: 'mock-practical', mid: p.id }); ok(r.status === 200, `practice paper ${p.id} starts`);
+    ok(!/"(solution|solutionTests|model|pts)"/.test(JSON.stringify(r.data.view)), `practice paper ${p.id} leaks no answers before submit`);
+    const res = {}; p.tasks.forEach(t => { res[t.id] = t.type === 'short' ? { answer: t.model } : { score: t.marks, answer: 'x' }; });
+    const s = await L('POST', '/api/assess/submit', { id: r.data.id, results: res }); ok(s.data.result.pct === 100, `practice paper ${p.id} perfect = ${s.data.result.pct}%`);
+    ok(s.data.review.some(x => x.solution), `practice paper ${p.id} shows worked solutions after submit`);
+  }
+  r = await L('POST', '/api/assess/start', { kind: 'mock-practical', mid: 'nope' }); ok(r.status === 403, 'unknown paper refused');
+  ok(JSON.stringify((await L('GET', '/api/state')).data.status) === before, 'practice exams do not change topic progress');
 
   // gating on first module
   const first = C.modules[0];
   r = await L('POST', '/api/assess/start', { kind: 'theory', mid: first.id }); ok(r.status === 403, 'theory locked until lessons done');
   r = await L('POST', '/api/assess/start', { kind: 'final-written' }); ok(r.status === 403, 'final locked');
-  if (C.modules[1]) { r = await L('POST', '/api/assess/start', { kind: 'theory', mid: C.modules[1].id }); ok(r.status === 403, 'module 2 locked'); }
+  if (C.modules[1]) { r = await L('POST', '/api/assess/start', { kind: 'theory', mid: C.modules[1].id }); ok(r.status === 403, 'topic 2 locked'); }
 
   for (const m of C.modules) {
     // lessons

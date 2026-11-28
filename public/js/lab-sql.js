@@ -42,7 +42,7 @@ Labs.kinds.sql = (spec, ctx) => {
     resBox.innerHTML = '';
     if (err) { if (manual || !spec.quiet) resBox.appendChild(h('div.sqlerr', '⚠ ' + err)); }
     else if (last) resBox.append(h('div.row', h('b', 'Result'), h('span.tag.ok', last.values.length + ' row(s)')), table(last.columns, last.values));
-    else resBox.appendChild(h('div.feedback.ok', '✔ Statement executed' + (modified ? ' — ' + modified + ' row(s) affected' : '') + '.', h('small', 'Look at the table view below to see exactly what changed.')));
+    else resBox.appendChild(h('div.feedback.ok', '✔ Statement executed' + (modified ? ': ' + modified + ' row(s) affected' : '') + '.', h('small', 'Look at the table view below to see exactly what changed.')));
 
     // table watch: show what changed
     watchBox.innerHTML = '';

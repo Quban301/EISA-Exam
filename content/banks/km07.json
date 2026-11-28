@@ -136,7 +136,7 @@
   "q": "A class diagram is described as which type of diagram?",
   "o": [
    "Behavioural and dynamic",
-   "Static — it represents the static view of an application",
+   "Static; it represents the static view of an application",
    "A runtime interaction view",
    "A deployment view"
   ],
@@ -150,7 +150,7 @@
   "o": [
    "Public visibility",
    "Protected visibility",
-   "Private — only visible inside the namespace that owns it",
+   "Private, only visible inside the namespace that owns it",
    "Package visibility"
   ],
   "a": 2
@@ -266,7 +266,7 @@
   "q": "A synchronous message in a sequence diagram is represented by:",
   "o": [
    "A dashed line with an open arrowhead",
-   "An arrow with a solid arrowhead — the sender waits for the receiver to process and return",
+   "An arrow with a solid arrowhead: the sender waits for the receiver to process and return",
    "A filled circle",
    "A rectangle with a folded corner"
   ],
@@ -331,7 +331,7 @@
   "q": "Communication and sequence diagrams are described as:",
   "o": [
    "Completely different in purpose",
-   "Semantically equivalent — they present the same information and can be converted to each other",
+   "Semantically equivalent; they present the same information and can be converted to each other",
    "Communication diagrams contain code; sequence diagrams do not",
    "Unrelated UML diagram types"
   ],

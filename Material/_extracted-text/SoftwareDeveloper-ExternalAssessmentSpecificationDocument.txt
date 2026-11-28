@@ -1,0 +1,486 @@
+                 External Assessment Specifications
+                                   Document
+
+Curriculum Code               Qualification Title                NQF Level
+
+251201005        Occupational Certificate: Software              5
+
+                                               Developer
+
+                                         Name             Email  Phone                 Logo
+
+Assessment Quality MICT SETA                              Gugu.Sema@mict. 011-2072600
+         Partner                                          org.za
+
+______________________                                           ______________________
+DQP Representative Signature                                     Date
+
+______________________                                           ______________________
+AQP Representative Signature                                     Date
+
+251201005 - Occupational Certificate: Software Developer                                 Page 1 of 8
+Table of content
+
+1 ASSESSMENT STRATEGY............................................................................................................................3
+   1.1 Assessment Model....................................................................................................................................3
+   1.2 Qualification Purpose ................................................................................................................................3
+   1.3 Assessment Standards .............................................................................................................................3
+
+2 ASSIGNMENTS TO BE EVALUATED EXTERNALLY....................................................................................5
+3 CRITICAL ASPECTS OF THE INTERNAL ASSESSMENTS TO BE ASSESSED EXTERNALLY ................5
+4 CRITERIA FOR THE REGISTRATION OF ASSESSORS..............................................................................5
+5 FOUNDATIONAL LEARNING .........................................................................................................................5
+6 ELIGIBILITY REQUIREMENTS FOR THE EXTERNAL ASSESSMENT........................................................5
+7 PART QUALIFICATIONS ................................................................................................................................8
+
+251201005 - Occupational Certificate: Software Developer  Page 2 of 8
+1 ASSESSMENT STRATEGY
+
+1.1 Assessment Model
+
+An external integrated summative assessment, conducted through the relevant QCTO Assessment Quality
+partner is required for the issuing of this qualification. The external integrated summative assessment will
+focus on the exit level outcomes and associated assessment criteria.
+
+The assessment will be conducted through written assessment and the evaluation of practical tasks at
+decentralised approved assessment sites by a panel of assessors evaluated by assessor(s) registered with
+the AQP within a period of 1 day.
+
+1.2 Qualification Purpose
+
+The purpose of this qualification is to prepare a learner to operate as a Software Developer
+
+A Software Developer analyses a set of requirements, translates these into a working software solution using
+a programming language. They test, implement and maintain software applications to meet client
+specifications as well as functional and technical requirements
+
+A qualified learner will be able to:
+
+ Interrogate the specification and problem and interpret it into code and articulate in writing.
+ Build a logical flow using the framework and methodologies at their disposal to propose possible
+
+        solutions to business challenges.
+ Programme effectively using a suitable programming language to develop and test new solutions and
+
+        update existing solutions.
+
+1.3 Assessment Standards
+
+1.3.1 Assessment Standards for the Qualification
+
+Integrated Assessment Focus Area 1
+
+Interrogate the specification and problem and interpret it into code and articulate in writing (15%)
+
+Associated Assessment Criteria
+
+ The technical design process is supported by participating in the analysis of technical application
+        requirements
+
+ The implementation of analyses that will identify requirements related to people, processes and
+        technology is assisted with
+
+ Areas for modification in existing programs are identified
+ Information from consumers about program functionality is gathered
+ User requirements are analysed and requirements are converted to design documents
+ Technical specifications and plans are developed based on the above analysis of the requirements
+
+        and consumer feedback
+
+Integrated Assessment Focus Area 2
+
+Build a logical flow using industry standard frameworks and methodologies to propose possible solutions to
+business challenges in order to meet both functional and technical requirements (25%)
+
+Associated Assessment Criteria
+
+251201005 - Occupational Certificate: Software Developer  Page 3 of 8
+ Technical specifications and plans are implemented based on the above analysis of the requirements
+        and consumer feedback
+
+ Analytical skills are applied to model a solution that meets organisational requirements
+ Technical documentation is developed to guide future software development projects
+ A wireframe of the proposed amendments, or new solution, is designed for sign off by client under
+
+        supervision
+
+Integrated Assessment Focus Area 3
+
+Programme effectively using a suitable programming language to develop new solutions and update existing
+solutions. Range: e.g. software applications, web sites, data communication processes and user interfaces,
+database connection for CRUD (create-read-update-delete) statements (35%)
+
+Associated Assessment Criteria
+
+ Conversion plans are executed, possible improvements are documented and disruptions in the
+        processes are identified
+
+ Efficient and elegant code based on requirements to implement new software programs is produced
+ Algorithms and appropriate UML (unified modelling language) diagrams are designed to create new
+
+        software programs and systems
+ Commercial software packages are independently installed, customized and integrated
+ Comprehensive, accurate documentation and or reports are timely compiled as requested
+ Identified modifications in existing programs is developed and executed
+
+Integrated Assessment Focus Area 4
+
+Test and maintain software and recommend improvements to ensure strong functionality and optimisation to
+meet both functional and technical requirements (20%)
+
+Associated Assessment Criteria
+
+ Root cause analysis of system issues is conducted, new and/or existing code is reviewed and unit
+        testing is performed in collaboration with experienced team members
+
+ Troubleshooting and debugging is executed to maintain and improve software performance
+ New programs and applications are tested applying suitable test procedures and test procedures and
+
+        results are documented
+ User feedback is observed, compiled and assessed to identify opportunities to improve software
+
+        performance
+ Existing systems are maintained and upgraded
+
+Integrated Assessment Focus Area 5
+
+Function effectively, efficiently and ethically in the workplace to achieve company and team goals and targets
+(5%)
+
+Associated Assessment Criteria
+
+ Code of conduct and ethical requirements are complied with in line with governance policies and
+        procedures
+
+ Effective and professional communication with internal customers, management and technical support
+        colleagues is maintained
+
+ Collaboration with other developers, management, departments and customers to identify end-user
+        requirements and specifications is demonstrated
+
+251201005 - Occupational Certificate: Software Developer  Page 4 of 8
+ Comprehensive support to internal customers provided to achieve resolution of outstanding problems
+        or issues
+
+1.3.2 Assessment Standards for Phases
+
+None
+
+1.3.3 Assessment Standards for Part Qualifications
+
+None
+
+2 ASSIGNMENTS TO BE EVALUATED EXTERNALLY
+
+None
+
+3 CRITICAL ASPECTS OF THE INTERNAL ASSESSMENTS TO BE ASSESSED EXTERNALLY
+
+      None
+
+4 CRITERIA FOR THE REGISTRATION OF ASSESSORS
+
+Qualifications:
+      Assessors and moderators: accredited by the MICT SETA
+      Subject matter experts: NQF 6 in any industry relevant qualification
+
+Experience:
+
+      1 year’s experience in the IT industry
+      1 year’s experience in assessment and moderation
+
+5 FOUNDATIONAL LEARNING
+
+Not required.
+
+6 ELIGIBILITY REQUIREMENTS FOR THE EXTERNAL ASSESSMENT
+
+In order to qualify for the external summative assessment learners must provide proof of completion of all
+required modules by means of a statement of results and statement of work experience as well as proof of
+successful completion of the following subjects and modules or alternative programs where applicable,
+including Foundational Learning Competence.
+
+6.1 Qualification
+
+          Proof of                                        OR  Proof of
+        Knowledge
+                                                              Alternative
+         Modules
+                                                              Programmes
+
+Number        Title    NQF Credits                            Number Title NQF Level Credits
+                       Level
+
+251201-005- Computers  4  12
+
+00-KM-01 and
+
+        Computing
+
+        Systems
+
+251201005 - Occupational Certificate: Software Developer                   Page 5 of 8
+251201-005- Desktop and  4                                8
+
+00-KM-02 Professional
+
+Software to
+
+Communicate
+
+and Visualise
+
+Information
+
+251201-005- Automated    5                                8
+
+00-KM-03 Webscraping
+
+as a Data
+
+Source
+
+251201-005- Logical      4                                2
+
+00-KM-04 Thinking and
+
+Basic
+
+Calculations
+
+251201-005- Computing    4                                2
+
+00-KM-05 Theory
+
+251201-005- Software     5     16
+
+00-KM-06 Development
+
+with HTML5,
+
+Opensource
+
+Frameworks
+
+and Libraries
+
+251201-005- UML as       5                                4
+
+00-KM-07 Standard
+
+Modelling
+
+Language for
+
+Software and
+
+Systems
+
+Development
+
+251201-005- Obtaining,   5                                6
+
+00-KM-08 Querying,
+
+Manipulating
+
+and
+
+Presenting
+
+Data with and
+
+without MVC
+
+251201-005- Software     5                                3
+
+00-KM-09 Development
+
+Life Cycle,
+
+Programming
+
+Languages,
+
+Algorithms
+
+and Security
+
+251201-005- Introduction to 4                             2
+
+00-KM-10 Software
+
+Developer
+
+Governance,
+
+Legislation
+
+and Ethics
+
+251201-005- 4IR and      4                                2
+
+00-KM-11 Future Skills
+
+251201-005- Design       4                                1
+00-KM-12 Thinking
+
+251201005 - Occupational Certificate: Software Developer     Page 6 of 8
+        Principles for
+        Innovation
+
+             Proof of                                        OR  Proof of
+
+        Practical Skill                                          Alternative
+
+             Modules                                             Programmes
+
+Number       Title         NQF Credits                           Number Title NQF Level Credits
+                           Level
+
+251201-005- Use Software   4                              3
+
+00-PM-01 to
+
+        Communicate
+
+        and Visualise
+
+        Information
+
+251201-005- Use and        4                              3
+
+00-PM-02 Manage
+
+        Spreadsheets
+
+        and Workbooks
+
+251201-005- Use Desktop    5                              3
+
+00-PM-03 Applications to
+
+        Analyse,
+
+        Visualise and
+
+        report on Data
+
+251201-005- Use a Visual   5                              3
+
+00-PM-04 Analytics
+
+        Platform and
+
+        Visualisation
+
+        Tools to
+
+        Analyse,
+
+        Visualise and
+
+        report on Data
+
+251201-005- Query and      5                              3
+
+00-PM-05 Massage Data
+
+251201-005- Apply Logical  4                              3
+
+00-PM-06 Thinking and
+
+        Maths
+
+251201-005- Apply Code to  5                              3
+
+00-PM-07 use a Software
+
+        Toolkit/Platform
+
+        in the Field of
+
+        Study or
+
+        Employment
+
+251201-005- Develop        5  16
+
+00-PM-08 Software using
+
+        HTML5,
+
+        Opensource
+
+        Frameworks
+
+        and Libraries
+
+251201-005- Design and     5                              8
+
+00-PM-09 Build Web
+
+251201005 - Occupational Certificate: Software Developer                      Page 7 of 8
+Applications,
+Desktop
+Graphical User
+Interfaces or
+Mobile Apps
+
+251201-005- Use a Cloud       4                           8
+
+00-PM-10 Automation
+
+Platform to
+
+Create
+
+Solutions
+
+251201-005- Develop           5  12
+
+00-PM-11 Software using
+
+Python
+
+251201-005- Apply the         5  16
+
+00-PM-12 Development
+
+Cycle when
+
+Developing
+
+Software
+
+251201-005- Participate in a  4                           4
+
+00-PM-13 Design
+
+Thinking for
+
+Innovation
+
+Workshop
+
+251201-005- Function          4                           4
+
+00-PM-14 Ethically and
+
+Effectively in a
+
+Team
+
+And
+Statement of Work experience
+
+6.2 Phase 1
+
+No Phase Tests applicable
+
+7 PART QUALIFICATIONS
+
+None
+
+251201005 - Occupational Certificate: Software Developer     Page 8 of 8
+
